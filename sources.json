@@ -198,6 +198,28 @@
       ]
     },
     {
+      "name": "UM3353 STM32 Nucleo-64 boards (MB2046)",
+      "url": "https://www.st.com/resource/en/user_manual/um3353-stm32-nucleo64-board-mb2046-stmicroelectronics.pdf",
+      "commit": "Rev 3 (Dec-2025)",
+      "license": "(c) STMicroelectronics, no license stated; factual pin assignments only",
+      "used_for": "vendor header pin tables and geometry via scripts/vendor (curated)",
+      "boards": [
+        "nucleo-c071rb",
+        "nucleo-c092rc"
+      ]
+    },
+    {
+      "name": "UM3256 STM32 Nucleo-64 boards (MB1932)",
+      "url": "https://www.st.com/resource/en/user_manual/um3256-stm32-nucleo64-boards-mb1932-stmicroelectronics.pdf",
+      "commit": "Rev 2 (Sep-2025)",
+      "license": "(c) STMicroelectronics, no license stated; factual pin assignments only",
+      "used_for": "vendor header pin tables and geometry via scripts/vendor (curated)",
+      "boards": [
+        "nucleo-u031r8",
+        "nucleo-u083rc"
+      ]
+    },
+    {
       "name": "OLIMEX/OLIMEXINO-STM32F3",
       "url": "https://github.com/OLIMEX/OLIMEXINO-STM32F3",
       "commit": "0284b217ba395e54405febc39ebc37b7aefb7881",

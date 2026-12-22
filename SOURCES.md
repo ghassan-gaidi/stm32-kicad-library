@@ -40,6 +40,8 @@ vendor checkouts are not fetched by `scripts/fetch.sh`.
 | UM2407 STM32H7 Nucleo-144 boards (MB1364), https://www.st.com/resource/en/user_manual/um2407-stm32h7-nucleo144-boards-mb1363-stmicroelectronics.pdf | Rev 6 (15-Apr-2026) | (c) STMicroelectronics, no license stated | NUCLEO-H723ZG and NUCLEO-H753ZI (Zio and morpho pin tables, no geometry) |
 | UM2324 STM32 Nucleo-64 boards (MB1360), https://www.st.com/resource/en/user_manual/um2324-stm32-nucleo64-boards-mb1360-stmicroelectronics.pdf | Rev 5 (10-Jul-2024) | (c) STMicroelectronics, no license stated | 3 Nucleo-64 boards: G070RB, G071RB, G0B1RE (Arduino Table 12 and morpho Figure 17 pin tables, no geometry) |
 | UM2819 STM32WB Nucleo-64 board (MB1355), https://www.st.com/resource/en/user_manual/um2819-stm32wb-nucleo64-board-mb1355-stmicroelectronics.pdf | Rev 1 (Nov-2025) | (c) STMicroelectronics, no license stated | NUCLEO-WB55RG (Arduino Table 9 and morpho Table 10 pin tables, no geometry) |
+| UM3353 STM32 Nucleo-64 boards (MB2046), https://www.st.com/resource/en/user_manual/um3353-stm32-nucleo64-board-mb2046-stmicroelectronics.pdf | Rev 3 (Dec-2025) | (c) STMicroelectronics, no license stated | NUCLEO-C071RB and NUCLEO-C092RC (Arduino Table 12 and morpho Table 13 pin tables, no geometry) |
+| UM3256 STM32 Nucleo-64 boards (MB1932), https://www.st.com/resource/en/user_manual/um3256-stm32-nucleo64-boards-mb1932-stmicroelectronics.pdf | Rev 2 (Sep-2025) | (c) STMicroelectronics, no license stated | NUCLEO-U031R8 and NUCLEO-U083RC (Arduino Table 10 and morpho Table 11 pin tables, no geometry) |
 
 Updating a source: bump the commit in `sources.json` (and this table), run
 `bash scripts/rebuild.sh`, and review `data/canonical/conflicts.csv` plus

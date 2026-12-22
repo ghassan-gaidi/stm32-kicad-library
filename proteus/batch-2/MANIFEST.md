@@ -5,8 +5,8 @@ Boards: **104**
 | Status | Boards | Meaning |
 |---|---|---|
 | ready_for_gui | 12 | header pins + physical outline available |
-| missing_header_geometry | 61 | MCU used pins only; headers must be added in the GUI |
-| missing_physical | 31 | header pins exist, outline or pad geometry is missing |
+| missing_header_geometry | 57 | MCU used pins only; headers must be added in the GUI |
+| missing_physical | 35 | header pins exist, outline or pad geometry is missing |
 
 All devices are schematic/PCB only: `PRIMITIVE=NULL`, `VSM=N/A` (no STM32 VSM in 8.17).
 
@@ -26,8 +26,8 @@ See `docs/proteus-packaging.md` for the full repeatable recipe and attribution r
 |---|---|---|---|---|---|---|
 | 1 | NUCLEO-C031C6 | STM32C031C(4-6)Tx | 0 | 15 | — | missing_header_geometry |
 | 2 | NUCLEO-C051C8 | STM32C051C8Tx | 0 | 13 | — | missing_header_geometry |
-| 3 | NUCLEO-C071RB | STM32C071RBTx | 0 | 17 | — | missing_header_geometry |
-| 4 | NUCLEO-C092RC | STM32C092RCTx | 0 | 17 | — | missing_header_geometry |
+| 3 | NUCLEO-C071RB | STM32C071RBTx | 108 | 17 | — | missing_physical |
+| 4 | NUCLEO-C092RC | STM32C092RCTx | 108 | 17 | — | missing_physical |
 | 5 | NUCLEO-F030R8 | STM32F030R8Tx | 108 | 10 | — | missing_physical |
 | 6 | NUCLEO-F031K6 | STM32F031K6Tx | 30 | 5 | — | missing_physical |
 | 7 | NUCLEO-F042K6 | STM32F042K(4-6)Tx | 30 | 6 | — | missing_physical |
@@ -95,8 +95,8 @@ See `docs/proteus-packaging.md` for the full repeatable recipe and attribution r
 | 69 | NUCLEO-L4R5ZI-P | STM32L4R5ZITxP | 0 | 84 | — | missing_header_geometry |
 | 70 | NUCLEO-L552ZE-Q | STM32L552Z(C-E)TxQ | 0 | 25 | — | missing_header_geometry |
 | 71 | NUCLEO-N657X0-Q | STM32N657X0HxQ | 0 | 54 | — | missing_header_geometry |
-| 72 | NUCLEO-U031R8 | STM32U031R8Tx | 0 | 14 | — | missing_header_geometry |
-| 73 | NUCLEO-U083RC | STM32U083RCTx | 0 | 14 | — | missing_header_geometry |
+| 72 | NUCLEO-U031R8 | STM32U031R8Tx | 108 | 14 | — | missing_physical |
+| 73 | NUCLEO-U083RC | STM32U083RCTx | 108 | 14 | — | missing_physical |
 | 74 | NUCLEO-U345RC-Q | STM32U345RCTxQ | 0 | 15 | — | missing_header_geometry |
 | 75 | NUCLEO-U366RE-Q | STM32U366RETxQ | 0 | 16 | — | missing_header_geometry |
 | 76 | NUCLEO-U385RG-Q | STM32U385RGTxQ | 0 | 19 | — | missing_header_geometry |
