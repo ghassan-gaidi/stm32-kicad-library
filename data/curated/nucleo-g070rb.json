@@ -1,0 +1,581 @@
+{
+  "slug": "nucleo-g070rb",
+  "source": {
+    "name": "UM2324 STM32 Nucleo-64 boards (MB1360)",
+    "url": "https://www.st.com/resource/en/user_manual/um2324-stm32-nucleo64-boards-mb1360-stmicroelectronics.pdf",
+    "commit": "Rev 5 (10-Jul-2024)",
+    "license": "(c) STMicroelectronics, no license stated; factual pin assignments only",
+    "files": []
+  },
+  "method": "manual transcription of UM2324 connector table and morpho figure",
+  "headers": [
+    {
+      "name": "CN6",
+      "pins": [
+        {
+          "position": 1,
+          "pn": null
+        },
+        {
+          "position": 2,
+          "pn": "IOREF"
+        },
+        {
+          "position": 3,
+          "pn": "RESET",
+          "names": [
+            "NRST"
+          ]
+        },
+        {
+          "position": 4,
+          "pn": "+3.3V"
+        },
+        {
+          "position": 5,
+          "pn": "+5V"
+        },
+        {
+          "position": 6,
+          "pn": "GND"
+        },
+        {
+          "position": 7,
+          "pn": "GND"
+        },
+        {
+          "position": 8,
+          "pn": "VIN"
+        }
+      ]
+    },
+    {
+      "name": "CN8",
+      "pins": [
+        {
+          "position": 1,
+          "pn": "A0",
+          "mcu_pin": "PA0"
+        },
+        {
+          "position": 2,
+          "pn": "A1",
+          "mcu_pin": "PA1"
+        },
+        {
+          "position": 3,
+          "pn": "A2",
+          "mcu_pin": "PA4"
+        },
+        {
+          "position": 4,
+          "pn": "A3",
+          "mcu_pin": "PB1"
+        },
+        {
+          "position": 5,
+          "pn": "A4",
+          "names": [
+            "PB11",
+            "PB9"
+          ]
+        },
+        {
+          "position": 6,
+          "pn": "A5",
+          "names": [
+            "PB12",
+            "PB8"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CN5",
+      "pins": [
+        {
+          "position": 1,
+          "pn": "D8",
+          "mcu_pin": "PA9"
+        },
+        {
+          "position": 2,
+          "pn": "D9",
+          "mcu_pin": "PC7"
+        },
+        {
+          "position": 3,
+          "pn": "D10",
+          "mcu_pin": "PB0"
+        },
+        {
+          "position": 4,
+          "pn": "D11",
+          "mcu_pin": "PA7"
+        },
+        {
+          "position": 5,
+          "pn": "D12",
+          "mcu_pin": "PA6"
+        },
+        {
+          "position": 6,
+          "pn": "D13",
+          "mcu_pin": "PA5"
+        },
+        {
+          "position": 7,
+          "pn": "GND"
+        },
+        {
+          "position": 8,
+          "pn": "AREF",
+          "names": [
+            "AVDD"
+          ]
+        },
+        {
+          "position": 9,
+          "pn": "D14",
+          "mcu_pin": "PB9"
+        },
+        {
+          "position": 10,
+          "pn": "D15",
+          "mcu_pin": "PB8"
+        }
+      ]
+    },
+    {
+      "name": "CN9",
+      "pins": [
+        {
+          "position": 1,
+          "pn": "D0",
+          "mcu_pin": "PC5"
+        },
+        {
+          "position": 2,
+          "pn": "D1",
+          "mcu_pin": "PC4"
+        },
+        {
+          "position": 3,
+          "pn": "D2",
+          "mcu_pin": "PA10"
+        },
+        {
+          "position": 4,
+          "pn": "D3",
+          "mcu_pin": "PB3"
+        },
+        {
+          "position": 5,
+          "pn": "D4",
+          "mcu_pin": "PB5"
+        },
+        {
+          "position": 6,
+          "pn": "D5",
+          "mcu_pin": "PB4"
+        },
+        {
+          "position": 7,
+          "pn": "D6",
+          "mcu_pin": "PB14"
+        },
+        {
+          "position": 8,
+          "pn": "D7",
+          "mcu_pin": "PA8"
+        }
+      ]
+    },
+    {
+      "name": "CN7",
+      "pins": [
+        {
+          "position": 1,
+          "pn": "PC10",
+          "mcu_pin": "PC10"
+        },
+        {
+          "position": 2,
+          "pn": "PC11",
+          "mcu_pin": "PC11"
+        },
+        {
+          "position": 3,
+          "pn": "PC12",
+          "mcu_pin": "PC12"
+        },
+        {
+          "position": 4,
+          "pn": "PD2",
+          "mcu_pin": "PD2"
+        },
+        {
+          "position": 5,
+          "pn": "VDD"
+        },
+        {
+          "position": 6,
+          "pn": "E5V"
+        },
+        {
+          "position": 7,
+          "pn": "PA14",
+          "mcu_pin": "PA14"
+        },
+        {
+          "position": 8,
+          "pn": "GND"
+        },
+        {
+          "position": 9,
+          "pn": "PD0",
+          "mcu_pin": "PD0"
+        },
+        {
+          "position": 10,
+          "pn": "PD1",
+          "mcu_pin": "PD1"
+        },
+        {
+          "position": 11,
+          "pn": "PD3",
+          "mcu_pin": "PD3"
+        },
+        {
+          "position": 12,
+          "pn": "IOREF"
+        },
+        {
+          "position": 13,
+          "pn": "PA13",
+          "mcu_pin": "PA13"
+        },
+        {
+          "position": 14,
+          "pn": "NRST"
+        },
+        {
+          "position": 15,
+          "pn": "PD4",
+          "mcu_pin": "PD4"
+        },
+        {
+          "position": 16,
+          "pn": "+3.3V"
+        },
+        {
+          "position": 17,
+          "pn": "PA15",
+          "mcu_pin": "PA15"
+        },
+        {
+          "position": 18,
+          "pn": "+5V"
+        },
+        {
+          "position": 19,
+          "pn": "GND"
+        },
+        {
+          "position": 20,
+          "pn": "GND"
+        },
+        {
+          "position": 21,
+          "pn": "PB7",
+          "mcu_pin": "PB7"
+        },
+        {
+          "position": 22,
+          "pn": "GND"
+        },
+        {
+          "position": 23,
+          "pn": "PC13",
+          "mcu_pin": "PC13"
+        },
+        {
+          "position": 24,
+          "pn": "VIN"
+        },
+        {
+          "position": 25,
+          "pn": "PC14",
+          "mcu_pin": "PC14"
+        },
+        {
+          "position": 26,
+          "pn": "PD5",
+          "mcu_pin": "PD5"
+        },
+        {
+          "position": 27,
+          "pn": "PC15",
+          "mcu_pin": "PC15"
+        },
+        {
+          "position": 28,
+          "pn": "PA0",
+          "mcu_pin": "PA0"
+        },
+        {
+          "position": 29,
+          "pn": "PF0",
+          "mcu_pin": "PF0"
+        },
+        {
+          "position": 30,
+          "pn": "PA1",
+          "mcu_pin": "PA1"
+        },
+        {
+          "position": 31,
+          "pn": "PF1",
+          "mcu_pin": "PF1"
+        },
+        {
+          "position": 32,
+          "pn": "PA4",
+          "mcu_pin": "PA4"
+        },
+        {
+          "position": 33,
+          "pn": "VBAT"
+        },
+        {
+          "position": 34,
+          "pn": "PB1",
+          "mcu_pin": "PB1"
+        },
+        {
+          "position": 35,
+          "pn": "PC2",
+          "mcu_pin": "PC2"
+        },
+        {
+          "position": 36,
+          "pn": "PB11 or PB9",
+          "names": [
+            "PB11",
+            "PB9"
+          ]
+        },
+        {
+          "position": 37,
+          "pn": "PC3",
+          "mcu_pin": "PC3"
+        },
+        {
+          "position": 38,
+          "pn": "PB12 or PB8",
+          "names": [
+            "PB12",
+            "PB8"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CN10",
+      "pins": [
+        {
+          "position": 1,
+          "pn": "PC9",
+          "mcu_pin": "PC9"
+        },
+        {
+          "position": 2,
+          "pn": "PC8",
+          "mcu_pin": "PC8"
+        },
+        {
+          "position": 3,
+          "pn": "PB8",
+          "mcu_pin": "PB8"
+        },
+        {
+          "position": 4,
+          "pn": "PC6",
+          "mcu_pin": "PC6"
+        },
+        {
+          "position": 5,
+          "pn": "PB9",
+          "mcu_pin": "PB9"
+        },
+        {
+          "position": 6,
+          "pn": "PA3",
+          "mcu_pin": "PA3"
+        },
+        {
+          "position": 7,
+          "pn": "AVDD"
+        },
+        {
+          "position": 8,
+          "pn": "5V-USB-CHG"
+        },
+        {
+          "position": 9,
+          "pn": "GND"
+        },
+        {
+          "position": 10,
+          "pn": "PD6",
+          "mcu_pin": "PD6"
+        },
+        {
+          "position": 11,
+          "pn": "PA5",
+          "mcu_pin": "PA5"
+        },
+        {
+          "position": 12,
+          "pn": "PA12",
+          "mcu_pin": "PA12"
+        },
+        {
+          "position": 13,
+          "pn": "PA6",
+          "mcu_pin": "PA6"
+        },
+        {
+          "position": 14,
+          "pn": "PA11",
+          "mcu_pin": "PA11"
+        },
+        {
+          "position": 15,
+          "pn": "PA7",
+          "mcu_pin": "PA7"
+        },
+        {
+          "position": 16,
+          "pn": "PC1",
+          "mcu_pin": "PC1"
+        },
+        {
+          "position": 17,
+          "pn": "PB0",
+          "mcu_pin": "PB0"
+        },
+        {
+          "position": 18,
+          "pn": "PC0",
+          "mcu_pin": "PC0"
+        },
+        {
+          "position": 19,
+          "pn": "PC7",
+          "mcu_pin": "PC7"
+        },
+        {
+          "position": 20,
+          "pn": "GND"
+        },
+        {
+          "position": 21,
+          "pn": "PA9",
+          "mcu_pin": "PA9"
+        },
+        {
+          "position": 22,
+          "pn": "PB2",
+          "mcu_pin": "PB2"
+        },
+        {
+          "position": 23,
+          "pn": "PA8",
+          "mcu_pin": "PA8"
+        },
+        {
+          "position": 24,
+          "pn": "PB6",
+          "mcu_pin": "PB6"
+        },
+        {
+          "position": 25,
+          "pn": "PB14",
+          "mcu_pin": "PB14"
+        },
+        {
+          "position": 26,
+          "pn": "PB15",
+          "mcu_pin": "PB15"
+        },
+        {
+          "position": 27,
+          "pn": "PB4",
+          "mcu_pin": "PB4"
+        },
+        {
+          "position": 28,
+          "pn": "PB10",
+          "mcu_pin": "PB10"
+        },
+        {
+          "position": 29,
+          "pn": "PB5",
+          "mcu_pin": "PB5"
+        },
+        {
+          "position": 30,
+          "pn": "PB13",
+          "mcu_pin": "PB13"
+        },
+        {
+          "position": 31,
+          "pn": "PB3",
+          "mcu_pin": "PB3"
+        },
+        {
+          "position": 32,
+          "pn": "AGND"
+        },
+        {
+          "position": 33,
+          "pn": "PA10",
+          "mcu_pin": "PA10"
+        },
+        {
+          "position": 34,
+          "pn": "PA2",
+          "mcu_pin": "PA2"
+        },
+        {
+          "position": 35,
+          "pn": "PC4",
+          "mcu_pin": "PC4"
+        },
+        {
+          "position": 36,
+          "pn": "PD8",
+          "mcu_pin": "PD8"
+        },
+        {
+          "position": 37,
+          "pn": "PC5",
+          "mcu_pin": "PC5"
+        },
+        {
+          "position": 38,
+          "pn": "PD9",
+          "mcu_pin": "PD9"
+        }
+      ]
+    }
+  ],
+  "physical": null,
+  "notes": [
+    "UM2324 Rev 5: ARDUINO connectors Table 12, ST morpho connectors Figure 17 (drawn for NUCLEO-G070RB, presented as the MB1360 pinout).",
+    "CN7 and CN10 are 2x19 headers; position is the connector pin number (odd pins one row, even pins the other). A4/A5 and CN7 pins 36/38 are solder-bridge alternatives, recorded as names.",
+    "Table 12 gives D0/D1 as PC5/PC4; the Figure 17 note says PA2/PA3. Table 12 and the figure labels are recorded.",
+    "No pad coordinates or outline: the mechanical drawing in the manual is an image."
+  ]
+}

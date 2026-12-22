@@ -11,7 +11,7 @@ Checks: **12**, failed: **0**
 | MCU union >= 2700 | PASS | 3114 |
 | conflicts >= 3 | PASS | 220 |
 | artifact set per board | PASS | 460 complete |
-| schema validation | PASS | validate(internal): 2282/2282 valid; validate(internal): 460/460 valid |
+| schema validation | PASS | validate(jsonschema): 2282/2282 valid; validate(jsonschema): 460/460 valid |
 | KiCad parenthesis balance | PASS | 460 symbols + 460 footprints |
 | DXF structure | PASS | 460 files |
 | physical consistency | PASS | consistent |

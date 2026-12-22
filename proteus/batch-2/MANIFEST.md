@@ -5,8 +5,8 @@ Boards: **104**
 | Status | Boards | Meaning |
 |---|---|---|
 | ready_for_gui | 12 | header pins + physical outline available |
-| missing_header_geometry | 65 | MCU used pins only; headers must be added in the GUI |
-| missing_physical | 27 | header pins exist, outline or pad geometry is missing |
+| missing_header_geometry | 62 | MCU used pins only; headers must be added in the GUI |
+| missing_physical | 30 | header pins exist, outline or pad geometry is missing |
 
 All devices are schematic/PCB only: `PRIMITIVE=NULL`, `VSM=N/A` (no STM32 VSM in 8.17).
 
@@ -55,9 +55,9 @@ See `docs/proteus-packaging.md` for the full repeatable recipe and attribution r
 | 29 | NUCLEO-F756ZG | STM32F756ZGTx | 240 | 32 | 70.0x137.34 | ready_for_gui |
 | 30 | NUCLEO-F767ZI | STM32F767ZITx | 240 | 30 | 70.0x137.34 | ready_for_gui |
 | 31 | NUCLEO-G031K8 | STM32G031K(4-6-8)Tx | 0 | 9 | — | missing_header_geometry |
-| 32 | NUCLEO-G070RB | STM32G070RBTx | 0 | 10 | — | missing_header_geometry |
-| 33 | NUCLEO-G071RB | STM32G071R(6-8-B)Tx | 0 | 10 | — | missing_header_geometry |
-| 34 | NUCLEO-G0B1RE | STM32G0B1R(B-C-E)Tx | 0 | 10 | — | missing_header_geometry |
+| 32 | NUCLEO-G070RB | STM32G070RBTx | 108 | 10 | — | missing_physical |
+| 33 | NUCLEO-G071RB | STM32G071R(6-8-B)Tx | 108 | 10 | — | missing_physical |
+| 34 | NUCLEO-G0B1RE | STM32G0B1R(B-C-E)Tx | 108 | 10 | — | missing_physical |
 | 35 | NUCLEO-G431KB | STM32G431K(6-8-B)Tx | 0 | 7 | — | missing_header_geometry |
 | 36 | NUCLEO-G431RB | STM32G431R(6-8-B)Tx | 0 | 13 | — | missing_header_geometry |
 | 37 | NUCLEO-G474RE | STM32G474R(B-C-E)Tx | 0 | 13 | — | missing_header_geometry |

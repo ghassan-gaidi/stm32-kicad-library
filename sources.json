@@ -176,6 +176,18 @@
       ]
     },
     {
+      "name": "UM2324 STM32 Nucleo-64 boards (MB1360)",
+      "url": "https://www.st.com/resource/en/user_manual/um2324-stm32-nucleo64-boards-mb1360-stmicroelectronics.pdf",
+      "commit": "Rev 5 (10-Jul-2024)",
+      "license": "(c) STMicroelectronics, no license stated; factual pin assignments only",
+      "used_for": "vendor header pin tables and geometry via scripts/vendor (curated)",
+      "boards": [
+        "nucleo-g070rb",
+        "nucleo-g071rb",
+        "nucleo-g0b1re"
+      ]
+    },
+    {
       "name": "OLIMEX/OLIMEXINO-STM32F3",
       "url": "https://github.com/OLIMEX/OLIMEXINO-STM32F3",
       "commit": "0284b217ba395e54405febc39ebc37b7aefb7881",
