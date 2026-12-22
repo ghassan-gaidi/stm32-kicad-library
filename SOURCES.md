@@ -39,6 +39,7 @@ vendor checkouts are not fetched by `scripts/fetch.sh`.
 | barafael/nucleo32-kicad (nucleo32.kicad_mod), https://github.com/barafael/nucleo32-kicad | fed25b9589499a9a39dc4a1e9e471312ca169b05 | MIT | pad coordinates only (no outline) for the 7 MB1180 Nucleo-32 boards |
 | UM2407 STM32H7 Nucleo-144 boards (MB1364), https://www.st.com/resource/en/user_manual/um2407-stm32h7-nucleo144-boards-mb1363-stmicroelectronics.pdf | Rev 6 (15-Apr-2026) | (c) STMicroelectronics, no license stated | NUCLEO-H723ZG and NUCLEO-H753ZI (Zio and morpho pin tables, no geometry) |
 | UM2324 STM32 Nucleo-64 boards (MB1360), https://www.st.com/resource/en/user_manual/um2324-stm32-nucleo64-boards-mb1360-stmicroelectronics.pdf | Rev 5 (10-Jul-2024) | (c) STMicroelectronics, no license stated | 3 Nucleo-64 boards: G070RB, G071RB, G0B1RE (Arduino Table 12 and morpho Figure 17 pin tables, no geometry) |
+| UM2819 STM32WB Nucleo-64 board (MB1355), https://www.st.com/resource/en/user_manual/um2819-stm32wb-nucleo64-board-mb1355-stmicroelectronics.pdf | Rev 1 (Nov-2025) | (c) STMicroelectronics, no license stated | NUCLEO-WB55RG (Arduino Table 9 and morpho Table 10 pin tables, no geometry) |
 
 Updating a source: bump the commit in `sources.json` (and this table), run
 `bash scripts/rebuild.sh`, and review `data/canonical/conflicts.csv` plus

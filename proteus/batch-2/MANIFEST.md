@@ -5,8 +5,8 @@ Boards: **104**
 | Status | Boards | Meaning |
 |---|---|---|
 | ready_for_gui | 12 | header pins + physical outline available |
-| missing_header_geometry | 62 | MCU used pins only; headers must be added in the GUI |
-| missing_physical | 30 | header pins exist, outline or pad geometry is missing |
+| missing_header_geometry | 61 | MCU used pins only; headers must be added in the GUI |
+| missing_physical | 31 | header pins exist, outline or pad geometry is missing |
 
 All devices are schematic/PCB only: `PRIMITIVE=NULL`, `VSM=N/A` (no STM32 VSM in 8.17).
 
@@ -110,7 +110,7 @@ See `docs/proteus-packaging.md` for the full repeatable recipe and attribution r
 | 84 | NUCLEO-WB09KE | STM32WB09KEVx | 0 | 21 | — | missing_header_geometry |
 | 85 | NUCLEO-WB15CC | STM32WB15CCUx | 0 | 16 | — | missing_header_geometry |
 | 86 | NUCLEO-WB52VGY | STM32WB52VGYx | 0 | 15 | — | missing_header_geometry |
-| 87 | NUCLEO-WB55RG | STM32WB55RGVx | 0 | 19 | — | missing_header_geometry |
+| 87 | NUCLEO-WB55RG | STM32WB55RGVx | 108 | 19 | — | missing_physical |
 | 88 | NUCLEO-WBA25CE1 | STM32WBA25CEUx | 0 | 36 | — | missing_header_geometry |
 | 89 | NUCLEO-WBA52CG | STM32WBA52CGUx | 0 | 22 | — | missing_header_geometry |
 | 90 | NUCLEO-WBA55CG | STM32WBA55CGUx | 0 | 21 | — | missing_header_geometry |
