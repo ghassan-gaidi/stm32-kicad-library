@@ -5,8 +5,8 @@ Boards: **104**
 | Status | Boards | Meaning |
 |---|---|---|
 | ready_for_gui | 12 | header pins + physical outline available |
-| missing_header_geometry | 46 | MCU used pins only; headers must be added in the GUI |
-| missing_physical | 46 | header pins exist, outline or pad geometry is missing |
+| missing_header_geometry | 43 | MCU used pins only; headers must be added in the GUI |
+| missing_physical | 49 | header pins exist, outline or pad geometry is missing |
 
 All devices are schematic/PCB only: `PRIMITIVE=NULL`, `VSM=N/A` (no STM32 VSM in 8.17).
 
@@ -65,7 +65,7 @@ See `docs/proteus-packaging.md` for the full repeatable recipe and attribution r
 | 39 | NUCLEO-H503RB | STM32H503RBTx | 0 | 22 | — | missing_header_geometry |
 | 40 | NUCLEO-H533RE | STM32H533RETx | 0 | 22 | — | missing_header_geometry |
 | 41 | NUCLEO-H553ZG | STM32H553ZGTx | 0 | 58 | — | missing_header_geometry |
-| 42 | NUCLEO-H563ZI | STM32H563ZITx | 0 | 46 | — | missing_header_geometry |
+| 42 | NUCLEO-H563ZI | STM32H563ZITx | 240 | 46 | — | missing_physical |
 | 43 | NUCLEO-H5E5ZJ | STM32H5E5ZJTx | 0 | 58 | — | missing_header_geometry |
 | 44 | NUCLEO-H723ZG | STM32H723ZGTx | 240 | 29 | — | missing_physical |
 | 45 | NUCLEO-H743ZI | STM32H743ZITx | 240 | 50 | 70.0x137.34 | ready_for_gui |
@@ -103,8 +103,8 @@ See `docs/proteus-packaging.md` for the full repeatable recipe and attribution r
 | 77 | NUCLEO-U3A6ZH-Q | STM32U3A6ZHTxQ | 0 | 32 | — | missing_header_geometry |
 | 78 | NUCLEO-U3C5ZI-Q | STM32U3C5ZITxQ | 0 | 26 | — | missing_header_geometry |
 | 79 | NUCLEO-U545RE-Q | STM32U545RETxQ | 0 | 18 | — | missing_header_geometry |
-| 80 | NUCLEO-U575ZI-Q | STM32U575ZITxQ | 0 | 27 | — | missing_header_geometry |
-| 81 | NUCLEO-U5A5ZJ-Q | STM32U5A5ZJTxQ | 0 | 29 | — | missing_header_geometry |
+| 80 | NUCLEO-U575ZI-Q | STM32U575ZITxQ | 240 | 27 | — | missing_physical |
+| 81 | NUCLEO-U5A5ZJ-Q | STM32U5A5ZJTxQ | 240 | 29 | — | missing_physical |
 | 82 | NUCLEO-WB05KZ | STM32WB05KZVx | 0 | 21 | — | missing_header_geometry |
 | 83 | NUCLEO-WB07CC | STM32WB07CCVx | 0 | 29 | — | missing_header_geometry |
 | 84 | NUCLEO-WB09KE | STM32WB09KEVx | 0 | 21 | — | missing_header_geometry |
