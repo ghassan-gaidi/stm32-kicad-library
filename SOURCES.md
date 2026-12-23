@@ -49,6 +49,7 @@ vendor checkouts are not fetched by `scripts/fetch.sh`.
 | UM3115 STM32H5 Nucleo-144 board (MB1404), https://www.st.com/resource/en/user_manual/um3115-stm32h5-nucleo144-board-mb1404-stmicroelectronics.pdf | Rev 3 (Apr-2025) | (c) STMicroelectronics, no license stated | NUCLEO-H563ZI (Zio Tables 21-24 and morpho Table 25 pin tables, no geometry) |
 | UM3651 STM32H5 Nucleo-144 board (MB2321), https://www.st.com/resource/en/user_manual/um3651-stm32h5-nucleo144-board-mb2321-stmicroelectronics.pdf | Rev 1 (Nov-2026) | (c) STMicroelectronics, no license stated | NUCLEO-H553ZG (Arduino Tables 13-16, morpho Tables 17-18 and expansion Tables 19-20 pin tables, no geometry) |
 | UM3601 STM32H5 Nucleo-144 board (MB2129), https://www.st.com/resource/en/user_manual/um3601-stm32h5-nucleo144-board-mb2129-stmicroelectronics.pdf | Rev 1 (Feb-2026) | (c) STMicroelectronics, no license stated | NUCLEO-H5E5ZJ (Arduino Tables 13-16, morpho Tables 17-18 and expansion Tables 19-20 pin tables, no geometry) |
+| UM3599 STM32U3 Nucleo-144 board (MB2222), https://www.st.com/resource/en/user_manual/um3599-stm32u3-nucleo144-board-mb2222-stmicroelectronics.pdf | Rev 1 (Feb-2026) | (c) STMicroelectronics, no license stated | NUCLEO-U3C5ZI-Q (Arduino Tables 11-14, morpho Table 15 and footprint Table 16 pin tables, no geometry) |
 
 Updating a source: bump the commit in `sources.json` (and this table), run
 `bash scripts/rebuild.sh`, and review `data/canonical/conflicts.csv` plus

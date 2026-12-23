@@ -5,8 +5,8 @@ Boards: **104**
 | Status | Boards | Meaning |
 |---|---|---|
 | ready_for_gui | 12 | header pins + physical outline available |
-| missing_header_geometry | 41 | MCU used pins only; headers must be added in the GUI |
-| missing_physical | 51 | header pins exist, outline or pad geometry is missing |
+| missing_header_geometry | 40 | MCU used pins only; headers must be added in the GUI |
+| missing_physical | 52 | header pins exist, outline or pad geometry is missing |
 
 All devices are schematic/PCB only: `PRIMITIVE=NULL`, `VSM=N/A` (no STM32 VSM in 8.17).
 
@@ -101,7 +101,7 @@ See `docs/proteus-packaging.md` for the full repeatable recipe and attribution r
 | 75 | NUCLEO-U366RE-Q | STM32U366RETxQ | 0 | 16 | — | missing_header_geometry |
 | 76 | NUCLEO-U385RG-Q | STM32U385RGTxQ | 0 | 19 | — | missing_header_geometry |
 | 77 | NUCLEO-U3A6ZH-Q | STM32U3A6ZHTxQ | 0 | 32 | — | missing_header_geometry |
-| 78 | NUCLEO-U3C5ZI-Q | STM32U3C5ZITxQ | 0 | 26 | — | missing_header_geometry |
+| 78 | NUCLEO-U3C5ZI-Q | STM32U3C5ZITxQ | 172 | 26 | — | missing_physical |
 | 79 | NUCLEO-U545RE-Q | STM32U545RETxQ | 0 | 18 | — | missing_header_geometry |
 | 80 | NUCLEO-U575ZI-Q | STM32U575ZITxQ | 240 | 27 | — | missing_physical |
 | 81 | NUCLEO-U5A5ZJ-Q | STM32U5A5ZJTxQ | 240 | 29 | — | missing_physical |
