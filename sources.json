@@ -231,6 +231,18 @@
       ]
     },
     {
+      "name": "UM2408 STM32H7 Nucleo-144 boards (MB1363)",
+      "url": "https://www.st.com/resource/en/user_manual/um2408-stm32h7-nucleo144-boards-mb1363-stmicroelectronics.pdf",
+      "commit": "Rev 6 (Feb-2025)",
+      "license": "(c) STMicroelectronics, no license stated; factual pin assignments only",
+      "used_for": "vendor header pin tables and geometry via scripts/vendor (curated)",
+      "boards": [
+        "nucleo-h745zi-q",
+        "nucleo-h755zi-q",
+        "nucleo-h7a3zi-q"
+      ]
+    },
+    {
       "name": "OLIMEX/OLIMEXINO-STM32F3",
       "url": "https://github.com/OLIMEX/OLIMEXINO-STM32F3",
       "commit": "0284b217ba395e54405febc39ebc37b7aefb7881",
