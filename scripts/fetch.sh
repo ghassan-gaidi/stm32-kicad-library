@@ -7,7 +7,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT"
 
-RESEARCH_ROOT="${STM32_RESEARCH_RESOURCES:-$HOME/stm32-proteus-research/resources}"
+RESEARCH_ROOT="${STM32_RESEARCH_RESOURCES:-$HOME/stm32-kicad-research/resources}"
 mkdir -p data/raw
 
 python3 - "$RESEARCH_ROOT" <<'PY'

@@ -1,4 +1,4 @@
-"""Shared helpers for the STM32 Proteus library pipeline.
+"""Shared helpers for the STM32 KiCad library pipeline.
 
 Constants, pinned-source metadata, slugging, part-number expansion, and
 deterministic JSON output. Standard library only.
@@ -18,7 +18,9 @@ CURATED = ROOT / "data" / "curated"
 CANON_BOARDS = CANONICAL / "boards"
 CANON_MCUS = CANONICAL / "mcus"
 GEN = ROOT / "gen"
-DXF = ROOT / "dxf"
+KICAD = ROOT / "kicad"
+KICAD_SYMBOLS = KICAD / "symbols"
+KICAD_FOOTPRINTS = KICAD / "footprints" / "STM32_Boards.pretty"
 
 _SCHEMA_VERSION = "1.0"
 

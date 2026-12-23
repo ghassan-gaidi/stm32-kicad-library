@@ -3,7 +3,7 @@
 All rebuild inputs are pinned by commit. `sources.json` is the machine-readable
 copy used by `scripts/fetch.sh` and by provenance recorded in canonical output.
 Research clones live outside the repository (default
-`~/stm32-proteus-research/resources`); they are symlinked into `data/raw/`.
+`~/stm32-kicad-research/resources`); they are symlinked into `data/raw/`.
 `resources/` and `data/raw/` are never committed.
 
 | Repo | URL | Commit | License |
@@ -15,6 +15,11 @@ Research clones live outside the repository (default
 | Kicad-STM32 (piit79) | https://github.com/piit79/Kicad-STM32 | a6735f09fd0b003810c872f5f54c5c9e6135c137 | none stated |
 | kicad-footprints | https://gitlab.com/kicad/libraries/kicad-footprints | 99c3ec924043f946957f50630b653cc6698d877a | CC-BY-SA-4.0 |
 | kicad-symbols | https://gitlab.com/kicad/libraries/kicad-symbols | eaf473e70f034e0b6dd369d213b8aab9687d7d8b | CC-BY-SA-4.0 |
+
+The MCU symbol generator also reads the locally installed KiCad 10 stock
+libraries (`MCU_ST_STM32*.kicad_sym`) to reuse their `Footprint` and
+`Datasheet` property values for matching concrete parts; no stock symbol
+drawings are copied.
 
 ## Vendor sources (curated tier)
 

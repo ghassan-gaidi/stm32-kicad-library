@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Generate KiCad 6+ `.kicad_sym` symbols from canonical board documents.
+"""Generate STM32_Boards.kicad_sym from canonical board documents.
 
-Symbols use header pins when physical pin data exists, otherwise the board's
-documented used-pin list. Output is deterministic and requires no KiCad binary.
+Only boards with real pin data are emitted: header-mapped boards use their
+connector pins (connector-prefixed pin numbers when headers share positions),
+other boards use their documented MCU used-pin list.  Boards with no pin data
+are omitted instead of emitting stubs.
 """
 from __future__ import annotations
 
@@ -10,98 +12,128 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from pylib import CANON_BOARDS, GEN, load_json  # noqa: E402
+from kicad_common import base_symbol, clean_pin_name, symbol_library  # noqa: E402
+from pylib import CANON_BOARDS, KICAD_SYMBOLS, load_json  # noqa: E402
+
+LIB_NAME = "STM32_Boards"
 
 
-def symbol_pins(doc):
+def symbol_name(doc: dict) -> str:
+    name = doc["identity"]["name"]
+    cleaned = "".join(ch if ch.isalnum() or ch in "._-" else "_" for ch in name)
+    cleaned = "_".join(part for part in cleaned.split("_") if part)
+    return cleaned or doc["identity"]["slug"]
+
+
+def used_pin_number(raw: str) -> str:
+    return clean_pin_name({"name": raw, "name_base": raw}) or raw
+
+
+def board_pins(doc: dict) -> list[dict]:
     pins = []
     if doc["headers"]:
+        positions = [str(pin["position"]) for header in doc["headers"] for pin in header["pins"]]
+        prefixed = len(positions) != len(set(positions))
         for header in doc["headers"]:
             for pin in header["pins"]:
-                pins.append((pin["pn"] or (pin["names"][0] if pin["names"] else ""), pin["position"], pin["power"]))
-    else:
-        for pin in doc["used_pins"]:
-            if pin["kind"] == "virtual":
-                continue
-            pins.append((pin["pin"], pin["pin"], pin["kind"] == "power"))
-    if not pins:
-        pins = [(doc["mcu"]["part_number"] or "NC", "1", False)]
-    return pins[:128]
+                number = f"{header['name']}-{pin['position']}" if prefixed else str(pin["position"])
+                pn = pin.get("pn")
+                if pn:
+                    pins.append(
+                        {
+                            "number": number,
+                            "name": pn,
+                            "type": "power_in" if pin.get("power") else "bidirectional",
+                            "alternates": [],
+                        }
+                    )
+                else:
+                    pins.append({"number": number, "name": "NC", "type": "no_connect", "alternates": []})
+        return pins
 
-
-def emit_symbol(name: str, doc) -> str:
-    pins = symbol_pins(doc)
-    half = (len(pins) + 1) // 2
-    left = pins[:half]
-    right = pins[half:]
-    spacing = 2.54
-    rows = max(len(left), len(right), 1)
-    height = rows * spacing + spacing * 2
-    width = 20.32
-    escape = name.replace('"', "")
-
-    lines = [
-        "(kicad_symbol_lib (version 20211014) (generator stm32_proteus)",
-        f'  (symbol "{escape}"',
-        "    (pin_names (offset 1.016))",
-        "    (in_bom yes) (on_board yes)",
-        f'    (property "Reference" "U" (at 0 {height / 2 + 2.54:.2f} 0)',
-        "      (effects (font (size 1.27 1.27)))",
-        "    )",
-        f'    (property "Value" "{escape}" (at 0 {-height / 2 - 2.54:.2f} 0)',
-        "      (effects (font (size 1.27 1.27)))",
-        "    )",
-        f'    (property "Footprint" "{escape}" (at 0 0 0)',
-        "      (effects (font (size 1.27 1.27)) hide)",
-        "    )",
-        f'    (property "Datasheet" "{doc["identity"]["url"] or ""}" (at 0 0 0)',
-        "      (effects (font (size 1.27 1.27)) hide)",
-        "    )",
-        f'    (symbol "{escape}_0_1"',
-        f"      (rectangle (start {-width / 2:.2f} {height / 2:.2f}) (end {width / 2:.2f} {-height / 2:.2f})",
-        "        (stroke (width 0.254) (type default))",
-        "        (fill (type background))",
-        "      )",
-        "    )",
-        f'    (symbol "{escape}_1_1"',
-    ]
-
-    for index, (pin_name, number, power) in enumerate(left):
-        y = height / 2 - spacing * (index + 1)
-        lines.extend(
-            pin_block(pin_name, number, "power_in" if power else "bidirectional", -width / 2 - 2.54, y, 0)
+    groups: dict[str, list[dict]] = {}
+    order: list[str] = []
+    for pin in doc["used_pins"]:
+        raw = pin["pin"]
+        # CubeMX virtual signals (VP_SYS_VS_*, VP_TIM*_VS_*) are not physical pins.
+        if raw.startswith("VP_"):
+            continue
+        if raw not in groups:
+            groups[raw] = []
+            order.append(raw)
+        groups[raw].append(pin)
+    used_numbers: dict[str, int] = {}
+    for raw in order:
+        entries = groups[raw]
+        chosen = next((entry for entry in entries if entry.get("label")), entries[0])
+        number = used_pin_number(raw)
+        if number in used_numbers:
+            used_numbers[number] += 1
+            number = f"{number}_{used_numbers[number]}"
+        else:
+            used_numbers[number] = 1
+        pins.append(
+            {
+                "number": number,
+                "name": chosen.get("label") or raw,
+                "type": "bidirectional",
+                "alternates": [],
+            }
         )
-    for index, (pin_name, number, power) in enumerate(right):
-        y = height / 2 - spacing * (index + 1)
-        lines.extend(
-            pin_block(pin_name, number, "power_in" if power else "bidirectional", width / 2 + 2.54, y, 180)
-        )
-
-    lines.extend(["    )", "  )", ")"])
-    return "\n".join(lines) + "\n"
+    return pins
 
 
-def pin_block(pin_name, number, electrical, x, y, angle):
-    name = str(pin_name or "NC").replace('"', "")
-    num = str(number).replace('"', "")
-    return [
-        f'      (pin {electrical} line (at {x:.2f} {y:.2f} {angle}) (length 2.54)',
-        f'        (name "{name}" (effects (font (size 1.27 1.27))))',
-        f'        (number "{num}" (effects (font (size 1.27 1.27))))',
-        "      )",
-    ]
+def board_description(doc: dict) -> str:
+    identity = doc["identity"]
+    parts = [f"{identity.get('vendor') or 'Generic'} {identity['name']} board"]
+    mcu = doc.get("mcu") or {}
+    if mcu.get("part_number"):
+        parts.append(mcu["part_number"])
+    return ", ".join(parts)
+
+
+def board_keywords(doc: dict) -> str:
+    identity = doc["identity"]
+    return " ".join(
+        part for part in ("STM32", identity.get("vendor"), identity.get("kind"), "board") if part
+    )
 
 
 def main():
-    out = GEN / "kicad"
-    out.mkdir(parents=True, exist_ok=True)
-    count = 0
+    blocks = []
+    emitted = 0
+    skipped = 0
+    with_footprint = 0
     for path in sorted(CANON_BOARDS.glob("*.json")):
         doc = load_json(path)
+        pins = board_pins(doc)
+        if not pins:
+            skipped += 1
+            continue
         slug = doc["identity"]["slug"]
-        (out / f"{slug}.kicad_sym").write_text(emit_symbol(doc["identity"]["name"], doc), encoding="utf-8")
-        count += 1
-    print(f"generate_kicad_sym: {count} symbols in {out}")
+        footprint = f"{LIB_NAME}:{slug}" if doc["physical"]["pads"] else ""
+        if footprint:
+            with_footprint += 1
+        block, _ = base_symbol(
+            symbol_name(doc),
+            doc["identity"]["name"],
+            pins,
+            footprint,
+            doc["identity"].get("url") or "",
+            board_description(doc),
+            board_keywords(doc),
+        )
+        blocks.append(block)
+        emitted += 1
+
+    KICAD_SYMBOLS.mkdir(parents=True, exist_ok=True)
+    (KICAD_SYMBOLS / f"{LIB_NAME}.kicad_sym").write_text(
+        symbol_library(LIB_NAME, blocks), encoding="utf-8"
+    )
+    print(
+        f"generate_kicad_sym: {emitted} board symbols in {KICAD_SYMBOLS / f'{LIB_NAME}.kicad_sym'} "
+        f"({skipped} zero-pin boards omitted, {with_footprint} paired with footprints)"
+    )
     return 0
 
 

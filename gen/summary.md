@@ -1,11 +1,15 @@
-# STM32 Proteus library — build summary
+# STM32 KiCad library — build summary
 
-- Boards: **460**
+- Boards (canonical): **460**
+- Board symbols (boards with real pin data): **243** (83 header-mapped)
+- Board footprints (measured pads): **31** (24 with measured outline, 7 pads-only)
+- MCU family libraries: **28**
+- Concrete MCU symbols: **2940** (545 shared parent symbols)
 - MCU documents: **2282**
 - MCU union (ST aliases + embassy chips): **3114**
 - Logged conflicts: **220**
-- Boards with physical outline: **27/460**
-- Boards with header pin maps: **83/460**
+- MCU footprint mapping: official symbols **2290**, unique package match **374**, unmapped **276**
+- MCU symbols with ST datasheet URL: **2290**
 
 ## Boards by batch
 
@@ -29,11 +33,14 @@
 
 ## Known gaps
 
-- ST `.ioc` files describe used pins and labels, not physical header geometry;
-  ST boards therefore have `headers: []` and `physical: null` rather than guessed data.
-- Physical outline/pads exist only where a KiCad footprint matched (Batch 1 cards).
+- Boards with no pin data are omitted from `STM32_Boards.kicad_sym` rather than emitted as stubs.
+- Footprints are emitted only where measured pad coordinates exist (`kicad/footprints/STM32_Boards.pretty`);
+  the measured board outline is drawn on `Edge.Cuts` where available (pads-only footprints omit it).
+  Boards without pad data leave the symbol `Footprint` property blank and are listed in `gen/missing_dims.csv`.
+- MCU symbols without a matching stock KiCad footprint (official symbol name or unique package match)
+  leave the `Footprint` property blank and are listed in `gen/unmatched_footprints.csv`.
+- ST datasheet URLs come from matching official KiCad STM32 symbols; unmatched parts leave `Datasheet` blank.
 - F1 parts have no AF indices in the sources (AFIO remap instead), so their AF lists are empty.
-- The Proteus `.LIB`/`.IDX` packaging itself is GUI-only and is not automated (EULA §6).
 
 ## Conflicts
 

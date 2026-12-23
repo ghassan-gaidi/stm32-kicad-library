@@ -1,88 +1,110 @@
-# STM32 → Proteus Library
+# STM32 KiCad Library
 
-**A reproducible, provenance-tracked data pipeline that turns upstream STM32 sources into canonical part data, pinout tables, KiCad symbols/footprints and DXF board outlines — input for building STM32 board and MCU devices in Proteus.**
-
-[![Boards](https://img.shields.io/badge/boards-460-1f6feb?style=flat-square)](#coverage)
-[![MCU documents](https://img.shields.io/badge/MCU%20documents-2282-1f6feb?style=flat-square)](#coverage)
-[![Pinout tables](https://img.shields.io/badge/pinout%20tables-460-2ea043?style=flat-square)](#what-you-get)
-[![DXF outlines](https://img.shields.io/badge/DXF%20outlines-460-2ea043?style=flat-square)](#what-you-get)
-[![Rebuild](https://img.shields.io/badge/rebuild-deterministic-8250df?style=flat-square)](#quick-start)
-[![Proteus](https://img.shields.io/badge/Proteus-8.17%20(target)-e36209?style=flat-square)](#proteus-packaging)
-
----
-
-## Why
-
-Proteus ships no STM32 board cards and only partial MCU models. Hand-drawing a
-Nucleo-144 symbol pin by pin is slow and easy to get wrong. The upstream data
-already exists — ST's pin database, Embassy's generated register metadata,
-PlatformIO's board manifests, STM32duino variants and KiCad's footprint
-libraries — but it is scattered, in different formats, and sometimes
-contradicts itself.
-
-This project normalizes all of it into **one canonical document per board and
-per MCU**, records where every field came from, logs every disagreement instead
-of hiding it, and derives the artifacts you actually need from that canon:
+**The biggest STM32 symbol library for KiCad** — 2,940 concrete STM32 MCU
+symbols across 28 family libraries, plus 243 STM32 board symbols and 31
+measured board footprints, generated reproducibly from pinned upstream data.
 
 | Artifact | Count | Path |
 |---|---|---|
-| Canonical board documents | 460 | `data/canonical/boards/` |
-| Canonical MCU documents | 2282 | `data/canonical/mcus/` |
-| Pinout tables (order, pin no., name, Arduino alias, AF) | 460 | `gen/pinout/<slug>.csv` |
-| KiCad schematic symbols | 460 | `gen/kicad/<slug>.kicad_sym` |
-| KiCad footprints | 460 | `gen/kicad/<slug>.kicad_mod` |
-| DXF R12 board outlines | 460 | `dxf/<slug>.dxf` |
-| Proteus packaging manifests | 6 batches | `proteus/batch-N/` |
+| MCU family symbol libraries | 28 | `kicad/symbols/STM32_MCU_*.kicad_sym` |
+| Concrete MCU symbols | 2,940 | (plus 545 shared parent symbols with `extends`) |
+| Board symbol library | 1 | `kicad/symbols/STM32_Boards.kicad_sym` |
+| Board symbols (boards with real pin data) | 243 | in `STM32_Boards.kicad_sym` |
+| Measured board footprints | 31 | `kicad/footprints/STM32_Boards.pretty/` (24 with Edge.Cuts outline, 7 pads-only) |
+| Pinout tables | 460 | `gen/pinout/<slug>.csv` + `.md` |
+| Canonical board / MCU documents | 460 / 2,282 | `data/canonical/` |
 
-Nothing in `data/canonical/`, `gen/`, `dxf/` or `proteus/` is hand-edited: it is
-all rewritten by `make rebuild` from committed sources.
+## Why
 
-## Quick start
+Official KiCad libraries cover 2,290 STM32 part symbols and 13 ST modules with
+little board-level coverage. This project normalizes ST pin data, ST board
+`.ioc` files, vendor header maps, PlatformIO metadata, Arduino pin names and
+KiCad footprint geometry into one canonical document per board and MCU, records
+where every field came from, and generates installable KiCad 10 libraries:
+
+- **MCU symbols** (`STM32_MCU_<family>.kicad_sym`): one symbol per concrete
+  part name (`st_ref_name` expansion). Parts sharing a pinout use a parent
+  symbol with `extends` leaves; pin electrical types come from ST pin data
+  (`I/O`→bidirectional, `Power`→power_in, `Reset`/`Boot`→input, `NC`→no_connect);
+  alternate pin names come from ST signals. Stock KiCad `Footprint`/`Datasheet`
+  values are reused for matching parts (2,290), unique package matches add 374,
+  and the remaining 276 are left blank and listed in
+  [`gen/unmatched_footprints.csv`](gen/unmatched_footprints.csv).
+- **Board symbols** (`STM32_Boards.kicad_sym`): only the 243 boards with real
+  pin data; header-mapped boards use connector-prefixed pin numbers
+  (`CN7-1` style) when headers share positions. The 217 zero-pin boards are
+  omitted rather than emitted as stubs.
+- **Board footprints** (`STM32_Boards.pretty`): only the 31 boards with measured
+  pad coordinates, emitted with pads matching the symbol pin numbers; the
+  measured board outline is drawn on `Edge.Cuts` for the 24 that have one (7
+  Nucleo-32 boards are pads-only, outline unknown and not guessed). Mounting
+  holes are included where measured.
+
+Nothing in `data/canonical/`, `gen/`, or `kicad/` is hand-edited; it is all
+rewritten by `make rebuild` from committed inputs. Human inputs are
+`data/curated/`, `scripts/`, `sources.json`, `SOURCES.md` and `docs/`.
+
+## Install
+
+Release packages are self-contained; from a checkout you can add the
+libraries directly:
+
+1. Symbol libraries: **Preferences → Manage Symbol Libraries → Add Existing**
+   and add every `.kicad_sym` from `kicad/symbols/` (nickname = filename
+   without extension, e.g. `STM32_MCU_F1`, `STM32_Boards`).
+2. Footprint library: **Preferences → Manage Footprint Libraries → Add
+   Existing** and add `kicad/footprints/STM32_Boards.pretty` with nickname
+   `STM32_Boards`.
+
+See [`docs/tooling.md`](docs/tooling.md) for tool versions and verification.
+
+## Rebuild
 
 ```bash
-git clone <this-repo> && cd STM32-Proteus-Library-project
-
 make rebuild        # fetch → normalize → validate → generate → report
-make verify         # 12 acceptance checks over the generated output
+make verify         # coverage + kicad-cli parse/upgrade/SVG checks
 ```
 
-`make rebuild` is idempotent. Run any single stage when iterating:
+Requirements: `python3` (stdlib only), `git`, `bash`, KiCad 10 stock libraries
+for generation, and `kicad-cli` (via PATH or Flatpak `org.kicad.KiCad`) for
+`make verify`. `make rebuild` is idempotent; single stages:
 
 ```bash
-make fetch        # clone/pin upstream repos into ~/stm32-proteus-research
+make fetch        # clone/pin upstream repos into ~/stm32-kicad-research
 make normalize    # parse every source, merge into data/canonical/
 make validate     # JSON-schema validate every canonical document
-make generate     # pinout CSV, KiCad sym/mod, DXF, 3D manifest, Proteus manifests
-make report       # gen/summary.md, conflicts.csv, verify_outputs.py
+make generate     # pinout tables, MCU/board symbol libraries, board footprints
+make report       # gen/summary.md, conflicts.csv, gen/verification.md
+make verify       # coverage + kicad-cli parse/upgrade/SVG checks
+make package      # dist/stm32-kicad-library-v1.0.0.zip + .sha256
 ```
 
-Requirements: `python3` (stdlib only), `git`, and `bash`. No network access is
-needed after `make fetch` — every source is pinned by commit in
-[`sources.json`](sources.json).
+`make package` bundles the symbol libraries, measured footprints, representative
+SVG previews, `sym-lib-table`/`fp-lib-table` snippets (using `${STLIB}`), install
+instructions and per-source NOTICE under `dist/`.
 
 ## Pipeline
 
 ```mermaid
 flowchart LR
     subgraph SRC["Pinned sources"]
-      A1["STM32_open_pin_data<br/>ST pin DB"]
-      A2["STM32 .ioc files<br/>boards"]
-      A3["stm32-data-generated<br/>Embassy AF"]
-      A4["platform-ststm32<br/>board metadata"]
-      A5["Arduino_Core_STM32<br/>variant names"]
-      A6["Kicad-STM32<br/>+ kicad-footprints/symbols"]
+      A1["STM32_open_pin_data<br/>ST pin DB + .ioc"]
+      A2["stm32-data-generated<br/>Embassy AF"]
+      A3["platform-ststm32<br/>board metadata"]
+      A4["Arduino_Core_STM32<br/>variant names"]
+      A5["Kicad-STM32 + kicad libs<br/>footprint geometry"]
+      A6["Vendor manuals / schematics<br/>curated headers"]
     end
-
     A1 & A2 & A3 & A4 & A5 & A6 --> N["parse_*.py<br/>normalize"]
     N --> M["merge.py<br/>field-wise precedence"]
     M --> C[("data/canonical<br/>boards + mcus")]
-    C --> V{"JSON Schema<br/>validate"}
+    C --> V["JSON Schema validate"]
     V --> G["generate_*.py"]
-    G --> O1["gen/pinout/*.csv"]
-    G --> O2["gen/kicad/*.kicad_sym / .kicad_mod"]
-    G --> O3["dxf/*.dxf"]
-    G --> O4["proteus/batch-*<br/>manifests"]
-    G --> R["gen/summary.md<br/>conflicts.csv"]
+    G --> O1["kicad/symbols/*.kicad_sym"]
+    G --> O2["kicad/footprints/*.pretty"]
+    G --> O3["gen/pinout/*.csv + .md"]
+    G --> R["gen/summary.md + mapping reports"]
+    O1 & O2 --> K["kicad-cli verify<br/>parse/upgrade/SVG"]
 ```
 
 Every canonical document carries a `provenance` map naming the source repo,
@@ -94,82 +116,69 @@ commit and license for each field group, so a value can always be traced back.
 data/normalized/       intermediate per-source extracts (regenerated)
 data/canonical/        canonical boards + MCUs (regenerated, committed)
   conflicts.csv        every field where sources disagreed, with the winner
-gen/                   pinout CSVs, KiCad symbols/footprints, summary report
-dxf/                   R12 outlines for schematic body / PCB edge
-proteus/batch-N/       per-batch Proteus packaging work lists
+data/curated/          manually transcribed vendor header pin tables / outlines
+gen/                   pinout tables, summary, verification, mapping reports
+kicad/                 generated installable KiCad libraries
+  symbols/             28 MCU family libs + STM32_Boards.kicad_sym
+  footprints/          STM32_Boards.pretty (31 measured boards)
 schema/                JSON Schemas + validate.py
-scripts/               fetch, parse, merge, generate, report, verify
-docs/                  plan, specs, tooling notes, Proteus recipe
-validation/            last rebuild + verification logs
+scripts/               fetch, parse, merge, generate, report, verify, package
+docs/                  plan, specs, tooling notes
+SOURCES.md             pinned sources, commits, licenses
 ```
 
-## Coverage
+## Coverage and known gaps
 
-Boards are split into five packaging batches, smallest and best-documented
-first:
+- **MCU coverage:** 2,940 concrete parts across 28 families (C0, F0, F1, F2,
+  F3, F4, F7, G0, G4, H5, H7, L0, L1, L4, L4+, L5, MP1, MP2, N6, U0, U3, U5,
+  WB, WB0, WBA, WL, WL3, WL4), including newer families missing from the stock
+  KiCad STM32 libraries.
+- **Board coverage:** 243 of 460 canonical boards have real pin data today (83
+  header-mapped from vendor manuals/schematics, 160 from ST `.ioc` used pins).
+  The remaining 217 have no pin source yet and are omitted, not stubbed.
+- **Footprint gaps:** 276 MCU symbols have no matching stock footprint (new
+  packages / BGA variants) and are listed in
+  [`gen/unmatched_footprints.csv`](gen/unmatched_footprints.csv); 31 boards
+  have measured pads (`gen/missing_dims.csv` lists the gaps, including 3 WeAct
+  boards with an outline but no pad coordinates and 7 pads-only Nucleo-32
+  boards without an outline).
+- **Datasheets:** 2,290 concrete MCU symbols reuse the official KiCad ST
+  datasheet URL; unmatched parts leave the property blank.
+- **F1 AF numbers:** upstream sources encode F1 alternate functions as AFIO
+  remaps, not AF indices, so those AF lists are empty.
 
-| Batch | Content | Boards | Status |
-|---|---|---|---|
-| 1 | Third-party pills & small cards (BluePill, BlackPill, Maple, WeAct, Olimex, STM32-E407…) | 22 | 11 `ready_for_gui`, 11 need header geometry |
-| 2 | Nucleo boards | 104 | MCU data complete, headers pending |
-| 3 | Discovery kits | 165 | MCU data complete, headers pending |
-| 4 | Evaluation / expansion boards | 169 | MCU data complete, headers pending |
-| 5 | MCU-centric parts | 2039 parts | pin data from canonical MCU docs |
+Missing data is left blank or tagged, never guessed.
 
-Aggregate numbers and the conflict table live in
-[`gen/summary.md`](gen/summary.md); per-batch status in
-`proteus/batch-N/MANIFEST.md`.
-
-### Known gaps (deliberate, not guessed)
-
-- **Header geometry.** ST `.ioc` files list *used* pins and labels, never
-  physical header positions, so ST boards carry `headers: []` and
-  `physical: null`. A board is only marked `ready_for_gui` when a measured
-  outline and header map exist.
-- **Physical outlines** exist for the 11 Batch-1 cards that matched a KiCad
-  footprint; the rest are placeholders.
-- **F1 AF numbers.** The upstream sources encode F1 alternate functions as
-  AFIO remaps, not AF indices, so those lists are empty rather than invented.
-- **VSM simulation.** Proteus has no STM32 VSM model; all parts are
-  `PRIMITIVE = NULL`, `VSM = N/A`.
-
-Missing data is tagged in the canonical document, never defaulted to a
-plausible-looking value.
-
-## Proteus packaging
-
-Proteus device libraries (`.LIB` + `.IDX`) are undocumented binaries that only
-the GUI writes, and reverse-engineering them is prohibited by the Proteus EULA
-§6. This repository therefore stops at the **inputs**: ordered work lists per
-batch, validated pin order, symbol, footprint and outline. The final
-`Library → Make Device` pass is a documented manual procedure —
-see [`docs/proteus-packaging.md`](docs/proteus-packaging.md), including the
-attempted `Xvfb` + `xdotool` automation and why it was rejected.
-
-## Sources & attribution
+## Sources, attribution and licenses
 
 Rebuild inputs are pinned by commit in [`sources.json`](sources.json) and listed
 with commits and licenses in [`SOURCES.md`](SOURCES.md). Research clones are
-kept outside the repo (`~/stm32-proteus-research/resources`) and symlinked into
+kept outside the repo (`~/stm32-kicad-research/resources`) and symlinked into
 `data/raw/`, which is never committed.
 
 - ST pin/signal data — BSD-3-Clause (STMicroelectronics)
-- Embassy AF numbers — reference-only; source repo states no license
+- Embassy AF numbers — reference-only; upstream states no license (AF numbers
+  are not copied into the KiCad footprint values; only used in pinout tables)
 - PlatformIO metadata — Apache-2.0
 - STM32duino pin names — BSD-3-Clause (per-file)
-- piit79 `Kicad-STM32` geometry — no license file found; derived physical data kept segregated and attributed, 3D binaries not redistributed
-- KiCad libraries — CC-BY-SA-4.0 (with KiCad exception) where used
+- piit79 `Kicad-STM32` geometry — no license file found; used only where
+  already present in canonical data with attribution
+- KiCad libraries (stock footprints/symbols; footprint reference names and
+  datasheet URLs) — CC-BY-SA-4.0 with KiCad exception
+- Vendor manuals/pin tables (curated headers) — cited in `SOURCES.md`
 
-Because derived KiCad artifacts inherit upstream licenses, **this repository
-carries no blanket license of its own**; check the per-field `provenance` entry
-and the table above before redistributing a given file.
+Because generated artifacts derive from multiple upstream licenses, **this
+repository carries no blanket license of its own**; check `SOURCES.md`, the
+per-field `provenance` entries in canonical JSON, and the per-source NOTICE in
+release packages before redistributing a given file.
 
 ## Documentation
 
 | Document | Contents |
 |---|---|
-| [`docs/plans/stm32-proteus-library.md`](docs/plans/stm32-proteus-library.md) | phase plan and current task state |
-| [`docs/specs/canonical-board-schema.md`](docs/specs/canonical-board-schema.md) | canonical board document contract |
-| [`docs/tooling.md`](docs/tooling.md) | toolchain, scripts and determinism notes |
-| [`docs/proteus-packaging.md`](docs/proteus-packaging.md) | manual `.LIB`/`.IDX` recipe and Make Device steps |
+| [`docs/plans/stm32-kicad-library.md`](docs/plans/stm32-kicad-library.md) | plan, current state, remaining manual transcription work |
+| [`docs/specs/canonical-board-schema.md`](docs/specs/canonical-board-schema.md) | canonical document contract |
+| [`docs/tooling.md`](docs/tooling.md) | toolchain, KiCad CLI validation, determinism notes |
 | [`SOURCES.md`](SOURCES.md) | pinned sources, commits, licenses |
+| [`gen/summary.md`](gen/summary.md) | build summary and conflict table |
+| [`gen/verification.md`](gen/verification.md) | latest acceptance checks |

@@ -39,14 +39,12 @@ validate_output() {
 }
 
 generate_output() {
-  rm -rf gen/pinout gen/kicad dxf
-  mkdir -p gen/pinout gen/kicad dxf
+  rm -rf gen/pinout gen/kicad gen/footprint_mapping.csv gen/unmatched_footprints.csv kicad
+  mkdir -p gen/pinout kicad/symbols kicad/footprints
   "$PY" scripts/generate_pinout.py
+  "$PY" scripts/generate_kicad_mcu.py
   "$PY" scripts/generate_kicad_sym.py
   "$PY" scripts/generate_kicad_mod.py
-  "$PY" scripts/generate_dxf.py
-  "$PY" scripts/generate_3d_manifest.py
-  "$PY" scripts/generate_proteus_manifest.py
 }
 
 write_report() {

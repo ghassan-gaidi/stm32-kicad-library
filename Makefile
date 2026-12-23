@@ -1,4 +1,4 @@
-.PHONY: rebuild fetch normalize validate generate report verify clean
+.PHONY: rebuild fetch normalize validate generate report verify package clean
 
 rebuild:
 	bash scripts/rebuild.sh
@@ -21,7 +21,10 @@ report:
 verify:
 	bash scripts/rebuild.sh verify
 
+package:
+	python3 scripts/package_release.py
+
 clean:
 	rm -f data/normalized/*.json
 	rm -f data/canonical/boards/*.json data/canonical/mcus/*.json
-	rm -rf gen/pinout gen/kicad dxf
+	rm -rf gen/pinout gen/kicad gen/footprint_mapping.csv gen/unmatched_footprints.csv kicad
