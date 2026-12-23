@@ -279,6 +279,26 @@
       ]
     },
     {
+      "name": "UM3651 STM32H5 Nucleo-144 board (MB2321)",
+      "url": "https://www.st.com/resource/en/user_manual/um3651-stm32h5-nucleo144-board-mb2321-stmicroelectronics.pdf",
+      "commit": "Rev 1 (Nov-2026)",
+      "license": "(c) STMicroelectronics, no license stated; factual pin assignments only",
+      "used_for": "vendor header pin tables and geometry via scripts/vendor (curated)",
+      "boards": [
+        "nucleo-h553zg"
+      ]
+    },
+    {
+      "name": "UM3601 STM32H5 Nucleo-144 board (MB2129)",
+      "url": "https://www.st.com/resource/en/user_manual/um3601-stm32h5-nucleo144-board-mb2129-stmicroelectronics.pdf",
+      "commit": "Rev 1 (Feb-2026)",
+      "license": "(c) STMicroelectronics, no license stated; factual pin assignments only",
+      "used_for": "vendor header pin tables and geometry via scripts/vendor (curated)",
+      "boards": [
+        "nucleo-h5e5zj"
+      ]
+    },
+    {
       "name": "OLIMEX/OLIMEXINO-STM32F3",
       "url": "https://github.com/OLIMEX/OLIMEXINO-STM32F3",
       "commit": "0284b217ba395e54405febc39ebc37b7aefb7881",
