@@ -44,6 +44,7 @@ vendor checkouts are not fetched by `scripts/fetch.sh`.
 | UM3256 STM32 Nucleo-64 boards (MB1932), https://www.st.com/resource/en/user_manual/um3256-stm32-nucleo64-boards-mb1932-stmicroelectronics.pdf | Rev 2 (Sep-2025) | (c) STMicroelectronics, no license stated | NUCLEO-U031R8 and NUCLEO-U083RC (Arduino Table 10 and morpho Table 11 pin tables, no geometry) |
 | UM2592 STM32WL Nucleo-64 board (MB1389), https://www.st.com/resource/en/user_manual/um2592-stm32wl-nucleo64-board-mb1389-stmicroelectronics.pdf | Rev 4 (Nov-2025) | (c) STMicroelectronics, no license stated | NUCLEO-WL55JC1 and NUCLEO-WL55JC2 (Arduino Table 17 and morpho Table 18 pin tables, no geometry) |
 | UM2408 STM32H7 Nucleo-144 boards (MB1363), https://www.st.com/resource/en/user_manual/um2408-stm32h7-nucleo144-boards-mb1363-stmicroelectronics.pdf | Rev 6 (Feb-2025) | (c) STMicroelectronics, no license stated | NUCLEO-H745ZI-Q, NUCLEO-H755ZI-Q and NUCLEO-H7A3ZI-Q (Zio Tables 17/18 and morpho Table 19 pin tables, no geometry) |
+| UM2179 STM32 Nucleo-144 boards (MB1312), https://www.st.com/resource/en/user_manual/um2179-stm32-nucleo144-boards-mb1312-stmicroelectronics.pdf | Rev 10 (Oct-2025) | (c) STMicroelectronics, no license stated | NUCLEO-L496ZG, L496ZG-P, L4A6ZG, L4P5ZG, L4R5ZI and L4R5ZI-P (Zio Table 11 and morpho Table 12 pin tables, no geometry) |
 
 Updating a source: bump the commit in `sources.json` (and this table), run
 `bash scripts/rebuild.sh`, and review `data/canonical/conflicts.csv` plus

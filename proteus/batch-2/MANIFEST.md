@@ -5,8 +5,8 @@ Boards: **104**
 | Status | Boards | Meaning |
 |---|---|---|
 | ready_for_gui | 12 | header pins + physical outline available |
-| missing_header_geometry | 52 | MCU used pins only; headers must be added in the GUI |
-| missing_physical | 40 | header pins exist, outline or pad geometry is missing |
+| missing_header_geometry | 46 | MCU used pins only; headers must be added in the GUI |
+| missing_physical | 46 | header pins exist, outline or pad geometry is missing |
 
 All devices are schematic/PCB only: `PRIMITIVE=NULL`, `VSM=N/A` (no STM32 VSM in 8.17).
 
@@ -87,12 +87,12 @@ See `docs/proteus-packaging.md` for the full repeatable recipe and attribution r
 | 61 | NUCLEO-L452RE | STM32L452R(C-E)Tx | 108 | 12 | — | missing_physical |
 | 62 | NUCLEO-L452RE-P | STM32L452RETxP | 0 | 16 | — | missing_header_geometry |
 | 63 | NUCLEO-L476RG | STM32L476R(C-E-G)Tx | 108 | 12 | — | missing_physical |
-| 64 | NUCLEO-L496ZG | STM32L496Z(E-G)Tx | 0 | 19 | — | missing_header_geometry |
-| 65 | NUCLEO-L496ZG-P | STM32L496ZGTxP | 0 | 25 | — | missing_header_geometry |
-| 66 | NUCLEO-L4A6ZG | STM32L4A6ZGTx | 0 | 19 | — | missing_header_geometry |
-| 67 | NUCLEO-L4P5ZG | STM32L4P5Z(G-E)Tx | 0 | 20 | — | missing_header_geometry |
-| 68 | NUCLEO-L4R5ZI | STM32L4R5Z(G-I)Tx | 0 | 22 | — | missing_header_geometry |
-| 69 | NUCLEO-L4R5ZI-P | STM32L4R5ZITxP | 0 | 84 | — | missing_header_geometry |
+| 64 | NUCLEO-L496ZG | STM32L496Z(E-G)Tx | 240 | 19 | — | missing_physical |
+| 65 | NUCLEO-L496ZG-P | STM32L496ZGTxP | 240 | 25 | — | missing_physical |
+| 66 | NUCLEO-L4A6ZG | STM32L4A6ZGTx | 240 | 19 | — | missing_physical |
+| 67 | NUCLEO-L4P5ZG | STM32L4P5Z(G-E)Tx | 240 | 20 | — | missing_physical |
+| 68 | NUCLEO-L4R5ZI | STM32L4R5Z(G-I)Tx | 240 | 22 | — | missing_physical |
+| 69 | NUCLEO-L4R5ZI-P | STM32L4R5ZITxP | 240 | 84 | — | missing_physical |
 | 70 | NUCLEO-L552ZE-Q | STM32L552Z(C-E)TxQ | 0 | 25 | — | missing_header_geometry |
 | 71 | NUCLEO-N657X0-Q | STM32N657X0HxQ | 0 | 54 | — | missing_header_geometry |
 | 72 | NUCLEO-U031R8 | STM32U031R8Tx | 108 | 14 | — | missing_physical |
