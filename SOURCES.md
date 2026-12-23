@@ -42,6 +42,7 @@ vendor checkouts are not fetched by `scripts/fetch.sh`.
 | UM2819 STM32WB Nucleo-64 board (MB1355), https://www.st.com/resource/en/user_manual/um2819-stm32wb-nucleo64-board-mb1355-stmicroelectronics.pdf | Rev 1 (Nov-2025) | (c) STMicroelectronics, no license stated | NUCLEO-WB55RG (Arduino Table 9 and morpho Table 10 pin tables, no geometry) |
 | UM3353 STM32 Nucleo-64 boards (MB2046), https://www.st.com/resource/en/user_manual/um3353-stm32-nucleo64-board-mb2046-stmicroelectronics.pdf | Rev 3 (Dec-2025) | (c) STMicroelectronics, no license stated | NUCLEO-C071RB and NUCLEO-C092RC (Arduino Table 12 and morpho Table 13 pin tables, no geometry) |
 | UM3256 STM32 Nucleo-64 boards (MB1932), https://www.st.com/resource/en/user_manual/um3256-stm32-nucleo64-boards-mb1932-stmicroelectronics.pdf | Rev 2 (Sep-2025) | (c) STMicroelectronics, no license stated | NUCLEO-U031R8 and NUCLEO-U083RC (Arduino Table 10 and morpho Table 11 pin tables, no geometry) |
+| UM2592 STM32WL Nucleo-64 board (MB1389), https://www.st.com/resource/en/user_manual/um2592-stm32wl-nucleo64-board-mb1389-stmicroelectronics.pdf | Rev 4 (Nov-2025) | (c) STMicroelectronics, no license stated | NUCLEO-WL55JC1 and NUCLEO-WL55JC2 (Arduino Table 17 and morpho Table 18 pin tables, no geometry) |
 
 Updating a source: bump the commit in `sources.json` (and this table), run
 `bash scripts/rebuild.sh`, and review `data/canonical/conflicts.csv` plus

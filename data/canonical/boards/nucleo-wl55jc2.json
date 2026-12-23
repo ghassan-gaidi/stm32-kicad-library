@@ -21,7 +21,1108 @@
     "ram_bytes": 65536,
     "f_cpu_hz": null
   },
-  "headers": [],
+  "headers": [
+    {
+      "name": "CN6",
+      "pins": [
+        {
+          "position": 1,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 2,
+          "pn": "IOREF",
+          "mcu_pin": null,
+          "names": [
+            "IOREF"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 3,
+          "pn": "RESET",
+          "mcu_pin": null,
+          "names": [
+            "RESET",
+            "NRST"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 4,
+          "pn": "+3.3V",
+          "mcu_pin": null,
+          "names": [
+            "+3.3V"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 5,
+          "pn": "+5V",
+          "mcu_pin": null,
+          "names": [
+            "+5V"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 6,
+          "pn": "GND",
+          "mcu_pin": null,
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 7,
+          "pn": "GND",
+          "mcu_pin": null,
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 8,
+          "pn": "VIN",
+          "mcu_pin": null,
+          "names": [
+            "VIN"
+          ],
+          "power": true,
+          "af": []
+        }
+      ]
+    },
+    {
+      "name": "CN8",
+      "pins": [
+        {
+          "position": 1,
+          "pn": "A0",
+          "mcu_pin": "PB1",
+          "names": [
+            "A0",
+            "mcu:PB1"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 2,
+          "pn": "A1",
+          "mcu_pin": "PB2",
+          "names": [
+            "A1",
+            "mcu:PB2"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 3,
+          "pn": "A2",
+          "mcu_pin": "PA10",
+          "names": [
+            "A2",
+            "mcu:PA10"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 4,
+          "pn": "A3",
+          "mcu_pin": "PB4",
+          "names": [
+            "A3",
+            "mcu:PB4"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 5,
+          "pn": "A4",
+          "mcu_pin": "PB14",
+          "names": [
+            "A4",
+            "mcu:PB14"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 6,
+          "pn": "A5",
+          "mcu_pin": "PB13",
+          "names": [
+            "A5",
+            "mcu:PB13"
+          ],
+          "power": false,
+          "af": []
+        }
+      ]
+    },
+    {
+      "name": "CN5",
+      "pins": [
+        {
+          "position": 1,
+          "pn": "D8",
+          "mcu_pin": "PC2",
+          "names": [
+            "D8",
+            "mcu:PC2"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 2,
+          "pn": "D9",
+          "mcu_pin": "PA9",
+          "names": [
+            "D9",
+            "mcu:PA9"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 3,
+          "pn": "D10",
+          "mcu_pin": "PA4",
+          "names": [
+            "D10",
+            "mcu:PA4"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 4,
+          "pn": "D11",
+          "mcu_pin": "PA7",
+          "names": [
+            "D11",
+            "mcu:PA7"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 5,
+          "pn": "D12",
+          "mcu_pin": "PA6",
+          "names": [
+            "D12",
+            "mcu:PA6"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 6,
+          "pn": "D13",
+          "mcu_pin": "PA5",
+          "names": [
+            "D13",
+            "mcu:PA5"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 7,
+          "pn": "GND",
+          "mcu_pin": null,
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 8,
+          "pn": "AVDD",
+          "mcu_pin": null,
+          "names": [
+            "AVDD",
+            "VREF+"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 9,
+          "pn": "D14",
+          "mcu_pin": "PA11",
+          "names": [
+            "D14",
+            "mcu:PA11"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 10,
+          "pn": "D15",
+          "mcu_pin": "PA12",
+          "names": [
+            "D15",
+            "mcu:PA12"
+          ],
+          "power": false,
+          "af": []
+        }
+      ]
+    },
+    {
+      "name": "CN9",
+      "pins": [
+        {
+          "position": 1,
+          "pn": "D0",
+          "mcu_pin": "PB7",
+          "names": [
+            "D0",
+            "PA3",
+            "mcu:PB7"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 2,
+          "pn": "D1",
+          "mcu_pin": "PB6",
+          "names": [
+            "D1",
+            "PA2",
+            "mcu:PB6"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 3,
+          "pn": "D2",
+          "mcu_pin": "PB12",
+          "names": [
+            "D2",
+            "mcu:PB12"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 4,
+          "pn": "D3",
+          "mcu_pin": "PB3",
+          "names": [
+            "D3",
+            "mcu:PB3"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 5,
+          "pn": "D4",
+          "mcu_pin": "PB5",
+          "names": [
+            "D4",
+            "mcu:PB5"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 6,
+          "pn": "D5",
+          "mcu_pin": "PB8",
+          "names": [
+            "D5",
+            "mcu:PB8"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 7,
+          "pn": "D6",
+          "mcu_pin": "PB10",
+          "names": [
+            "D6",
+            "mcu:PB10"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 8,
+          "pn": "D7",
+          "mcu_pin": "PC1",
+          "names": [
+            "D7",
+            "mcu:PC1"
+          ],
+          "power": false,
+          "af": []
+        }
+      ]
+    },
+    {
+      "name": "CN7",
+      "pins": [
+        {
+          "position": 1,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 2,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 3,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 4,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 5,
+          "pn": "VDD_MCU",
+          "mcu_pin": null,
+          "names": [
+            "VDD_MCU"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 6,
+          "pn": "E5V",
+          "mcu_pin": null,
+          "names": [
+            "E5V"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 7,
+          "pn": "BOOT0",
+          "mcu_pin": null,
+          "names": [
+            "BOOT0"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 8,
+          "pn": "GND",
+          "mcu_pin": null,
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 9,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 10,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 11,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 12,
+          "pn": "IOREF",
+          "mcu_pin": null,
+          "names": [
+            "IOREF"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 13,
+          "pn": "PA13",
+          "mcu_pin": "PA13",
+          "names": [
+            "PA13"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 14,
+          "pn": "NRST",
+          "mcu_pin": null,
+          "names": [
+            "NRST"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 15,
+          "pn": "PA14",
+          "mcu_pin": "PA14",
+          "names": [
+            "PA14"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 16,
+          "pn": "+3.3V",
+          "mcu_pin": null,
+          "names": [
+            "+3.3V"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 17,
+          "pn": "PA15",
+          "mcu_pin": "PA15",
+          "names": [
+            "PA15"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 18,
+          "pn": "+5V",
+          "mcu_pin": null,
+          "names": [
+            "+5V"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 19,
+          "pn": "GND",
+          "mcu_pin": null,
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 20,
+          "pn": "GND",
+          "mcu_pin": null,
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 21,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 22,
+          "pn": "GND",
+          "mcu_pin": null,
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 23,
+          "pn": "PC13",
+          "mcu_pin": "PC13",
+          "names": [
+            "PC13"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 24,
+          "pn": "VIN",
+          "mcu_pin": null,
+          "names": [
+            "VIN"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 25,
+          "pn": "PC14",
+          "mcu_pin": "PC14",
+          "names": [
+            "PC14"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 26,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 27,
+          "pn": "PC15",
+          "mcu_pin": "PC15",
+          "names": [
+            "PC15"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 28,
+          "pn": "PB1",
+          "mcu_pin": "PB1",
+          "names": [
+            "PB1"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 29,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 30,
+          "pn": "PB2",
+          "mcu_pin": "PB2",
+          "names": [
+            "PB2"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 31,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 32,
+          "pn": "PA10",
+          "mcu_pin": "PA10",
+          "names": [
+            "PA10"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 33,
+          "pn": "VBAT",
+          "mcu_pin": null,
+          "names": [
+            "VBAT"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 34,
+          "pn": "PB4",
+          "mcu_pin": "PB4",
+          "names": [
+            "PB4"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 35,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 36,
+          "pn": "PB14",
+          "mcu_pin": "PB14",
+          "names": [
+            "PB14"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 37,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 38,
+          "pn": "PB13",
+          "mcu_pin": "PB13",
+          "names": [
+            "PB13"
+          ],
+          "power": false,
+          "af": []
+        }
+      ]
+    },
+    {
+      "name": "CN10",
+      "pins": [
+        {
+          "position": 1,
+          "pn": "PA0",
+          "mcu_pin": "PA0",
+          "names": [
+            "PA0"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 2,
+          "pn": "PC4",
+          "mcu_pin": "PC4",
+          "names": [
+            "PC4"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 3,
+          "pn": "PA12",
+          "mcu_pin": "PA12",
+          "names": [
+            "PA12"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 4,
+          "pn": "PC5",
+          "mcu_pin": "PC5",
+          "names": [
+            "PC5"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 5,
+          "pn": "PA11",
+          "mcu_pin": "PA11",
+          "names": [
+            "PA11"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 6,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 7,
+          "pn": "AVDD",
+          "mcu_pin": null,
+          "names": [
+            "AVDD"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 8,
+          "pn": "5V_USB_CHGR",
+          "mcu_pin": null,
+          "names": [
+            "5V_USB_CHGR"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 9,
+          "pn": "GND",
+          "mcu_pin": null,
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 10,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 11,
+          "pn": "PA5",
+          "mcu_pin": "PA5",
+          "names": [
+            "PA5"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 12,
+          "pn": "PC6",
+          "mcu_pin": "PC6",
+          "names": [
+            "PC6"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 13,
+          "pn": "PA6",
+          "mcu_pin": "PA6",
+          "names": [
+            "PA6"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 14,
+          "pn": "PC0",
+          "mcu_pin": "PC0",
+          "names": [
+            "PC0"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 15,
+          "pn": "PA7",
+          "mcu_pin": "PA7",
+          "names": [
+            "PA7"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 16,
+          "pn": "PA8",
+          "mcu_pin": "PA8",
+          "names": [
+            "PA8"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 17,
+          "pn": "PA4",
+          "mcu_pin": "PA4",
+          "names": [
+            "PA4"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 18,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 19,
+          "pn": "PA9",
+          "mcu_pin": "PA9",
+          "names": [
+            "PA9"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 20,
+          "pn": "GND",
+          "mcu_pin": null,
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 21,
+          "pn": "PC2",
+          "mcu_pin": "PC2",
+          "names": [
+            "PC2"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 22,
+          "pn": "PB0",
+          "mcu_pin": "PB0",
+          "names": [
+            "PB0"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 23,
+          "pn": "PC1",
+          "mcu_pin": "PC1",
+          "names": [
+            "PC1"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 24,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 25,
+          "pn": "PB10",
+          "mcu_pin": "PB10",
+          "names": [
+            "PB10"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 26,
+          "pn": "PB9",
+          "mcu_pin": "PB9",
+          "names": [
+            "PB9"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 27,
+          "pn": "PB8",
+          "mcu_pin": "PB8",
+          "names": [
+            "PB8"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 28,
+          "pn": "PB15",
+          "mcu_pin": "PB15",
+          "names": [
+            "PB15"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 29,
+          "pn": "PB5",
+          "mcu_pin": "PB5",
+          "names": [
+            "PB5"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 30,
+          "pn": "PB11",
+          "mcu_pin": "PB11",
+          "names": [
+            "PB11"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 31,
+          "pn": "PB3",
+          "mcu_pin": "PB3",
+          "names": [
+            "PB3"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 32,
+          "pn": "AGND",
+          "mcu_pin": null,
+          "names": [
+            "AGND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 33,
+          "pn": "PB12",
+          "mcu_pin": "PB12",
+          "names": [
+            "PB12"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 34,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 35,
+          "pn": "PB6",
+          "mcu_pin": "PB6",
+          "names": [
+            "PB6",
+            "PA2"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 36,
+          "pn": "PA1",
+          "mcu_pin": "PA1",
+          "names": [
+            "PA1"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 37,
+          "pn": "PB7",
+          "mcu_pin": "PB7",
+          "names": [
+            "PB7",
+            "PA3"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 38,
+          "pn": "PC3",
+          "mcu_pin": "PC3",
+          "names": [
+            "PC3"
+          ],
+          "power": false,
+          "af": []
+        }
+      ]
+    }
+  ],
   "used_pins": [
     {
       "pin": "OSC_IN",
@@ -188,14 +1289,15 @@
       "license": null
     },
     "headers": {
-      "source": null,
-      "commit": null,
-      "license": null
+      "source": "UM2592 STM32WL Nucleo-64 board (MB1389)",
+      "commit": "Rev 4 (Nov-2025)",
+      "license": "(c) STMicroelectronics, no license stated; factual pin assignments only"
     }
   },
   "licenses": {
     "data": [
-      "BSD-3-Clause"
+      "BSD-3-Clause",
+      "(c) STMicroelectronics, no license stated; factual pin assignments only (UM2592 STM32WL Nucleo-64 board (MB1389))"
     ],
     "physical": null
   }

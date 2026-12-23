@@ -5,8 +5,8 @@ Boards: **104**
 | Status | Boards | Meaning |
 |---|---|---|
 | ready_for_gui | 12 | header pins + physical outline available |
-| missing_header_geometry | 57 | MCU used pins only; headers must be added in the GUI |
-| missing_physical | 35 | header pins exist, outline or pad geometry is missing |
+| missing_header_geometry | 55 | MCU used pins only; headers must be added in the GUI |
+| missing_physical | 37 | header pins exist, outline or pad geometry is missing |
 
 All devices are schematic/PCB only: `PRIMITIVE=NULL`, `VSM=N/A` (no STM32 VSM in 8.17).
 
@@ -121,8 +121,8 @@ See `docs/proteus-packaging.md` for the full repeatable recipe and attribution r
 | 95 | NUCLEO-WL3RKB2 | STM32WL3RKBVx | 0 | 14 | — | missing_header_geometry |
 | 96 | NUCLEO-WL43RE1 | STM32WL43REVx | 0 | 26 | — | missing_header_geometry |
 | 97 | NUCLEO-WL43RE2 | STM32WL43REVx | 0 | 26 | — | missing_header_geometry |
-| 98 | NUCLEO-WL55JC1 | STM32WL55JCIx | 0 | 18 | — | missing_header_geometry |
-| 99 | NUCLEO-WL55JC2 | STM32WL55JCIx | 0 | 18 | — | missing_header_geometry |
+| 98 | NUCLEO-WL55JC1 | STM32WL55JCIx | 108 | 18 | — | missing_physical |
+| 99 | NUCLEO-WL55JC2 | STM32WL55JCIx | 108 | 18 | — | missing_physical |
 | 100 | P-Nucleo WB55RG | STM32WB55RG | 0 | 0 | — | missing_header_geometry |
 | 101 | P-NUCLEO-WB55-Nucleo | STM32WB55RGVx | 0 | 19 | — | missing_header_geometry |
 | 102 | P-NUCLEO-WB55-USBDongle | STM32WB55CGUx | 0 | 14 | — | missing_header_geometry |
