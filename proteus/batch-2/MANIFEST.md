@@ -5,8 +5,8 @@ Boards: **104**
 | Status | Boards | Meaning |
 |---|---|---|
 | ready_for_gui | 12 | header pins + physical outline available |
-| missing_header_geometry | 40 | MCU used pins only; headers must be added in the GUI |
-| missing_physical | 52 | header pins exist, outline or pad geometry is missing |
+| missing_header_geometry | 38 | MCU used pins only; headers must be added in the GUI |
+| missing_physical | 54 | header pins exist, outline or pad geometry is missing |
 
 All devices are schematic/PCB only: `PRIMITIVE=NULL`, `VSM=N/A` (no STM32 VSM in 8.17).
 
@@ -73,7 +73,7 @@ See `docs/proteus-packaging.md` for the full repeatable recipe and attribution r
 | 47 | NUCLEO-H753ZI | STM32H753ZITx | 240 | 26 | — | missing_physical |
 | 48 | NUCLEO-H755ZI-Q | STM32H755ZITx | 240 | 27 | — | missing_physical |
 | 49 | NUCLEO-H7A3ZI-Q | STM32H7A3Z(G-I)TxQ | 240 | 17 | — | missing_physical |
-| 50 | NUCLEO-H7S3L8 | STM32H7S3L8Hx | 0 | 52 | — | missing_header_geometry |
+| 50 | NUCLEO-H7S3L8 | STM32H7S3L8Hx | 240 | 52 | — | missing_physical |
 | 51 | NUCLEO-L010RB | STM32L010RBTx | 108 | 9 | — | missing_physical |
 | 52 | NUCLEO-L011K4 | STM32L011K(3-4)Tx | 30 | 7 | — | missing_physical |
 | 53 | NUCLEO-L031K6 | STM32L031K(4-6)Tx | 30 | 7 | — | missing_physical |
@@ -94,7 +94,7 @@ See `docs/proteus-packaging.md` for the full repeatable recipe and attribution r
 | 68 | NUCLEO-L4R5ZI | STM32L4R5Z(G-I)Tx | 240 | 22 | — | missing_physical |
 | 69 | NUCLEO-L4R5ZI-P | STM32L4R5ZITxP | 240 | 84 | — | missing_physical |
 | 70 | NUCLEO-L552ZE-Q | STM32L552Z(C-E)TxQ | 0 | 25 | — | missing_header_geometry |
-| 71 | NUCLEO-N657X0-Q | STM32N657X0HxQ | 0 | 54 | — | missing_header_geometry |
+| 71 | NUCLEO-N657X0-Q | STM32N657X0HxQ | 172 | 54 | — | missing_physical |
 | 72 | NUCLEO-U031R8 | STM32U031R8Tx | 108 | 14 | — | missing_physical |
 | 73 | NUCLEO-U083RC | STM32U083RCTx | 108 | 14 | — | missing_physical |
 | 74 | NUCLEO-U345RC-Q | STM32U345RCTxQ | 0 | 15 | — | missing_header_geometry |
