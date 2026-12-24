@@ -21,7 +21,3432 @@
     "ram_bytes": 131072,
     "f_cpu_hz": 170000000
   },
-  "headers": [],
+  "headers": [
+    {
+      "name": "CN6",
+      "pins": [
+        {
+          "position": 1,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 2,
+          "pn": "IOREF",
+          "mcu_pin": null,
+          "names": [
+            "IOREF"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 3,
+          "pn": "RESET",
+          "mcu_pin": null,
+          "names": [
+            "RESET",
+            "NRST"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 4,
+          "pn": "+3.3V",
+          "mcu_pin": null,
+          "names": [
+            "+3.3V"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 5,
+          "pn": "+5V",
+          "mcu_pin": null,
+          "names": [
+            "+5V"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 6,
+          "pn": "GND",
+          "mcu_pin": null,
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 7,
+          "pn": "GND",
+          "mcu_pin": null,
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 8,
+          "pn": "VIN",
+          "mcu_pin": null,
+          "names": [
+            "VIN"
+          ],
+          "power": true,
+          "af": []
+        }
+      ]
+    },
+    {
+      "name": "CN8",
+      "pins": [
+        {
+          "position": 1,
+          "pn": "A0",
+          "mcu_pin": "PA0",
+          "names": [
+            "A0",
+            "mcu:PA0"
+          ],
+          "power": false,
+          "af": [
+            [
+              "COMP1",
+              "OUT",
+              8
+            ],
+            [
+              "TIM2",
+              "CH1",
+              1
+            ],
+            [
+              "TIM2",
+              "ETR",
+              14
+            ],
+            [
+              "TIM8",
+              "BKIN",
+              9
+            ],
+            [
+              "TIM8",
+              "ETR",
+              10
+            ],
+            [
+              "USART2",
+              "CTS",
+              7
+            ],
+            [
+              "USART2",
+              "NSS",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 2,
+          "pn": "A1",
+          "mcu_pin": "PA1",
+          "names": [
+            "A1",
+            "mcu:PA1"
+          ],
+          "power": false,
+          "af": [
+            [
+              "RTC",
+              "REFIN",
+              0
+            ],
+            [
+              "TIM15",
+              "CH1N",
+              9
+            ],
+            [
+              "TIM2",
+              "CH2",
+              1
+            ],
+            [
+              "USART2",
+              "DE",
+              7
+            ],
+            [
+              "USART2",
+              "RTS",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 3,
+          "pn": "A2",
+          "mcu_pin": "PA4",
+          "names": [
+            "A2",
+            "mcu:PA4"
+          ],
+          "power": false,
+          "af": [
+            [
+              "SAI1",
+              "FS_B",
+              13
+            ],
+            [
+              "SPI1",
+              "NSS",
+              5
+            ],
+            [
+              "SPI3",
+              "I2S_WS",
+              6
+            ],
+            [
+              "SPI3",
+              "NSS",
+              6
+            ],
+            [
+              "TIM3",
+              "CH2",
+              2
+            ],
+            [
+              "USART2",
+              "CK",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 4,
+          "pn": "A3",
+          "mcu_pin": "PB0",
+          "names": [
+            "A3",
+            "mcu:PB0"
+          ],
+          "power": false,
+          "af": [
+            [
+              "QUADSPI1",
+              "BK1_IO1",
+              10
+            ],
+            [
+              "TIM1",
+              "CH2N",
+              6
+            ],
+            [
+              "TIM3",
+              "CH3",
+              2
+            ],
+            [
+              "TIM8",
+              "CH2N",
+              4
+            ],
+            [
+              "UCPD1",
+              "FRSTX1",
+              14
+            ],
+            [
+              "UCPD1",
+              "FRSTX2",
+              14
+            ]
+          ]
+        },
+        {
+          "position": 5,
+          "pn": "A4",
+          "mcu_pin": null,
+          "names": [
+            "A4",
+            "PC1",
+            "PB9"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 6,
+          "pn": "A5",
+          "mcu_pin": null,
+          "names": [
+            "A5",
+            "PC0",
+            "PA15"
+          ],
+          "power": false,
+          "af": []
+        }
+      ]
+    },
+    {
+      "name": "CN5",
+      "pins": [
+        {
+          "position": 1,
+          "pn": "D8",
+          "mcu_pin": "PA9",
+          "names": [
+            "D8",
+            "mcu:PA9"
+          ],
+          "power": false,
+          "af": [
+            [
+              "I2C2",
+              "SCL",
+              4
+            ],
+            [
+              "I2C3",
+              "SMBA",
+              2
+            ],
+            [
+              "SAI1",
+              "FS_A",
+              14
+            ],
+            [
+              "SPI3",
+              "I2S_MCK",
+              5
+            ],
+            [
+              "TIM1",
+              "CH2",
+              6
+            ],
+            [
+              "TIM15",
+              "BKIN",
+              9
+            ],
+            [
+              "TIM2",
+              "CH3",
+              10
+            ],
+            [
+              "USART1",
+              "TX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 2,
+          "pn": "D9",
+          "mcu_pin": "PC7",
+          "names": [
+            "D9",
+            "mcu:PC7"
+          ],
+          "power": false,
+          "af": [
+            [
+              "SPI3",
+              "I2S_MCK",
+              6
+            ],
+            [
+              "TIM3",
+              "CH2",
+              2
+            ],
+            [
+              "TIM8",
+              "CH2",
+              4
+            ]
+          ]
+        },
+        {
+          "position": 3,
+          "pn": "D10",
+          "mcu_pin": "PB6",
+          "names": [
+            "D10",
+            "mcu:PB6"
+          ],
+          "power": false,
+          "af": [
+            [
+              "COMP4",
+              "OUT",
+              8
+            ],
+            [
+              "FDCAN2",
+              "TX",
+              9
+            ],
+            [
+              "LPTIM1",
+              "ETR",
+              11
+            ],
+            [
+              "SAI1",
+              "FS_B",
+              14
+            ],
+            [
+              "TIM16",
+              "CH1N",
+              1
+            ],
+            [
+              "TIM4",
+              "CH1",
+              2
+            ],
+            [
+              "TIM8",
+              "BKIN2",
+              10
+            ],
+            [
+              "TIM8",
+              "CH1",
+              5
+            ],
+            [
+              "TIM8",
+              "ETR",
+              6
+            ],
+            [
+              "USART1",
+              "TX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 4,
+          "pn": "D11",
+          "mcu_pin": "PA7",
+          "names": [
+            "D11",
+            "mcu:PA7"
+          ],
+          "power": false,
+          "af": [
+            [
+              "COMP2",
+              "OUT",
+              8
+            ],
+            [
+              "QUADSPI1",
+              "BK1_IO2",
+              10
+            ],
+            [
+              "SPI1",
+              "MOSI",
+              5
+            ],
+            [
+              "TIM1",
+              "CH1N",
+              6
+            ],
+            [
+              "TIM17",
+              "CH1",
+              1
+            ],
+            [
+              "TIM3",
+              "CH2",
+              2
+            ],
+            [
+              "TIM8",
+              "CH1N",
+              4
+            ],
+            [
+              "UCPD1",
+              "FRSTX1",
+              14
+            ],
+            [
+              "UCPD1",
+              "FRSTX2",
+              14
+            ]
+          ]
+        },
+        {
+          "position": 5,
+          "pn": "D12",
+          "mcu_pin": "PA6",
+          "names": [
+            "D12",
+            "mcu:PA6"
+          ],
+          "power": false,
+          "af": [
+            [
+              "COMP1",
+              "OUT",
+              8
+            ],
+            [
+              "LPUART1",
+              "CTS",
+              12
+            ],
+            [
+              "QUADSPI1",
+              "BK1_IO3",
+              10
+            ],
+            [
+              "SPI1",
+              "MISO",
+              5
+            ],
+            [
+              "TIM1",
+              "BKIN",
+              6
+            ],
+            [
+              "TIM16",
+              "CH1",
+              1
+            ],
+            [
+              "TIM3",
+              "CH1",
+              2
+            ],
+            [
+              "TIM8",
+              "BKIN",
+              4
+            ]
+          ]
+        },
+        {
+          "position": 6,
+          "pn": "D13",
+          "mcu_pin": "PA5",
+          "names": [
+            "D13",
+            "mcu:PA5"
+          ],
+          "power": false,
+          "af": [
+            [
+              "SPI1",
+              "SCK",
+              5
+            ],
+            [
+              "TIM2",
+              "CH1",
+              1
+            ],
+            [
+              "TIM2",
+              "ETR",
+              2
+            ],
+            [
+              "UCPD1",
+              "FRSTX1",
+              14
+            ],
+            [
+              "UCPD1",
+              "FRSTX2",
+              14
+            ]
+          ]
+        },
+        {
+          "position": 7,
+          "pn": "GND",
+          "mcu_pin": null,
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 8,
+          "pn": "VREFP",
+          "mcu_pin": null,
+          "names": [
+            "VREFP",
+            "VREF+"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 9,
+          "pn": "D14",
+          "mcu_pin": "PB9",
+          "names": [
+            "D14",
+            "mcu:PB9"
+          ],
+          "power": false,
+          "af": [
+            [
+              "COMP2",
+              "OUT",
+              8
+            ],
+            [
+              "FDCAN1",
+              "TX",
+              9
+            ],
+            [
+              "I2C1",
+              "SDA",
+              4
+            ],
+            [
+              "SAI1",
+              "D2",
+              3
+            ],
+            [
+              "SAI1",
+              "FS_A",
+              14
+            ],
+            [
+              "TIM1",
+              "CH3N",
+              12
+            ],
+            [
+              "TIM17",
+              "CH1",
+              1
+            ],
+            [
+              "TIM4",
+              "CH4",
+              2
+            ],
+            [
+              "TIM8",
+              "CH3",
+              10
+            ],
+            [
+              "USART3",
+              "TX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 10,
+          "pn": "D15",
+          "mcu_pin": "PB8",
+          "names": [
+            "D15",
+            "mcu:PB8"
+          ],
+          "power": false,
+          "af": [
+            [
+              "COMP1",
+              "OUT",
+              8
+            ],
+            [
+              "FDCAN1",
+              "RX",
+              9
+            ],
+            [
+              "I2C1",
+              "SCL",
+              4
+            ],
+            [
+              "SAI1",
+              "CK1",
+              3
+            ],
+            [
+              "SAI1",
+              "MCLK_A",
+              14
+            ],
+            [
+              "TIM1",
+              "BKIN",
+              12
+            ],
+            [
+              "TIM16",
+              "CH1",
+              1
+            ],
+            [
+              "TIM4",
+              "CH3",
+              2
+            ],
+            [
+              "TIM8",
+              "CH2",
+              10
+            ],
+            [
+              "USART3",
+              "RX",
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CN9",
+      "pins": [
+        {
+          "position": 1,
+          "pn": "D0",
+          "mcu_pin": null,
+          "names": [
+            "D0",
+            "PA3",
+            "PC5"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 2,
+          "pn": "D1",
+          "mcu_pin": null,
+          "names": [
+            "D1",
+            "PA2",
+            "PC4"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 3,
+          "pn": "D2",
+          "mcu_pin": "PA10",
+          "names": [
+            "D2",
+            "mcu:PA10"
+          ],
+          "power": false,
+          "af": [
+            [
+              "CRS",
+              "SYNC",
+              3
+            ],
+            [
+              "I2C2",
+              "SMBA",
+              4
+            ],
+            [
+              "SAI1",
+              "D1",
+              12
+            ],
+            [
+              "SAI1",
+              "SD_A",
+              14
+            ],
+            [
+              "SPI2",
+              "MISO",
+              5
+            ],
+            [
+              "TIM1",
+              "CH3",
+              6
+            ],
+            [
+              "TIM17",
+              "BKIN",
+              1
+            ],
+            [
+              "TIM2",
+              "CH4",
+              10
+            ],
+            [
+              "TIM8",
+              "BKIN",
+              11
+            ],
+            [
+              "USART1",
+              "RX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 4,
+          "pn": "D3",
+          "mcu_pin": "PB3",
+          "names": [
+            "D3",
+            "mcu:PB3"
+          ],
+          "power": false,
+          "af": [
+            [
+              "CRS",
+              "SYNC",
+              3
+            ],
+            [
+              "SAI1",
+              "SCK_B",
+              14
+            ],
+            [
+              "SPI1",
+              "SCK",
+              5
+            ],
+            [
+              "SPI3",
+              "I2S_CK",
+              6
+            ],
+            [
+              "SPI3",
+              "SCK",
+              6
+            ],
+            [
+              "TIM2",
+              "CH2",
+              1
+            ],
+            [
+              "TIM3",
+              "ETR",
+              10
+            ],
+            [
+              "TIM4",
+              "ETR",
+              2
+            ],
+            [
+              "TIM8",
+              "CH1N",
+              4
+            ],
+            [
+              "USART2",
+              "TX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 5,
+          "pn": "D4",
+          "mcu_pin": "PB5",
+          "names": [
+            "D4",
+            "mcu:PB5"
+          ],
+          "power": false,
+          "af": [
+            [
+              "FDCAN2",
+              "RX",
+              9
+            ],
+            [
+              "I2C1",
+              "SMBA",
+              4
+            ],
+            [
+              "I2C3",
+              "SDA",
+              8
+            ],
+            [
+              "LPTIM1",
+              "IN1",
+              11
+            ],
+            [
+              "SAI1",
+              "SD_B",
+              12
+            ],
+            [
+              "SPI1",
+              "MOSI",
+              5
+            ],
+            [
+              "SPI3",
+              "I2S_SD",
+              6
+            ],
+            [
+              "SPI3",
+              "MOSI",
+              6
+            ],
+            [
+              "TIM16",
+              "BKIN",
+              1
+            ],
+            [
+              "TIM17",
+              "CH1",
+              10
+            ],
+            [
+              "TIM3",
+              "CH2",
+              2
+            ],
+            [
+              "TIM8",
+              "CH3N",
+              3
+            ],
+            [
+              "UART5",
+              "CTS",
+              14
+            ],
+            [
+              "USART2",
+              "CK",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 6,
+          "pn": "D5",
+          "mcu_pin": "PB4",
+          "names": [
+            "D5",
+            "mcu:PB4"
+          ],
+          "power": false,
+          "af": [
+            [
+              "SAI1",
+              "MCLK_B",
+              14
+            ],
+            [
+              "SPI1",
+              "MISO",
+              5
+            ],
+            [
+              "SPI3",
+              "MISO",
+              6
+            ],
+            [
+              "TIM16",
+              "CH1",
+              1
+            ],
+            [
+              "TIM17",
+              "BKIN",
+              10
+            ],
+            [
+              "TIM3",
+              "CH1",
+              2
+            ],
+            [
+              "TIM8",
+              "CH2N",
+              4
+            ],
+            [
+              "UART5",
+              "DE",
+              8
+            ],
+            [
+              "UART5",
+              "RTS",
+              8
+            ],
+            [
+              "USART2",
+              "RX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 7,
+          "pn": "D6",
+          "mcu_pin": "PB10",
+          "names": [
+            "D6",
+            "mcu:PB10"
+          ],
+          "power": false,
+          "af": [
+            [
+              "LPUART1",
+              "RX",
+              8
+            ],
+            [
+              "QUADSPI1",
+              "CLK",
+              10
+            ],
+            [
+              "SAI1",
+              "SCK_A",
+              14
+            ],
+            [
+              "TIM1",
+              "BKIN",
+              12
+            ],
+            [
+              "TIM2",
+              "CH3",
+              1
+            ],
+            [
+              "USART3",
+              "TX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 8,
+          "pn": "D7",
+          "mcu_pin": "PA8",
+          "names": [
+            "D7",
+            "mcu:PA8"
+          ],
+          "power": false,
+          "af": [
+            [
+              "I2C2",
+              "SDA",
+              4
+            ],
+            [
+              "I2C3",
+              "SCL",
+              2
+            ],
+            [
+              "RCC",
+              "MCO",
+              0
+            ],
+            [
+              "SAI1",
+              "CK2",
+              12
+            ],
+            [
+              "SAI1",
+              "SCK_A",
+              14
+            ],
+            [
+              "SPI2",
+              "I2S_MCK",
+              5
+            ],
+            [
+              "TIM1",
+              "CH1",
+              6
+            ],
+            [
+              "TIM4",
+              "ETR",
+              10
+            ],
+            [
+              "USART1",
+              "CK",
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CN7",
+      "pins": [
+        {
+          "position": 1,
+          "pn": "PC10",
+          "mcu_pin": "PC10",
+          "names": [
+            "PC10"
+          ],
+          "power": false,
+          "af": [
+            [
+              "SPI3",
+              "I2S_CK",
+              6
+            ],
+            [
+              "SPI3",
+              "SCK",
+              6
+            ],
+            [
+              "TIM8",
+              "CH1N",
+              4
+            ],
+            [
+              "UART4",
+              "TX",
+              5
+            ],
+            [
+              "USART3",
+              "TX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 2,
+          "pn": "PC11",
+          "mcu_pin": "PC11",
+          "names": [
+            "PC11"
+          ],
+          "power": false,
+          "af": [
+            [
+              "I2C3",
+              "SDA",
+              8
+            ],
+            [
+              "SPI3",
+              "MISO",
+              6
+            ],
+            [
+              "TIM8",
+              "CH2N",
+              4
+            ],
+            [
+              "UART4",
+              "RX",
+              5
+            ],
+            [
+              "USART3",
+              "RX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 3,
+          "pn": "PC12",
+          "mcu_pin": "PC12",
+          "names": [
+            "PC12"
+          ],
+          "power": false,
+          "af": [
+            [
+              "SPI3",
+              "I2S_SD",
+              6
+            ],
+            [
+              "SPI3",
+              "MOSI",
+              6
+            ],
+            [
+              "TIM8",
+              "CH3N",
+              4
+            ],
+            [
+              "UART5",
+              "TX",
+              5
+            ],
+            [
+              "UCPD1",
+              "FRSTX1",
+              14
+            ],
+            [
+              "UCPD1",
+              "FRSTX2",
+              14
+            ],
+            [
+              "USART3",
+              "CK",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 4,
+          "pn": "PD2",
+          "mcu_pin": "PD2",
+          "names": [
+            "PD2"
+          ],
+          "power": false,
+          "af": [
+            [
+              "TIM3",
+              "ETR",
+              2
+            ],
+            [
+              "TIM8",
+              "BKIN",
+              4
+            ],
+            [
+              "UART5",
+              "RX",
+              5
+            ]
+          ]
+        },
+        {
+          "position": 5,
+          "pn": "VDD",
+          "mcu_pin": null,
+          "names": [
+            "VDD"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 6,
+          "pn": "E5V",
+          "mcu_pin": null,
+          "names": [
+            "E5V"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 7,
+          "pn": "BOOT0",
+          "mcu_pin": null,
+          "names": [
+            "BOOT0",
+            "PB8"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 8,
+          "pn": "GND",
+          "mcu_pin": null,
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 9,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 10,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 11,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 12,
+          "pn": "IOREF",
+          "mcu_pin": null,
+          "names": [
+            "IOREF"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 13,
+          "pn": "PA13",
+          "mcu_pin": "PA13",
+          "names": [
+            "PA13"
+          ],
+          "power": false,
+          "af": [
+            [
+              "I2C1",
+              "SCL",
+              4
+            ],
+            [
+              "SAI1",
+              "SD_B",
+              13
+            ],
+            [
+              "TIM16",
+              "CH1N",
+              1
+            ],
+            [
+              "TIM4",
+              "CH3",
+              10
+            ],
+            [
+              "USART3",
+              "CTS",
+              7
+            ],
+            [
+              "USART3",
+              "NSS",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 14,
+          "pn": "NRST",
+          "mcu_pin": null,
+          "names": [
+            "NRST"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 15,
+          "pn": "PA14",
+          "mcu_pin": "PA14",
+          "names": [
+            "PA14"
+          ],
+          "power": false,
+          "af": [
+            [
+              "I2C1",
+              "SDA",
+              4
+            ],
+            [
+              "LPTIM1",
+              "OUT",
+              1
+            ],
+            [
+              "SAI1",
+              "FS_B",
+              13
+            ],
+            [
+              "TIM1",
+              "BKIN",
+              6
+            ],
+            [
+              "TIM8",
+              "CH2",
+              5
+            ],
+            [
+              "USART2",
+              "TX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 16,
+          "pn": "+3.3V",
+          "mcu_pin": null,
+          "names": [
+            "+3.3V"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 17,
+          "pn": "PA15",
+          "mcu_pin": "PA15",
+          "names": [
+            "PA15"
+          ],
+          "power": false,
+          "af": [
+            [
+              "I2C1",
+              "SCL",
+              4
+            ],
+            [
+              "SPI1",
+              "NSS",
+              5
+            ],
+            [
+              "SPI3",
+              "I2S_WS",
+              6
+            ],
+            [
+              "SPI3",
+              "NSS",
+              6
+            ],
+            [
+              "TIM1",
+              "BKIN",
+              9
+            ],
+            [
+              "TIM2",
+              "CH1",
+              1
+            ],
+            [
+              "TIM2",
+              "ETR",
+              14
+            ],
+            [
+              "TIM20",
+              "ETR",
+              3
+            ],
+            [
+              "TIM8",
+              "CH1",
+              2
+            ],
+            [
+              "UART4",
+              "DE",
+              8
+            ],
+            [
+              "UART4",
+              "RTS",
+              8
+            ],
+            [
+              "USART2",
+              "RX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 18,
+          "pn": "+5V",
+          "mcu_pin": null,
+          "names": [
+            "+5V"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 19,
+          "pn": "GND",
+          "mcu_pin": null,
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 20,
+          "pn": "GND",
+          "mcu_pin": null,
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 21,
+          "pn": "PB7",
+          "mcu_pin": "PB7",
+          "names": [
+            "PB7"
+          ],
+          "power": false,
+          "af": [
+            [
+              "COMP3",
+              "OUT",
+              8
+            ],
+            [
+              "I2C1",
+              "SDA",
+              4
+            ],
+            [
+              "LPTIM1",
+              "IN2",
+              11
+            ],
+            [
+              "TIM17",
+              "CH1N",
+              1
+            ],
+            [
+              "TIM3",
+              "CH4",
+              10
+            ],
+            [
+              "TIM4",
+              "CH2",
+              2
+            ],
+            [
+              "TIM8",
+              "BKIN",
+              5
+            ],
+            [
+              "UART4",
+              "CTS",
+              14
+            ],
+            [
+              "USART1",
+              "RX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 22,
+          "pn": "GND",
+          "mcu_pin": null,
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 23,
+          "pn": "PC13",
+          "mcu_pin": "PC13",
+          "names": [
+            "PC13"
+          ],
+          "power": false,
+          "af": [
+            [
+              "TIM1",
+              "BKIN",
+              2
+            ],
+            [
+              "TIM1",
+              "CH1N",
+              4
+            ],
+            [
+              "TIM8",
+              "CH4N",
+              6
+            ]
+          ]
+        },
+        {
+          "position": 24,
+          "pn": "VIN",
+          "mcu_pin": null,
+          "names": [
+            "VIN"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 25,
+          "pn": "PC14",
+          "mcu_pin": "PC14",
+          "names": [
+            "PC14"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 26,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 27,
+          "pn": "PC15",
+          "mcu_pin": "PC15",
+          "names": [
+            "PC15"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 28,
+          "pn": "PA0",
+          "mcu_pin": "PA0",
+          "names": [
+            "PA0"
+          ],
+          "power": false,
+          "af": [
+            [
+              "COMP1",
+              "OUT",
+              8
+            ],
+            [
+              "TIM2",
+              "CH1",
+              1
+            ],
+            [
+              "TIM2",
+              "ETR",
+              14
+            ],
+            [
+              "TIM8",
+              "BKIN",
+              9
+            ],
+            [
+              "TIM8",
+              "ETR",
+              10
+            ],
+            [
+              "USART2",
+              "CTS",
+              7
+            ],
+            [
+              "USART2",
+              "NSS",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 29,
+          "pn": "PF0",
+          "mcu_pin": "PF0",
+          "names": [
+            "PF0"
+          ],
+          "power": false,
+          "af": [
+            [
+              "I2C2",
+              "SDA",
+              4
+            ],
+            [
+              "SPI2",
+              "I2S_WS",
+              5
+            ],
+            [
+              "SPI2",
+              "NSS",
+              5
+            ],
+            [
+              "TIM1",
+              "CH3N",
+              6
+            ]
+          ]
+        },
+        {
+          "position": 30,
+          "pn": "PA1",
+          "mcu_pin": "PA1",
+          "names": [
+            "PA1"
+          ],
+          "power": false,
+          "af": [
+            [
+              "RTC",
+              "REFIN",
+              0
+            ],
+            [
+              "TIM15",
+              "CH1N",
+              9
+            ],
+            [
+              "TIM2",
+              "CH2",
+              1
+            ],
+            [
+              "USART2",
+              "DE",
+              7
+            ],
+            [
+              "USART2",
+              "RTS",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 31,
+          "pn": "PF1",
+          "mcu_pin": "PF1",
+          "names": [
+            "PF1"
+          ],
+          "power": false,
+          "af": [
+            [
+              "SPI2",
+              "I2S_CK",
+              5
+            ],
+            [
+              "SPI2",
+              "SCK",
+              5
+            ]
+          ]
+        },
+        {
+          "position": 32,
+          "pn": "PA4",
+          "mcu_pin": "PA4",
+          "names": [
+            "PA4"
+          ],
+          "power": false,
+          "af": [
+            [
+              "SAI1",
+              "FS_B",
+              13
+            ],
+            [
+              "SPI1",
+              "NSS",
+              5
+            ],
+            [
+              "SPI3",
+              "I2S_WS",
+              6
+            ],
+            [
+              "SPI3",
+              "NSS",
+              6
+            ],
+            [
+              "TIM3",
+              "CH2",
+              2
+            ],
+            [
+              "USART2",
+              "CK",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 33,
+          "pn": "VBAT",
+          "mcu_pin": null,
+          "names": [
+            "VBAT"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 34,
+          "pn": "PB0",
+          "mcu_pin": "PB0",
+          "names": [
+            "PB0"
+          ],
+          "power": false,
+          "af": [
+            [
+              "QUADSPI1",
+              "BK1_IO1",
+              10
+            ],
+            [
+              "TIM1",
+              "CH2N",
+              6
+            ],
+            [
+              "TIM3",
+              "CH3",
+              2
+            ],
+            [
+              "TIM8",
+              "CH2N",
+              4
+            ],
+            [
+              "UCPD1",
+              "FRSTX1",
+              14
+            ],
+            [
+              "UCPD1",
+              "FRSTX2",
+              14
+            ]
+          ]
+        },
+        {
+          "position": 35,
+          "pn": "PC2",
+          "mcu_pin": "PC2",
+          "names": [
+            "PC2"
+          ],
+          "power": false,
+          "af": [
+            [
+              "COMP3",
+              "OUT",
+              3
+            ],
+            [
+              "LPTIM1",
+              "IN2",
+              1
+            ],
+            [
+              "QUADSPI1",
+              "BK2_IO1",
+              10
+            ],
+            [
+              "TIM1",
+              "CH3",
+              2
+            ],
+            [
+              "TIM20",
+              "CH2",
+              6
+            ]
+          ]
+        },
+        {
+          "position": 36,
+          "pn": "PC1 or PB9",
+          "mcu_pin": null,
+          "names": [
+            "PC1 or PB9",
+            "PC1",
+            "PB9"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 37,
+          "pn": "PC3",
+          "mcu_pin": "PC3",
+          "names": [
+            "PC3"
+          ],
+          "power": false,
+          "af": [
+            [
+              "LPTIM1",
+              "ETR",
+              1
+            ],
+            [
+              "QUADSPI1",
+              "BK2_IO2",
+              10
+            ],
+            [
+              "SAI1",
+              "D1",
+              3
+            ],
+            [
+              "SAI1",
+              "SD_A",
+              13
+            ],
+            [
+              "TIM1",
+              "BKIN2",
+              6
+            ],
+            [
+              "TIM1",
+              "CH4",
+              2
+            ]
+          ]
+        },
+        {
+          "position": 38,
+          "pn": "PC0 or PA15",
+          "mcu_pin": null,
+          "names": [
+            "PC0 or PA15",
+            "PC0",
+            "PA15"
+          ],
+          "power": false,
+          "af": []
+        }
+      ]
+    },
+    {
+      "name": "CN10",
+      "pins": [
+        {
+          "position": 1,
+          "pn": "PC9",
+          "mcu_pin": "PC9",
+          "names": [
+            "PC9"
+          ],
+          "power": false,
+          "af": [
+            [
+              "I2C3",
+              "SDA",
+              8
+            ],
+            [
+              "TIM3",
+              "CH4",
+              2
+            ],
+            [
+              "TIM8",
+              "BKIN2",
+              6
+            ],
+            [
+              "TIM8",
+              "CH4",
+              4
+            ]
+          ]
+        },
+        {
+          "position": 2,
+          "pn": "PC8",
+          "mcu_pin": "PC8",
+          "names": [
+            "PC8"
+          ],
+          "power": false,
+          "af": [
+            [
+              "I2C3",
+              "SCL",
+              8
+            ],
+            [
+              "TIM20",
+              "CH3",
+              6
+            ],
+            [
+              "TIM3",
+              "CH3",
+              2
+            ],
+            [
+              "TIM8",
+              "CH3",
+              4
+            ]
+          ]
+        },
+        {
+          "position": 3,
+          "pn": "PB8",
+          "mcu_pin": "PB8",
+          "names": [
+            "PB8"
+          ],
+          "power": false,
+          "af": [
+            [
+              "COMP1",
+              "OUT",
+              8
+            ],
+            [
+              "FDCAN1",
+              "RX",
+              9
+            ],
+            [
+              "I2C1",
+              "SCL",
+              4
+            ],
+            [
+              "SAI1",
+              "CK1",
+              3
+            ],
+            [
+              "SAI1",
+              "MCLK_A",
+              14
+            ],
+            [
+              "TIM1",
+              "BKIN",
+              12
+            ],
+            [
+              "TIM16",
+              "CH1",
+              1
+            ],
+            [
+              "TIM4",
+              "CH3",
+              2
+            ],
+            [
+              "TIM8",
+              "CH2",
+              10
+            ],
+            [
+              "USART3",
+              "RX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 4,
+          "pn": "PC6",
+          "mcu_pin": "PC6",
+          "names": [
+            "PC6"
+          ],
+          "power": false,
+          "af": [
+            [
+              "SPI2",
+              "I2S_MCK",
+              6
+            ],
+            [
+              "TIM3",
+              "CH1",
+              2
+            ],
+            [
+              "TIM8",
+              "CH1",
+              4
+            ]
+          ]
+        },
+        {
+          "position": 5,
+          "pn": "PB9",
+          "mcu_pin": "PB9",
+          "names": [
+            "PB9"
+          ],
+          "power": false,
+          "af": [
+            [
+              "COMP2",
+              "OUT",
+              8
+            ],
+            [
+              "FDCAN1",
+              "TX",
+              9
+            ],
+            [
+              "I2C1",
+              "SDA",
+              4
+            ],
+            [
+              "SAI1",
+              "D2",
+              3
+            ],
+            [
+              "SAI1",
+              "FS_A",
+              14
+            ],
+            [
+              "TIM1",
+              "CH3N",
+              12
+            ],
+            [
+              "TIM17",
+              "CH1",
+              1
+            ],
+            [
+              "TIM4",
+              "CH4",
+              2
+            ],
+            [
+              "TIM8",
+              "CH3",
+              10
+            ],
+            [
+              "USART3",
+              "TX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 6,
+          "pn": "PC5",
+          "mcu_pin": "PC5",
+          "names": [
+            "PC5"
+          ],
+          "power": false,
+          "af": [
+            [
+              "SAI1",
+              "D3",
+              3
+            ],
+            [
+              "TIM1",
+              "CH4N",
+              6
+            ],
+            [
+              "TIM15",
+              "BKIN",
+              2
+            ],
+            [
+              "USART1",
+              "RX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 7,
+          "pn": "VREFP",
+          "mcu_pin": null,
+          "names": [
+            "VREFP"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 8,
+          "pn": "5V_USB_CHGR",
+          "mcu_pin": null,
+          "names": [
+            "5V_USB_CHGR"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 9,
+          "pn": "GND",
+          "mcu_pin": null,
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 10,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 11,
+          "pn": "PA5",
+          "mcu_pin": "PA5",
+          "names": [
+            "PA5"
+          ],
+          "power": false,
+          "af": [
+            [
+              "SPI1",
+              "SCK",
+              5
+            ],
+            [
+              "TIM2",
+              "CH1",
+              1
+            ],
+            [
+              "TIM2",
+              "ETR",
+              2
+            ],
+            [
+              "UCPD1",
+              "FRSTX1",
+              14
+            ],
+            [
+              "UCPD1",
+              "FRSTX2",
+              14
+            ]
+          ]
+        },
+        {
+          "position": 12,
+          "pn": "PA12",
+          "mcu_pin": "PA12",
+          "names": [
+            "PA12"
+          ],
+          "power": false,
+          "af": [
+            [
+              "COMP2",
+              "OUT",
+              8
+            ],
+            [
+              "FDCAN1",
+              "TX",
+              9
+            ],
+            [
+              "TIM1",
+              "CH2N",
+              6
+            ],
+            [
+              "TIM1",
+              "ETR",
+              11
+            ],
+            [
+              "TIM16",
+              "CH1",
+              1
+            ],
+            [
+              "TIM4",
+              "CH2",
+              10
+            ],
+            [
+              "USART1",
+              "DE",
+              7
+            ],
+            [
+              "USART1",
+              "RTS",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 13,
+          "pn": "PA6",
+          "mcu_pin": "PA6",
+          "names": [
+            "PA6"
+          ],
+          "power": false,
+          "af": [
+            [
+              "COMP1",
+              "OUT",
+              8
+            ],
+            [
+              "LPUART1",
+              "CTS",
+              12
+            ],
+            [
+              "QUADSPI1",
+              "BK1_IO3",
+              10
+            ],
+            [
+              "SPI1",
+              "MISO",
+              5
+            ],
+            [
+              "TIM1",
+              "BKIN",
+              6
+            ],
+            [
+              "TIM16",
+              "CH1",
+              1
+            ],
+            [
+              "TIM3",
+              "CH1",
+              2
+            ],
+            [
+              "TIM8",
+              "BKIN",
+              4
+            ]
+          ]
+        },
+        {
+          "position": 14,
+          "pn": "PA11",
+          "mcu_pin": "PA11",
+          "names": [
+            "PA11"
+          ],
+          "power": false,
+          "af": [
+            [
+              "COMP1",
+              "OUT",
+              8
+            ],
+            [
+              "FDCAN1",
+              "RX",
+              9
+            ],
+            [
+              "SPI2",
+              "I2S_SD",
+              5
+            ],
+            [
+              "SPI2",
+              "MOSI",
+              5
+            ],
+            [
+              "TIM1",
+              "BKIN2",
+              12
+            ],
+            [
+              "TIM1",
+              "CH1N",
+              6
+            ],
+            [
+              "TIM1",
+              "CH4",
+              11
+            ],
+            [
+              "TIM4",
+              "CH1",
+              10
+            ],
+            [
+              "USART1",
+              "CTS",
+              7
+            ],
+            [
+              "USART1",
+              "NSS",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 15,
+          "pn": "PA7",
+          "mcu_pin": "PA7",
+          "names": [
+            "PA7"
+          ],
+          "power": false,
+          "af": [
+            [
+              "COMP2",
+              "OUT",
+              8
+            ],
+            [
+              "QUADSPI1",
+              "BK1_IO2",
+              10
+            ],
+            [
+              "SPI1",
+              "MOSI",
+              5
+            ],
+            [
+              "TIM1",
+              "CH1N",
+              6
+            ],
+            [
+              "TIM17",
+              "CH1",
+              1
+            ],
+            [
+              "TIM3",
+              "CH2",
+              2
+            ],
+            [
+              "TIM8",
+              "CH1N",
+              4
+            ],
+            [
+              "UCPD1",
+              "FRSTX1",
+              14
+            ],
+            [
+              "UCPD1",
+              "FRSTX2",
+              14
+            ]
+          ]
+        },
+        {
+          "position": 16,
+          "pn": "PB12",
+          "mcu_pin": "PB12",
+          "names": [
+            "PB12"
+          ],
+          "power": false,
+          "af": [
+            [
+              "FDCAN2",
+              "RX",
+              9
+            ],
+            [
+              "I2C2",
+              "SMBA",
+              4
+            ],
+            [
+              "LPUART1",
+              "DE",
+              8
+            ],
+            [
+              "LPUART1",
+              "RTS",
+              8
+            ],
+            [
+              "SPI2",
+              "I2S_WS",
+              5
+            ],
+            [
+              "SPI2",
+              "NSS",
+              5
+            ],
+            [
+              "TIM1",
+              "BKIN",
+              6
+            ],
+            [
+              "USART3",
+              "CK",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 17,
+          "pn": "PB6",
+          "mcu_pin": "PB6",
+          "names": [
+            "PB6"
+          ],
+          "power": false,
+          "af": [
+            [
+              "COMP4",
+              "OUT",
+              8
+            ],
+            [
+              "FDCAN2",
+              "TX",
+              9
+            ],
+            [
+              "LPTIM1",
+              "ETR",
+              11
+            ],
+            [
+              "SAI1",
+              "FS_B",
+              14
+            ],
+            [
+              "TIM16",
+              "CH1N",
+              1
+            ],
+            [
+              "TIM4",
+              "CH1",
+              2
+            ],
+            [
+              "TIM8",
+              "BKIN2",
+              10
+            ],
+            [
+              "TIM8",
+              "CH1",
+              5
+            ],
+            [
+              "TIM8",
+              "ETR",
+              6
+            ],
+            [
+              "USART1",
+              "TX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 18,
+          "pn": "PB11",
+          "mcu_pin": "PB11",
+          "names": [
+            "PB11"
+          ],
+          "power": false,
+          "af": [
+            [
+              "LPUART1",
+              "TX",
+              8
+            ],
+            [
+              "QUADSPI1",
+              "BK1_NCS",
+              10
+            ],
+            [
+              "TIM2",
+              "CH4",
+              1
+            ],
+            [
+              "USART3",
+              "RX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 19,
+          "pn": "PC7",
+          "mcu_pin": "PC7",
+          "names": [
+            "PC7"
+          ],
+          "power": false,
+          "af": [
+            [
+              "SPI3",
+              "I2S_MCK",
+              6
+            ],
+            [
+              "TIM3",
+              "CH2",
+              2
+            ],
+            [
+              "TIM8",
+              "CH2",
+              4
+            ]
+          ]
+        },
+        {
+          "position": 20,
+          "pn": "GND",
+          "mcu_pin": null,
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 21,
+          "pn": "PA9",
+          "mcu_pin": "PA9",
+          "names": [
+            "PA9"
+          ],
+          "power": false,
+          "af": [
+            [
+              "I2C2",
+              "SCL",
+              4
+            ],
+            [
+              "I2C3",
+              "SMBA",
+              2
+            ],
+            [
+              "SAI1",
+              "FS_A",
+              14
+            ],
+            [
+              "SPI3",
+              "I2S_MCK",
+              5
+            ],
+            [
+              "TIM1",
+              "CH2",
+              6
+            ],
+            [
+              "TIM15",
+              "BKIN",
+              9
+            ],
+            [
+              "TIM2",
+              "CH3",
+              10
+            ],
+            [
+              "USART1",
+              "TX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 22,
+          "pn": "PB2",
+          "mcu_pin": "PB2",
+          "names": [
+            "PB2"
+          ],
+          "power": false,
+          "af": [
+            [
+              "I2C3",
+              "SMBA",
+              4
+            ],
+            [
+              "LPTIM1",
+              "OUT",
+              1
+            ],
+            [
+              "QUADSPI1",
+              "BK2_IO1",
+              10
+            ],
+            [
+              "RTC",
+              "OUT2",
+              0
+            ],
+            [
+              "TIM20",
+              "CH1",
+              3
+            ]
+          ]
+        },
+        {
+          "position": 23,
+          "pn": "PA8",
+          "mcu_pin": "PA8",
+          "names": [
+            "PA8"
+          ],
+          "power": false,
+          "af": [
+            [
+              "I2C2",
+              "SDA",
+              4
+            ],
+            [
+              "I2C3",
+              "SCL",
+              2
+            ],
+            [
+              "RCC",
+              "MCO",
+              0
+            ],
+            [
+              "SAI1",
+              "CK2",
+              12
+            ],
+            [
+              "SAI1",
+              "SCK_A",
+              14
+            ],
+            [
+              "SPI2",
+              "I2S_MCK",
+              5
+            ],
+            [
+              "TIM1",
+              "CH1",
+              6
+            ],
+            [
+              "TIM4",
+              "ETR",
+              10
+            ],
+            [
+              "USART1",
+              "CK",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 24,
+          "pn": "PB1",
+          "mcu_pin": "PB1",
+          "names": [
+            "PB1"
+          ],
+          "power": false,
+          "af": [
+            [
+              "COMP4",
+              "OUT",
+              8
+            ],
+            [
+              "LPUART1",
+              "DE",
+              12
+            ],
+            [
+              "LPUART1",
+              "RTS",
+              12
+            ],
+            [
+              "QUADSPI1",
+              "BK1_IO0",
+              10
+            ],
+            [
+              "TIM1",
+              "CH3N",
+              6
+            ],
+            [
+              "TIM3",
+              "CH4",
+              2
+            ],
+            [
+              "TIM8",
+              "CH3N",
+              4
+            ]
+          ]
+        },
+        {
+          "position": 25,
+          "pn": "PB10",
+          "mcu_pin": "PB10",
+          "names": [
+            "PB10"
+          ],
+          "power": false,
+          "af": [
+            [
+              "LPUART1",
+              "RX",
+              8
+            ],
+            [
+              "QUADSPI1",
+              "CLK",
+              10
+            ],
+            [
+              "SAI1",
+              "SCK_A",
+              14
+            ],
+            [
+              "TIM1",
+              "BKIN",
+              12
+            ],
+            [
+              "TIM2",
+              "CH3",
+              1
+            ],
+            [
+              "USART3",
+              "TX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 26,
+          "pn": "PB15",
+          "mcu_pin": "PB15",
+          "names": [
+            "PB15"
+          ],
+          "power": false,
+          "af": [
+            [
+              "COMP3",
+              "OUT",
+              3
+            ],
+            [
+              "RTC",
+              "REFIN",
+              0
+            ],
+            [
+              "SPI2",
+              "I2S_SD",
+              5
+            ],
+            [
+              "SPI2",
+              "MOSI",
+              5
+            ],
+            [
+              "TIM1",
+              "CH3N",
+              4
+            ],
+            [
+              "TIM15",
+              "CH1N",
+              2
+            ],
+            [
+              "TIM15",
+              "CH2",
+              1
+            ]
+          ]
+        },
+        {
+          "position": 27,
+          "pn": "PB4",
+          "mcu_pin": "PB4",
+          "names": [
+            "PB4"
+          ],
+          "power": false,
+          "af": [
+            [
+              "SAI1",
+              "MCLK_B",
+              14
+            ],
+            [
+              "SPI1",
+              "MISO",
+              5
+            ],
+            [
+              "SPI3",
+              "MISO",
+              6
+            ],
+            [
+              "TIM16",
+              "CH1",
+              1
+            ],
+            [
+              "TIM17",
+              "BKIN",
+              10
+            ],
+            [
+              "TIM3",
+              "CH1",
+              2
+            ],
+            [
+              "TIM8",
+              "CH2N",
+              4
+            ],
+            [
+              "UART5",
+              "DE",
+              8
+            ],
+            [
+              "UART5",
+              "RTS",
+              8
+            ],
+            [
+              "USART2",
+              "RX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 28,
+          "pn": "PB14",
+          "mcu_pin": "PB14",
+          "names": [
+            "PB14"
+          ],
+          "power": false,
+          "af": [
+            [
+              "COMP4",
+              "OUT",
+              8
+            ],
+            [
+              "SPI2",
+              "MISO",
+              5
+            ],
+            [
+              "TIM1",
+              "CH2N",
+              6
+            ],
+            [
+              "TIM15",
+              "CH1",
+              1
+            ],
+            [
+              "USART3",
+              "DE",
+              7
+            ],
+            [
+              "USART3",
+              "RTS",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 29,
+          "pn": "PB5",
+          "mcu_pin": "PB5",
+          "names": [
+            "PB5"
+          ],
+          "power": false,
+          "af": [
+            [
+              "FDCAN2",
+              "RX",
+              9
+            ],
+            [
+              "I2C1",
+              "SMBA",
+              4
+            ],
+            [
+              "I2C3",
+              "SDA",
+              8
+            ],
+            [
+              "LPTIM1",
+              "IN1",
+              11
+            ],
+            [
+              "SAI1",
+              "SD_B",
+              12
+            ],
+            [
+              "SPI1",
+              "MOSI",
+              5
+            ],
+            [
+              "SPI3",
+              "I2S_SD",
+              6
+            ],
+            [
+              "SPI3",
+              "MOSI",
+              6
+            ],
+            [
+              "TIM16",
+              "BKIN",
+              1
+            ],
+            [
+              "TIM17",
+              "CH1",
+              10
+            ],
+            [
+              "TIM3",
+              "CH2",
+              2
+            ],
+            [
+              "TIM8",
+              "CH3N",
+              3
+            ],
+            [
+              "UART5",
+              "CTS",
+              14
+            ],
+            [
+              "USART2",
+              "CK",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 30,
+          "pn": "PB13",
+          "mcu_pin": "PB13",
+          "names": [
+            "PB13"
+          ],
+          "power": false,
+          "af": [
+            [
+              "FDCAN2",
+              "TX",
+              9
+            ],
+            [
+              "LPUART1",
+              "CTS",
+              8
+            ],
+            [
+              "SPI2",
+              "I2S_CK",
+              5
+            ],
+            [
+              "SPI2",
+              "SCK",
+              5
+            ],
+            [
+              "TIM1",
+              "CH1N",
+              6
+            ],
+            [
+              "USART3",
+              "CTS",
+              7
+            ],
+            [
+              "USART3",
+              "NSS",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 31,
+          "pn": "PB3",
+          "mcu_pin": "PB3",
+          "names": [
+            "PB3"
+          ],
+          "power": false,
+          "af": [
+            [
+              "CRS",
+              "SYNC",
+              3
+            ],
+            [
+              "SAI1",
+              "SCK_B",
+              14
+            ],
+            [
+              "SPI1",
+              "SCK",
+              5
+            ],
+            [
+              "SPI3",
+              "I2S_CK",
+              6
+            ],
+            [
+              "SPI3",
+              "SCK",
+              6
+            ],
+            [
+              "TIM2",
+              "CH2",
+              1
+            ],
+            [
+              "TIM3",
+              "ETR",
+              10
+            ],
+            [
+              "TIM4",
+              "ETR",
+              2
+            ],
+            [
+              "TIM8",
+              "CH1N",
+              4
+            ],
+            [
+              "USART2",
+              "TX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 32,
+          "pn": "AGND",
+          "mcu_pin": null,
+          "names": [
+            "AGND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 33,
+          "pn": "PA10",
+          "mcu_pin": "PA10",
+          "names": [
+            "PA10"
+          ],
+          "power": false,
+          "af": [
+            [
+              "CRS",
+              "SYNC",
+              3
+            ],
+            [
+              "I2C2",
+              "SMBA",
+              4
+            ],
+            [
+              "SAI1",
+              "D1",
+              12
+            ],
+            [
+              "SAI1",
+              "SD_A",
+              14
+            ],
+            [
+              "SPI2",
+              "MISO",
+              5
+            ],
+            [
+              "TIM1",
+              "CH3",
+              6
+            ],
+            [
+              "TIM17",
+              "BKIN",
+              1
+            ],
+            [
+              "TIM2",
+              "CH4",
+              10
+            ],
+            [
+              "TIM8",
+              "BKIN",
+              11
+            ],
+            [
+              "USART1",
+              "RX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 34,
+          "pn": "PC4",
+          "mcu_pin": "PC4",
+          "names": [
+            "PC4"
+          ],
+          "power": false,
+          "af": [
+            [
+              "I2C2",
+              "SCL",
+              4
+            ],
+            [
+              "QUADSPI1",
+              "BK2_IO3",
+              10
+            ],
+            [
+              "TIM1",
+              "ETR",
+              2
+            ],
+            [
+              "USART1",
+              "TX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 35,
+          "pn": "PA2 or PC4",
+          "mcu_pin": null,
+          "names": [
+            "PA2 or PC4",
+            "PA2",
+            "PC4"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 36,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 37,
+          "pn": "PA3 or PC5",
+          "mcu_pin": null,
+          "names": [
+            "PA3 or PC5",
+            "PA3",
+            "PC5"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 38,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        }
+      ]
+    }
+  ],
   "used_pins": [
     {
       "pin": "PA13",
@@ -418,9 +3843,9 @@
       "license": null
     },
     "headers": {
-      "source": null,
-      "commit": null,
-      "license": null
+      "source": "UM2505 STM32G4 Nucleo-64 boards (MB1367)",
+      "commit": "Rev 7 (May-2026)",
+      "license": "(c) STMicroelectronics, no license stated; factual pin assignments only"
     },
     "af": {
       "source": "stm32-data-generated",
@@ -430,7 +3855,8 @@
   },
   "licenses": {
     "data": [
-      "BSD-3-Clause"
+      "BSD-3-Clause",
+      "(c) STMicroelectronics, no license stated; factual pin assignments only (UM2505 STM32G4 Nucleo-64 boards (MB1367))"
     ],
     "physical": null
   }

@@ -1,7 +1,7 @@
 # STM32 KiCad library — build summary
 
 - Boards (canonical): **460**
-- Board symbols (boards with real pin data): **243** (83 header-mapped)
+- Board symbols (boards with real pin data): **243** (89 header-mapped)
 - Board footprints (measured pads): **31** (24 with measured outline, 7 pads-only)
 - MCU family libraries: **28**
 - Concrete MCU symbols: **2940** (545 shared parent symbols)

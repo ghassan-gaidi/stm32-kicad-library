@@ -329,6 +329,30 @@
       ]
     },
     {
+      "name": "UM2206 STM32 Nucleo-64-P boards (MB1319)",
+      "url": "https://www.st.com/resource/en/user_manual/um2206-stm32-nucleo64p-boards-mb1319-stmicroelectronics.pdf",
+      "commit": "Rev 6 (24-Jun-2022)",
+      "license": "(c) STMicroelectronics, no license stated; factual pin assignments only",
+      "used_for": "vendor header pin tables and geometry via scripts/vendor (curated)",
+      "boards": [
+        "nucleo-l412rb-p",
+        "nucleo-l433rc-p",
+        "nucleo-l452re-p"
+      ]
+    },
+    {
+      "name": "UM2505 STM32G4 Nucleo-64 boards (MB1367)",
+      "url": "https://www.st.com/resource/en/user_manual/um2505-stm32g4-nucleo64-boards-mb1367-stmicroelectronics.pdf",
+      "commit": "Rev 7 (May-2026)",
+      "license": "(c) STMicroelectronics, no license stated; factual pin assignments only",
+      "used_for": "vendor header pin tables and geometry via scripts/vendor (curated)",
+      "boards": [
+        "nucleo-g431rb",
+        "nucleo-g474re",
+        "nucleo-g491re"
+      ]
+    },
+    {
       "name": "OLIMEX/OLIMEXINO-STM32F3",
       "url": "https://github.com/OLIMEX/OLIMEXINO-STM32F3",
       "commit": "0284b217ba395e54405febc39ebc37b7aefb7881",
