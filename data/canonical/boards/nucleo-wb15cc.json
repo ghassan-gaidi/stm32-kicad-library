@@ -95,6 +95,11 @@
           5
         ],
         [
+          "TRACE",
+          "SYS_JTMS-SWDIO",
+          0
+        ],
+        [
           "TSC",
           "G7_IO1",
           9
@@ -120,6 +125,11 @@
           "SPI1",
           "NSS",
           5
+        ],
+        [
+          "TRACE",
+          "SYS_JTCK-SWCLK",
+          0
         ]
       ]
     },
@@ -176,6 +186,11 @@
           "COMP1",
           "OUT",
           12
+        ],
+        [
+          "RF",
+          "TX_MOD_EXT_PA",
+          6
         ]
       ]
     },
@@ -215,6 +230,11 @@
           "TIM2",
           "CH2",
           1
+        ],
+        [
+          "TRACE",
+          "SYS_JTDO-SWO",
+          0
         ],
         [
           "USART1",
@@ -367,9 +387,9 @@
       "license": null
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

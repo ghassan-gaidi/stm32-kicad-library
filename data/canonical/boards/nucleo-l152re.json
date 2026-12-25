@@ -120,13 +120,18 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
               14
             ],
             [
-              "RTC",
-              "TAMP2",
+              "MCO",
+              "SYS_WKUP1",
+              0
+            ],
+            [
+              "TAMPER",
+              "RTC_TAMP2",
               0
             ],
             [
@@ -138,6 +143,16 @@
               "TIM5",
               "CH1",
               2
+            ],
+            [
+              "TIM_IC1",
+              "TIMX_IC1",
+              14
+            ],
+            [
+              "TS",
+              "G1_IO1",
+              14
             ],
             [
               "USART2",
@@ -157,8 +172,8 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
               14
             ],
             [
@@ -175,6 +190,16 @@
               "TIM5",
               "CH2",
               2
+            ],
+            [
+              "TIM_IC2",
+              "TIMX_IC2",
+              14
+            ],
+            [
+              "TS",
+              "G1_IO2",
+              14
             ],
             [
               "USART2",
@@ -194,8 +219,8 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
               14
             ],
             [
@@ -205,13 +230,18 @@
             ],
             [
               "SPI3",
-              "I2S_WS",
+              "I2S3_WS",
               6
             ],
             [
               "SPI3",
               "NSS",
               6
+            ],
+            [
+              "TIM_IC1",
+              "TIMX_IC1",
+              14
             ],
             [
               "USART2",
@@ -231,8 +261,13 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
+              14
+            ],
+            [
+              "COMP",
+              "SYS_V_REF_OUT",
               14
             ],
             [
@@ -244,6 +279,11 @@
               "TIM3",
               "CH3",
               2
+            ],
+            [
+              "TS",
+              "G3_IO1",
+              14
             ]
           ]
         },
@@ -292,6 +332,16 @@
               11
             ],
             [
+              "TIM_IC2",
+              "TIMX_IC2",
+              14
+            ],
+            [
+              "TS",
+              "G4_IO2",
+              14
+            ],
+            [
               "USART1",
               "TX",
               7
@@ -315,13 +365,23 @@
             ],
             [
               "SPI3",
-              "I2S_MCK",
+              "I2S3_MCK",
               6
             ],
             [
               "TIM3",
               "CH2",
               2
+            ],
+            [
+              "TIM_IC4",
+              "TIMX_IC4",
+              14
+            ],
+            [
+              "TS",
+              "G10_IO2",
+              14
             ]
           ]
         },
@@ -336,8 +396,8 @@
           "power": false,
           "af": [
             [
-              "COMP2",
-              "INP",
+              "COMP",
+              "COMP2_INP",
               14
             ],
             [
@@ -349,6 +409,11 @@
               "TIM4",
               "CH1",
               2
+            ],
+            [
+              "TS",
+              "G6_IO3",
+              14
             ],
             [
               "USART1",
@@ -368,8 +433,8 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
               14
             ],
             [
@@ -391,6 +456,16 @@
               "TIM3",
               "CH2",
               2
+            ],
+            [
+              "TIM_IC4",
+              "TIMX_IC4",
+              14
+            ],
+            [
+              "TS",
+              "G2_IO2",
+              14
             ]
           ]
         },
@@ -405,8 +480,8 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
               14
             ],
             [
@@ -428,6 +503,16 @@
               "TIM3",
               "CH1",
               2
+            ],
+            [
+              "TIM_IC3",
+              "TIMX_IC3",
+              14
+            ],
+            [
+              "TS",
+              "G2_IO1",
+              14
             ]
           ]
         },
@@ -442,8 +527,8 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
               14
             ],
             [
@@ -455,6 +540,11 @@
               "TIM2",
               "CH1",
               1
+            ],
+            [
+              "TIM_IC2",
+              "TIMX_IC2",
+              14
             ]
           ]
         },
@@ -559,8 +649,8 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
               14
             ],
             [
@@ -584,6 +674,16 @@
               3
             ],
             [
+              "TIM_IC4",
+              "TIMX_IC4",
+              14
+            ],
+            [
+              "TS",
+              "G1_IO4",
+              14
+            ],
+            [
               "USART2",
               "RX",
               7
@@ -601,8 +701,8 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
               14
             ],
             [
@@ -624,6 +724,16 @@
               "TIM9",
               "CH1",
               3
+            ],
+            [
+              "TIM_IC3",
+              "TIMX_IC3",
+              14
+            ],
+            [
+              "TS",
+              "G1_IO3",
+              14
             ],
             [
               "USART2",
@@ -648,6 +758,16 @@
               11
             ],
             [
+              "TIM_IC3",
+              "TIMX_IC3",
+              14
+            ],
+            [
+              "TS",
+              "G4_IO3",
+              14
+            ],
+            [
               "USART1",
               "RX",
               7
@@ -665,8 +785,8 @@
           "power": false,
           "af": [
             [
-              "COMP2",
-              "INM",
+              "COMP",
+              "COMP2_INM",
               14
             ],
             [
@@ -675,13 +795,18 @@
               11
             ],
             [
+              "MCO",
+              "SYS_JTDO-TRACESWO",
+              0
+            ],
+            [
               "SPI1",
               "SCK",
               5
             ],
             [
               "SPI3",
-              "I2S_CK",
+              "I2S3_CK",
               6
             ],
             [
@@ -707,8 +832,8 @@
           "power": false,
           "af": [
             [
-              "COMP2",
-              "INP",
+              "COMP",
+              "COMP2_INP",
               14
             ],
             [
@@ -728,7 +853,7 @@
             ],
             [
               "SPI3",
-              "I2S_SD",
+              "I2S3_SD",
               6
             ],
             [
@@ -740,6 +865,11 @@
               "TIM3",
               "CH2",
               2
+            ],
+            [
+              "TS",
+              "G6_IO2",
+              14
             ]
           ]
         },
@@ -754,14 +884,19 @@
           "power": false,
           "af": [
             [
-              "COMP2",
-              "INP",
+              "COMP",
+              "COMP2_INP",
               14
             ],
             [
               "LCD",
               "SEG8",
               11
+            ],
+            [
+              "MCO",
+              "SYS_JTRST",
+              0
             ],
             [
               "SPI1",
@@ -777,6 +912,11 @@
               "TIM3",
               "CH1",
               2
+            ],
+            [
+              "TS",
+              "G6_IO1",
+              14
             ]
           ]
         },
@@ -828,9 +968,19 @@
               11
             ],
             [
-              "RCC",
               "MCO",
+              "RCC_MCO",
               0
+            ],
+            [
+              "TIM_IC1",
+              "TIMX_IC1",
+              14
+            ],
+            [
+              "TS",
+              "G4_IO1",
+              14
             ],
             [
               "USART1",
@@ -870,13 +1020,18 @@
             ],
             [
               "SPI3",
-              "I2S_CK",
+              "I2S3_CK",
               6
             ],
             [
               "SPI3",
               "SCK",
               6
+            ],
+            [
+              "TIM_IC3",
+              "TIMX_IC3",
+              14
             ],
             [
               "UART4",
@@ -920,6 +1075,11 @@
               6
             ],
             [
+              "TIM_IC4",
+              "TIMX_IC4",
+              14
+            ],
+            [
               "UART4",
               "RX",
               8
@@ -957,13 +1117,18 @@
             ],
             [
               "SPI3",
-              "I2S_SD",
+              "I2S3_SD",
               6
             ],
             [
               "SPI3",
               "MOSI",
               6
+            ],
+            [
+              "TIM_IC1",
+              "TIMX_IC1",
+              14
             ],
             [
               "UART5",
@@ -1005,6 +1170,11 @@
               "TIM3",
               "ETR",
               2
+            ],
+            [
+              "TIM_IC3",
+              "TIMX_IC3",
+              14
             ],
             [
               "UART5",
@@ -1095,7 +1265,23 @@
             "PA13"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "MCO",
+              "SYS_JTMS-SWDIO",
+              0
+            ],
+            [
+              "TIM_IC2",
+              "TIMX_IC2",
+              14
+            ],
+            [
+              "TS",
+              "G5_IO1",
+              14
+            ]
+          ]
         },
         {
           "position": 14,
@@ -1115,7 +1301,23 @@
             "PA14"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "MCO",
+              "SYS_JTCK-SWCLK",
+              0
+            ],
+            [
+              "TIM_IC3",
+              "TIMX_IC3",
+              14
+            ],
+            [
+              "TS",
+              "G5_IO2",
+              14
+            ]
+          ]
         },
         {
           "position": 16,
@@ -1142,13 +1344,18 @@
               11
             ],
             [
+              "MCO",
+              "SYS_JTDI",
+              0
+            ],
+            [
               "SPI1",
               "NSS",
               5
             ],
             [
               "SPI3",
-              "I2S_WS",
+              "I2S3_WS",
               6
             ],
             [
@@ -1160,6 +1367,16 @@
               "TIM2",
               "CH1",
               1
+            ],
+            [
+              "TIM_IC4",
+              "TIMX_IC4",
+              14
+            ],
+            [
+              "TS",
+              "G5_IO3",
+              14
             ]
           ]
         },
@@ -1203,8 +1420,13 @@
           "power": false,
           "af": [
             [
-              "COMP2",
-              "INP",
+              "COMP",
+              "COMP2_INP",
+              14
+            ],
+            [
+              "COMP",
+              "SYS_PVD_IN",
               14
             ],
             [
@@ -1216,6 +1438,11 @@
               "TIM4",
               "CH2",
               2
+            ],
+            [
+              "TS",
+              "G6_IO4",
+              14
             ],
             [
               "USART1",
@@ -1244,24 +1471,34 @@
           "power": false,
           "af": [
             [
-              "RTC",
-              "OUT_ALARM",
+              "MCO",
+              "SYS_WKUP2",
               0
             ],
             [
-              "RTC",
-              "OUT_CALIB",
+              "TAMPER",
+              "RTC_OUT_ALARM",
               0
             ],
             [
-              "RTC",
-              "TAMP1",
+              "TAMPER",
+              "RTC_OUT_CALIB",
               0
             ],
             [
-              "RTC",
-              "TS",
+              "TAMPER",
+              "RTC_TAMP1",
               0
+            ],
+            [
+              "TAMPER",
+              "RTC_TS",
+              0
+            ],
+            [
+              "TIM_IC2",
+              "TIMX_IC2",
+              14
             ]
           ]
         },
@@ -1285,9 +1522,14 @@
           "power": false,
           "af": [
             [
-              "RCC",
-              "OSC32_IN",
+              "MCO",
+              "RCC_OSC32_IN",
               0
+            ],
+            [
+              "TIM_IC3",
+              "TIMX_IC3",
+              14
             ]
           ]
         },
@@ -1309,9 +1551,14 @@
           "power": false,
           "af": [
             [
-              "RCC",
-              "OSC32_OUT",
+              "MCO",
+              "RCC_OSC32_OUT",
               0
+            ],
+            [
+              "TIM_IC4",
+              "TIMX_IC4",
+              14
             ]
           ]
         },
@@ -1325,13 +1572,18 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
               14
             ],
             [
-              "RTC",
-              "TAMP2",
+              "MCO",
+              "SYS_WKUP1",
+              0
+            ],
+            [
+              "TAMPER",
+              "RTC_TAMP2",
               0
             ],
             [
@@ -1343,6 +1595,16 @@
               "TIM5",
               "CH1",
               2
+            ],
+            [
+              "TIM_IC1",
+              "TIMX_IC1",
+              14
+            ],
+            [
+              "TS",
+              "G1_IO1",
+              14
             ],
             [
               "USART2",
@@ -1361,8 +1623,8 @@
           "power": false,
           "af": [
             [
-              "RCC",
-              "OSC_IN",
+              "MCO",
+              "RCC_OSC_IN",
               0
             ]
           ]
@@ -1377,8 +1639,8 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
               14
             ],
             [
@@ -1397,6 +1659,16 @@
               2
             ],
             [
+              "TIM_IC2",
+              "TIMX_IC2",
+              14
+            ],
+            [
+              "TS",
+              "G1_IO2",
+              14
+            ],
+            [
               "USART2",
               "RTS",
               7
@@ -1413,8 +1685,8 @@
           "power": false,
           "af": [
             [
-              "RCC",
-              "OSC_OUT",
+              "MCO",
+              "RCC_OSC_OUT",
               0
             ]
           ]
@@ -1429,8 +1701,8 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
               14
             ],
             [
@@ -1440,13 +1712,18 @@
             ],
             [
               "SPI3",
-              "I2S_WS",
+              "I2S3_WS",
               6
             ],
             [
               "SPI3",
               "NSS",
               6
+            ],
+            [
+              "TIM_IC1",
+              "TIMX_IC1",
+              14
             ],
             [
               "USART2",
@@ -1475,8 +1752,13 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
+              14
+            ],
+            [
+              "COMP",
+              "SYS_V_REF_OUT",
               14
             ],
             [
@@ -1488,6 +1770,11 @@
               "TIM3",
               "CH3",
               2
+            ],
+            [
+              "TS",
+              "G3_IO1",
+              14
             ]
           ]
         },
@@ -1501,14 +1788,24 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
               14
             ],
             [
               "LCD",
               "SEG20",
               11
+            ],
+            [
+              "TIM_IC3",
+              "TIMX_IC3",
+              14
+            ],
+            [
+              "TS",
+              "G8_IO3",
+              14
             ]
           ]
         },
@@ -1534,14 +1831,24 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
               14
             ],
             [
               "LCD",
               "SEG21",
               11
+            ],
+            [
+              "TIM_IC4",
+              "TIMX_IC4",
+              14
+            ],
+            [
+              "TS",
+              "G8_IO4",
+              14
             ]
           ]
         },
@@ -1580,6 +1887,16 @@
               "TIM3",
               "CH4",
               2
+            ],
+            [
+              "TIM_IC2",
+              "TIMX_IC2",
+              14
+            ],
+            [
+              "TS",
+              "G10_IO4",
+              14
             ]
           ]
         },
@@ -1601,6 +1918,16 @@
               "TIM3",
               "CH3",
               2
+            ],
+            [
+              "TIM_IC1",
+              "TIMX_IC1",
+              14
+            ],
+            [
+              "TS",
+              "G10_IO3",
+              14
             ]
           ]
         },
@@ -1651,13 +1978,23 @@
             ],
             [
               "SPI2",
-              "I2S_MCK",
+              "I2S2_MCK",
               5
             ],
             [
               "TIM3",
               "CH1",
               2
+            ],
+            [
+              "TIM_IC3",
+              "TIMX_IC3",
+              14
+            ],
+            [
+              "TS",
+              "G10_IO1",
+              14
             ]
           ]
         },
@@ -1702,14 +2039,24 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
               14
             ],
             [
               "LCD",
               "SEG23",
               11
+            ],
+            [
+              "TIM_IC2",
+              "TIMX_IC2",
+              14
+            ],
+            [
+              "TS",
+              "G9_IO2",
+              14
             ]
           ]
         },
@@ -1759,8 +2106,8 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
               14
             ],
             [
@@ -1772,6 +2119,11 @@
               "TIM2",
               "CH1",
               1
+            ],
+            [
+              "TIM_IC2",
+              "TIMX_IC2",
+              14
             ]
           ]
         },
@@ -1790,6 +2142,11 @@
               5
             ],
             [
+              "TIM_IC1",
+              "TIMX_IC1",
+              14
+            ],
+            [
               "USART1",
               "RTS",
               7
@@ -1806,8 +2163,8 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
               14
             ],
             [
@@ -1829,6 +2186,16 @@
               "TIM3",
               "CH1",
               2
+            ],
+            [
+              "TIM_IC3",
+              "TIMX_IC3",
+              14
+            ],
+            [
+              "TS",
+              "G2_IO1",
+              14
             ]
           ]
         },
@@ -1847,6 +2214,11 @@
               5
             ],
             [
+              "TIM_IC4",
+              "TIMX_IC4",
+              14
+            ],
+            [
               "USART1",
               "CTS",
               7
@@ -1863,8 +2235,8 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
               14
             ],
             [
@@ -1886,6 +2258,16 @@
               "TIM3",
               "CH2",
               2
+            ],
+            [
+              "TIM_IC4",
+              "TIMX_IC4",
+              14
+            ],
+            [
+              "TS",
+              "G2_IO2",
+              14
             ]
           ]
         },
@@ -1899,8 +2281,8 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
               14
             ],
             [
@@ -1915,7 +2297,7 @@
             ],
             [
               "SPI2",
-              "I2S_WS",
+              "I2S2_WS",
               5
             ],
             [
@@ -1927,6 +2309,11 @@
               "TIM10",
               "CH1",
               3
+            ],
+            [
+              "TS",
+              "G7_IO1",
+              14
             ],
             [
               "USART3",
@@ -1945,8 +2332,8 @@
           "power": false,
           "af": [
             [
-              "COMP2",
-              "INP",
+              "COMP",
+              "COMP2_INP",
               14
             ],
             [
@@ -1958,6 +2345,11 @@
               "TIM4",
               "CH1",
               2
+            ],
+            [
+              "TS",
+              "G6_IO3",
+              14
             ],
             [
               "USART1",
@@ -2013,13 +2405,23 @@
             ],
             [
               "SPI3",
-              "I2S_MCK",
+              "I2S3_MCK",
               6
             ],
             [
               "TIM3",
               "CH2",
               2
+            ],
+            [
+              "TIM_IC4",
+              "TIMX_IC4",
+              14
+            ],
+            [
+              "TS",
+              "G10_IO2",
+              14
             ]
           ]
         },
@@ -2048,6 +2450,16 @@
               11
             ],
             [
+              "TIM_IC2",
+              "TIMX_IC2",
+              14
+            ],
+            [
+              "TS",
+              "G4_IO2",
+              14
+            ],
+            [
               "USART1",
               "TX",
               7
@@ -2062,7 +2474,13 @@
             "PB2"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "TS",
+              "G3_IO3",
+              14
+            ]
+          ]
         },
         {
           "position": 23,
@@ -2079,9 +2497,19 @@
               11
             ],
             [
-              "RCC",
               "MCO",
+              "RCC_MCO",
               0
+            ],
+            [
+              "TIM_IC1",
+              "TIMX_IC1",
+              14
+            ],
+            [
+              "TS",
+              "G4_IO1",
+              14
             ],
             [
               "USART1",
@@ -2100,8 +2528,13 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
+              14
+            ],
+            [
+              "COMP",
+              "SYS_V_REF_OUT",
               14
             ],
             [
@@ -2113,6 +2546,11 @@
               "TIM3",
               "CH4",
               2
+            ],
+            [
+              "TS",
+              "G3_IO2",
+              14
             ]
           ]
         },
@@ -2157,8 +2595,8 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
               14
             ],
             [
@@ -2167,13 +2605,13 @@
               11
             ],
             [
-              "RTC",
-              "REFIN",
+              "RTC_50Hz",
+              "RTC_REFIN",
               0
             ],
             [
               "SPI2",
-              "I2S_SD",
+              "I2S2_SD",
               5
             ],
             [
@@ -2185,6 +2623,11 @@
               "TIM11",
               "CH1",
               3
+            ],
+            [
+              "TS",
+              "G7_IO4",
+              14
             ]
           ]
         },
@@ -2198,14 +2641,19 @@
           "power": false,
           "af": [
             [
-              "COMP2",
-              "INP",
+              "COMP",
+              "COMP2_INP",
               14
             ],
             [
               "LCD",
               "SEG8",
               11
+            ],
+            [
+              "MCO",
+              "SYS_JTRST",
+              0
             ],
             [
               "SPI1",
@@ -2221,6 +2669,11 @@
               "TIM3",
               "CH1",
               2
+            ],
+            [
+              "TS",
+              "G6_IO1",
+              14
             ]
           ]
         },
@@ -2234,8 +2687,8 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
               14
             ],
             [
@@ -2254,6 +2707,11 @@
               3
             ],
             [
+              "TS",
+              "G7_IO3",
+              14
+            ],
+            [
               "USART3",
               "RTS",
               7
@@ -2270,8 +2728,8 @@
           "power": false,
           "af": [
             [
-              "COMP2",
-              "INP",
+              "COMP",
+              "COMP2_INP",
               14
             ],
             [
@@ -2291,7 +2749,7 @@
             ],
             [
               "SPI3",
-              "I2S_SD",
+              "I2S3_SD",
               6
             ],
             [
@@ -2303,6 +2761,11 @@
               "TIM3",
               "CH2",
               2
+            ],
+            [
+              "TS",
+              "G6_IO2",
+              14
             ]
           ]
         },
@@ -2316,8 +2779,8 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
               14
             ],
             [
@@ -2327,7 +2790,7 @@
             ],
             [
               "SPI2",
-              "I2S_CK",
+              "I2S2_CK",
               5
             ],
             [
@@ -2339,6 +2802,11 @@
               "TIM9",
               "CH1",
               3
+            ],
+            [
+              "TS",
+              "G7_IO2",
+              14
             ],
             [
               "USART3",
@@ -2357,8 +2825,8 @@
           "power": false,
           "af": [
             [
-              "COMP2",
-              "INM",
+              "COMP",
+              "COMP2_INM",
               14
             ],
             [
@@ -2367,13 +2835,18 @@
               11
             ],
             [
+              "MCO",
+              "SYS_JTDO-TRACESWO",
+              0
+            ],
+            [
               "SPI1",
               "SCK",
               5
             ],
             [
               "SPI3",
-              "I2S_CK",
+              "I2S3_CK",
               6
             ],
             [
@@ -2413,6 +2886,16 @@
               11
             ],
             [
+              "TIM_IC3",
+              "TIMX_IC3",
+              14
+            ],
+            [
+              "TS",
+              "G4_IO3",
+              14
+            ],
+            [
               "USART1",
               "RX",
               7
@@ -2429,14 +2912,24 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
               14
             ],
             [
               "LCD",
               "SEG22",
               11
+            ],
+            [
+              "TIM_IC1",
+              "TIMX_IC1",
+              14
+            ],
+            [
+              "TS",
+              "G9_IO1",
+              14
             ]
           ]
         },
@@ -2450,8 +2943,8 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
               14
             ],
             [
@@ -2473,6 +2966,16 @@
               "TIM9",
               "CH1",
               3
+            ],
+            [
+              "TIM_IC3",
+              "TIMX_IC3",
+              14
+            ],
+            [
+              "TS",
+              "G1_IO3",
+              14
             ],
             [
               "USART2",
@@ -2499,8 +3002,8 @@
           "power": false,
           "af": [
             [
-              "COMP1",
-              "INP",
+              "COMP",
+              "COMP1_INP",
               14
             ],
             [
@@ -2522,6 +3025,16 @@
               "TIM9",
               "CH2",
               3
+            ],
+            [
+              "TIM_IC4",
+              "TIMX_IC4",
+              14
+            ],
+            [
+              "TS",
+              "G1_IO4",
+              14
             ],
             [
               "USART2",
@@ -2546,13 +3059,45 @@
       "pin": "PA13",
       "label": "TMS",
       "kind": "debug",
-      "af": []
+      "af": [
+        [
+          "MCO",
+          "SYS_JTMS-SWDIO",
+          0
+        ],
+        [
+          "TIM_IC2",
+          "TIMX_IC2",
+          14
+        ],
+        [
+          "TS",
+          "G5_IO1",
+          14
+        ]
+      ]
     },
     {
       "pin": "PA14",
       "label": "TCK",
       "kind": "debug",
-      "af": []
+      "af": [
+        [
+          "MCO",
+          "SYS_JTCK-SWCLK",
+          0
+        ],
+        [
+          "TIM_IC3",
+          "TIMX_IC3",
+          14
+        ],
+        [
+          "TS",
+          "G5_IO2",
+          14
+        ]
+      ]
     },
     {
       "pin": "PA2",
@@ -2560,8 +3105,8 @@
       "kind": "uart",
       "af": [
         [
-          "COMP1",
-          "INP",
+          "COMP",
+          "COMP1_INP",
           14
         ],
         [
@@ -2585,6 +3130,16 @@
           3
         ],
         [
+          "TIM_IC3",
+          "TIMX_IC3",
+          14
+        ],
+        [
+          "TS",
+          "G1_IO3",
+          14
+        ],
+        [
           "USART2",
           "TX",
           7
@@ -2597,8 +3152,8 @@
       "kind": "uart",
       "af": [
         [
-          "COMP1",
-          "INP",
+          "COMP",
+          "COMP1_INP",
           14
         ],
         [
@@ -2622,6 +3177,16 @@
           3
         ],
         [
+          "TIM_IC4",
+          "TIMX_IC4",
+          14
+        ],
+        [
+          "TS",
+          "G1_IO4",
+          14
+        ],
+        [
           "USART2",
           "RX",
           7
@@ -2634,8 +3199,8 @@
       "kind": "led",
       "af": [
         [
-          "COMP1",
-          "INP",
+          "COMP",
+          "COMP1_INP",
           14
         ],
         [
@@ -2647,6 +3212,11 @@
           "TIM2",
           "CH1",
           1
+        ],
+        [
+          "TIM_IC2",
+          "TIMX_IC2",
+          14
         ]
       ]
     },
@@ -2656,8 +3226,8 @@
       "kind": "debug",
       "af": [
         [
-          "COMP2",
-          "INM",
+          "COMP",
+          "COMP2_INM",
           14
         ],
         [
@@ -2666,13 +3236,18 @@
           11
         ],
         [
+          "MCO",
+          "SYS_JTDO-TRACESWO",
+          0
+        ],
+        [
           "SPI1",
           "SCK",
           5
         ],
         [
           "SPI3",
-          "I2S_CK",
+          "I2S3_CK",
           6
         ],
         [
@@ -2693,24 +3268,34 @@
       "kind": "button",
       "af": [
         [
-          "RTC",
-          "OUT_ALARM",
+          "MCO",
+          "SYS_WKUP2",
           0
         ],
         [
-          "RTC",
-          "OUT_CALIB",
+          "TAMPER",
+          "RTC_OUT_ALARM",
           0
         ],
         [
-          "RTC",
-          "TAMP1",
+          "TAMPER",
+          "RTC_OUT_CALIB",
           0
         ],
         [
-          "RTC",
-          "TS",
+          "TAMPER",
+          "RTC_TAMP1",
           0
+        ],
+        [
+          "TAMPER",
+          "RTC_TS",
+          0
+        ],
+        [
+          "TIM_IC2",
+          "TIMX_IC2",
+          14
         ]
       ]
     },
@@ -2720,9 +3305,14 @@
       "kind": "gpio",
       "af": [
         [
-          "RCC",
-          "OSC32_IN",
+          "MCO",
+          "RCC_OSC32_IN",
           0
+        ],
+        [
+          "TIM_IC3",
+          "TIMX_IC3",
+          14
         ]
       ]
     },
@@ -2732,9 +3322,14 @@
       "kind": "gpio",
       "af": [
         [
-          "RCC",
-          "OSC32_OUT",
+          "MCO",
+          "RCC_OSC32_OUT",
           0
+        ],
+        [
+          "TIM_IC4",
+          "TIMX_IC4",
+          14
         ]
       ]
     },
@@ -2744,8 +3339,8 @@
       "kind": "gpio",
       "af": [
         [
-          "RCC",
-          "OSC_IN",
+          "MCO",
+          "RCC_OSC_IN",
           0
         ]
       ]
@@ -2756,8 +3351,8 @@
       "kind": "gpio",
       "af": [
         [
-          "RCC",
-          "OSC_OUT",
+          "MCO",
+          "RCC_OSC_OUT",
           0
         ]
       ]
@@ -2826,9 +3421,9 @@
       "license": "(c) STMicroelectronics, no license stated; factual pin assignments only"
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

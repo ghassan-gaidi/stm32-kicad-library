@@ -35,9 +35,19 @@
       "kind": "gpio",
       "af": [
         [
+          "IR",
+          "OUT",
+          1
+        ],
+        [
           "TIM3",
           "ETR",
           3
+        ],
+        [
+          "TRACE",
+          "DEBUG_SWDIO",
+          0
         ],
         [
           "USART2",
@@ -52,14 +62,14 @@
       "kind": "gpio",
       "af": [
         [
-          "RCC",
-          "MCO_2",
-          11
+          "I2S1",
+          "WS",
+          8
         ],
         [
-          "SPI1",
-          "I2S_WS",
-          8
+          "MCO2",
+          "RCC_MCO_2",
+          11
         ],
         [
           "SPI1",
@@ -70,6 +80,11 @@
           "TIM1",
           "CH1",
           10
+        ],
+        [
+          "TRACE",
+          "DEBUG_SWCLK",
+          0
         ],
         [
           "USART1",
@@ -105,7 +120,7 @@
       "af": [
         [
           "SPI1",
-          "I2S_SD",
+          "I2S1_SD",
           0
         ],
         [
@@ -164,7 +179,7 @@
       "af": [
         [
           "SPI1",
-          "I2S_WS",
+          "I2S1_WS",
           0
         ],
         [
@@ -201,7 +216,7 @@
       "af": [
         [
           "SPI1",
-          "I2S_CK",
+          "I2S1_CK",
           0
         ],
         [
@@ -233,7 +248,7 @@
       "af": [
         [
           "SPI1",
-          "I2S_MCK",
+          "I2S1_MCK",
           0
         ],
         [
@@ -265,7 +280,7 @@
       "af": [
         [
           "SPI1",
-          "I2S_SD",
+          "I2S1_SD",
           0
         ],
         [
@@ -301,19 +316,19 @@
       "kind": "gpio",
       "af": [
         [
-          "RCC",
-          "MCO_1",
+          "I2S1",
+          "WS",
+          8
+        ],
+        [
+          "MCO",
+          "RCC_MCO",
           0
         ],
         [
-          "RCC",
-          "MCO_2",
+          "MCO2",
+          "RCC_MCO_2",
           15
-        ],
-        [
-          "SPI1",
-          "I2S_WS",
-          8
         ],
         [
           "SPI1",
@@ -374,6 +389,11 @@
       "kind": "led",
       "af": [
         [
+          "EVENTOUT",
+          "TIM17_BKIN",
+          15
+        ],
+        [
           "I2C1",
           "SCL",
           6
@@ -384,18 +404,18 @@
           7
         ],
         [
-          "SPI1",
-          "I2S_CK",
+          "I2S1",
+          "CK",
           10
         ],
         [
-          "SPI1",
-          "I2S_MCK",
+          "I2S1",
+          "MCK",
           9
         ],
         [
-          "SPI1",
-          "I2S_SD",
+          "I2S1",
+          "SD",
           8
         ],
         [
@@ -432,11 +452,6 @@
           "TIM16",
           "CH1N",
           2
-        ],
-        [
-          "TIM17",
-          "BKIN",
-          15
         ],
         [
           "TIM3",
@@ -491,8 +506,8 @@
       "kind": "button",
       "af": [
         [
-          "RCC",
-          "MCO_1",
+          "MCO",
+          "RCC_MCO",
           0
         ],
         [
@@ -578,9 +593,9 @@
       "license": null
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

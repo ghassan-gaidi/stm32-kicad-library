@@ -27,139 +27,587 @@
       "pin": "PA0",
       "label": "STTS22H_INT",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "COMP1",
+          "OUT",
+          12
+        ],
+        [
+          "TIM2",
+          "CH1",
+          1
+        ],
+        [
+          "TIM2",
+          "ETR",
+          14
+        ]
+      ]
     },
     {
       "pin": "PA1",
       "label": "STMOD+_RESET",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "I2C1",
+          "SMBA",
+          4
+        ],
+        [
+          "SPI1",
+          "SCK",
+          5
+        ],
+        [
+          "TIM2",
+          "CH2",
+          1
+        ]
+      ]
     },
     {
       "pin": "PA10",
       "label": "STMOD+_UART1_RX",
       "kind": "uart",
-      "af": []
+      "af": [
+        [
+          "I2C1",
+          "SDA",
+          4
+        ],
+        [
+          "TIM1",
+          "CH3",
+          1
+        ],
+        [
+          "TSC",
+          "G7_IO2",
+          9
+        ],
+        [
+          "USART1",
+          "RX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PA11",
       "label": "STMOD+_UART1_CTS",
       "kind": "uart",
-      "af": []
+      "af": [
+        [
+          "SPI1",
+          "MISO",
+          5
+        ],
+        [
+          "TIM1",
+          "BKIN2",
+          2
+        ],
+        [
+          "TIM1",
+          "CH4",
+          1
+        ],
+        [
+          "USART1",
+          "CTS",
+          7
+        ],
+        [
+          "USART1",
+          "NSS",
+          7
+        ]
+      ]
     },
     {
       "pin": "PA12",
       "label": "STMOD+_UART1_RTS",
       "kind": "uart",
-      "af": []
+      "af": [
+        [
+          "LPUART1",
+          "RX",
+          8
+        ],
+        [
+          "SPI1",
+          "MOSI",
+          5
+        ],
+        [
+          "TIM1",
+          "ETR",
+          1
+        ],
+        [
+          "USART1",
+          "DE",
+          7
+        ],
+        [
+          "USART1",
+          "RTS",
+          7
+        ]
+      ]
     },
     {
       "pin": "PA13",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "SPI1",
+          "MOSI",
+          5
+        ],
+        [
+          "TRACE",
+          "SYS_JTMS-SWDIO",
+          0
+        ],
+        [
+          "TSC",
+          "G7_IO1",
+          9
+        ]
+      ]
     },
     {
       "pin": "PA14",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "I2C1",
+          "SMBA",
+          4
+        ],
+        [
+          "LPTIM1",
+          "OUT",
+          1
+        ],
+        [
+          "SPI1",
+          "NSS",
+          5
+        ],
+        [
+          "TRACE",
+          "SYS_JTCK-SWCLK",
+          0
+        ]
+      ]
     },
     {
       "pin": "PA2",
       "label": "STMOD+_GPIO4",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LPUART1",
+          "TX",
+          8
+        ],
+        [
+          "LSCO",
+          "RCC_LSCO",
+          0
+        ],
+        [
+          "TIM2",
+          "CH3",
+          1
+        ]
+      ]
     },
     {
       "pin": "PA3",
       "label": "STMOD+_ADC",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LPUART1",
+          "RX",
+          8
+        ],
+        [
+          "TIM2",
+          "CH4",
+          1
+        ]
+      ]
     },
     {
       "pin": "PA4",
       "label": "STMOD+_SPI1_NSS",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LPTIM2",
+          "OUT",
+          14
+        ],
+        [
+          "SPI1",
+          "NSS",
+          5
+        ]
+      ]
     },
     {
       "pin": "PA5",
       "label": "STMOD+_SPI1_SCK",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LPTIM2",
+          "ETR",
+          14
+        ],
+        [
+          "SPI1",
+          "MOSI",
+          4
+        ],
+        [
+          "SPI1",
+          "SCK",
+          5
+        ],
+        [
+          "TIM2",
+          "CH1",
+          1
+        ],
+        [
+          "TIM2",
+          "ETR",
+          2
+        ]
+      ]
     },
     {
       "pin": "PA6",
       "label": "STMOD+_SPI1_MISOP",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LPUART1",
+          "CTS",
+          8
+        ],
+        [
+          "SPI1",
+          "MISO",
+          5
+        ],
+        [
+          "TIM1",
+          "BKIN",
+          1
+        ]
+      ]
     },
     {
       "pin": "PA7",
       "label": "STMOD+_SPI1_MOSIP",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "SPI1",
+          "MOSI",
+          5
+        ],
+        [
+          "TIM1",
+          "CH1N",
+          1
+        ]
+      ]
     },
     {
       "pin": "PA8",
       "label": "ISM330DLC_INT1",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LPTIM2",
+          "OUT",
+          14
+        ],
+        [
+          "MCO",
+          "RCC_MCO",
+          0
+        ],
+        [
+          "TIM1",
+          "CH1",
+          1
+        ],
+        [
+          "USART1",
+          "CK",
+          7
+        ]
+      ]
     },
     {
       "pin": "PA9",
       "label": "STMOD+_UART1_TX",
       "kind": "uart",
-      "af": []
+      "af": [
+        [
+          "I2C1",
+          "SCL",
+          4
+        ],
+        [
+          "TIM1",
+          "CH2",
+          1
+        ],
+        [
+          "USART1",
+          "TX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PB0",
       "label": "USER_LED",
       "kind": "led",
-      "af": []
+      "af": [
+        [
+          "COMP1",
+          "OUT",
+          12
+        ],
+        [
+          "RF",
+          "TX_MOD_EXT_PA",
+          6
+        ]
+      ]
     },
     {
       "pin": "PB1",
       "label": "BUTTON_USER1",
       "kind": "button",
-      "af": []
+      "af": [
+        [
+          "LPTIM2",
+          "IN1",
+          14
+        ],
+        [
+          "LPUART1",
+          "DE",
+          8
+        ],
+        [
+          "LPUART1",
+          "RTS",
+          8
+        ]
+      ]
     },
     {
       "pin": "PB2",
       "label": "STMOD+_GPIO1",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LPTIM1",
+          "OUT",
+          1
+        ],
+        [
+          "RTC_OUT",
+          "RTC_OUT",
+          0
+        ],
+        [
+          "SPI1",
+          "NSS",
+          5
+        ]
+      ]
     },
     {
       "pin": "PB4",
       "label": "STMOD+_GPIO3",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "SPI1",
+          "MISO",
+          5
+        ],
+        [
+          "TRACE",
+          "SYS_JTRST",
+          0
+        ],
+        [
+          "TSC",
+          "G2_IO1",
+          9
+        ],
+        [
+          "USART1",
+          "CTS",
+          7
+        ],
+        [
+          "USART1",
+          "NSS",
+          7
+        ]
+      ]
     },
     {
       "pin": "PB5",
       "label": "STMOD+_GPIO2",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "I2C1",
+          "SMBA",
+          4
+        ],
+        [
+          "LPTIM1",
+          "IN1",
+          1
+        ],
+        [
+          "LPUART1",
+          "TX",
+          8
+        ],
+        [
+          "SPI1",
+          "MOSI",
+          5
+        ],
+        [
+          "TSC",
+          "G2_IO2",
+          9
+        ],
+        [
+          "USART1",
+          "CK",
+          7
+        ]
+      ]
     },
     {
       "pin": "PB6",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "I2C1",
+          "SCL",
+          4
+        ],
+        [
+          "LPTIM1",
+          "ETR",
+          1
+        ],
+        [
+          "MCO",
+          "RCC_MCO",
+          0
+        ],
+        [
+          "SPI1",
+          "NSS",
+          5
+        ],
+        [
+          "TSC",
+          "G2_IO3",
+          9
+        ],
+        [
+          "USART1",
+          "TX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PB7",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "I2C1",
+          "SDA",
+          4
+        ],
+        [
+          "LPTIM1",
+          "IN2",
+          1
+        ],
+        [
+          "TIM1",
+          "BKIN",
+          3
+        ],
+        [
+          "TIM1",
+          "CH3",
+          12
+        ],
+        [
+          "TSC",
+          "G2_IO4",
+          9
+        ],
+        [
+          "USART1",
+          "RX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PB8",
       "label": "STMOD+_INT",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "I2C1",
+          "SCL",
+          4
+        ],
+        [
+          "TIM1",
+          "CH2N",
+          1
+        ],
+        [
+          "TSC",
+          "G7_IO3",
+          9
+        ]
+      ]
     },
     {
       "pin": "VP_SYS_VS_Systick",
@@ -223,6 +671,11 @@
       "source": null,
       "commit": null,
       "license": null
+    },
+    "af": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

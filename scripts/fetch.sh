@@ -56,6 +56,6 @@ if drift:
 PY
 
 test -d data/raw/STM32_open_pin_data/mcu
-test -d data/raw/stm32-data-generated/data/chips
+test -d data/raw/modm-devices/devices/stm32
 test -d data/raw/platform-ststm32/boards
 echo "fetch: inputs ready under data/raw/"

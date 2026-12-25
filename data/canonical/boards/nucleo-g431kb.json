@@ -34,6 +34,11 @@
           4
         ],
         [
+          "IR",
+          "OUT",
+          5
+        ],
+        [
           "SAI1",
           "SD_B",
           13
@@ -47,6 +52,11 @@
           "TIM4",
           "CH3",
           10
+        ],
+        [
+          "TRACE",
+          "SYS_JTMS-SWDIO",
+          0
         ]
       ]
     },
@@ -79,6 +89,11 @@
           "TIM8",
           "CH2",
           5
+        ],
+        [
+          "TRACE",
+          "SYS_JTCK-SWCLK",
+          0
         ],
         [
           "USART2",
@@ -172,11 +187,6 @@
       "kind": "gpio",
       "af": [
         [
-          "CRS",
-          "SYNC",
-          3
-        ],
-        [
           "SAI1",
           "SCK_B",
           14
@@ -188,7 +198,7 @@
         ],
         [
           "SPI3",
-          "I2S_CK",
+          "I2S3_CK",
           6
         ],
         [
@@ -215,6 +225,16 @@
           "TIM8",
           "CH1N",
           4
+        ],
+        [
+          "TRACE",
+          "SYS_JTDO-SWO",
+          0
+        ],
+        [
+          "UCPD1",
+          "CRS_SYNC",
+          3
         ],
         [
           "USART2",
@@ -254,14 +274,14 @@
           14
         ],
         [
-          "TIM1",
-          "BKIN",
-          12
-        ],
-        [
           "TIM16",
           "CH1",
           1
+        ],
+        [
+          "TIM1_COMP1",
+          "TIM1_BKIN",
+          12
         ],
         [
           "TIM4",
@@ -327,9 +347,9 @@
       "license": null
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

@@ -8,17 +8,17 @@
 
 | Position | Pin | Silkscreen | Arduino | Power | AF |
 |---|---|---|---|---|---|
-|  | PA0 | B1 |  |  |  |
-|  | PA1 | VCP_TX |  |  |  |
-|  | PA11 | B2 |  |  |  |
-|  | PA14 | LD1 |  |  |  |
-|  | PA15 | VCP_RX |  |  |  |
-|  | PA2 |  |  |  |  |
-|  | PA3 |  |  |  |  |
-|  | PB12 |  |  |  |  |
-|  | PB13 |  |  |  |  |
-|  | PB15 | B3 |  |  |  |
-|  | PB4 | LD2 |  |  |  |
-|  | PB5 | LD3 |  |  |  |
+|  | PA0 | B1 |  |  | I2C1:SCL:0;LCD:COM4:6;LCD:SEG12:6;TIM2:CH3:4;USART1:CTS:1 |
+|  | PA1 | VCP_TX |  |  | I2C1:SDA:0;LCD:SEG0:6;TIM16:BRK:2;TIM2:CH4:4;USART1:TX:1 |
+|  | PA11 | B2 |  |  | LCD:SEG5:6;MCO:I2S3_SD:3;MCO:RCC_MCO:0;RX:MRSUBG_RX_SEQUENCE:2;SPI3:MOSI:3;TX:MRSUBG_TX_CLOCK:4 |
+|  | PA14 | LD1 |  |  | I2C2:SDA:0;LCD:SEG11:6;SPI1:MISO:3 |
+|  | PA15 | VCP_RX |  |  | I2C2:SMBA:0;SPI1:MOSI:3;USART1:RX:1 |
+|  | PA2 |  |  |  | LCD:SEG1:6;MCO:I2S3_MCK:3;SWDIO:DEBUG_SWDIO:0;TIM16:CH1:2;TIM2:CH1:4;USART1:CK:1 |
+|  | PA3 |  |  |  | LCD:SEG2:6;MCO:I2S3_CK:3;SPI3:SCK:3;SWCLK:DEBUG_SWCLK:0;TIM16:CH1N:2;TIM2:CH2:4;USART1:DE:1;USART1:RTS:1 |
+|  | PB12 |  |  |  | LPUART1:CTS:1;SPI1:USART1_DE:0;SPI1:USART1_RTS:0;SYS:RCC_LCO:2;TIM2:CH3:4 |
+|  | PB13 |  |  |  | I2C2:SMBA:0;TIM2:CH4:4 |
+|  | PB15 | B3 |  |  | COMP1:OUT:2;LCD:VLCD:6;USART1:TX:1 |
+|  | PB4 | LD2 |  |  | LCD:COM5:6;LCD:SEG13:6;LPUART1:TX:1;SPI3:MISO:3 |
+|  | PB5 | LD3 |  |  | LCD:COM6:6;LCD:SEG14:6;LPUART1:RX:1;MCO:I2S3_WS:3;SPI3:NSS:3 |
 |  | VP_PWR_VS_SECSignals |  |  |  |  |
 |  | VP_SYS_VS_Systick |  |  |  |  |

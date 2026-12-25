@@ -27,127 +27,1313 @@
       "pin": "PA1",
       "label": "MII_RX_CLK",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "ETH",
+          "REF_CLK",
+          11
+        ],
+        [
+          "ETH",
+          "RX_CLK",
+          11
+        ],
+        [
+          "LPTIM3",
+          "OUT",
+          3
+        ],
+        [
+          "LTDC",
+          "R2",
+          14
+        ],
+        [
+          "QUADSPI",
+          "BK1_IO3",
+          9
+        ],
+        [
+          "SAI2",
+          "MCLK_B",
+          10
+        ],
+        [
+          "TIM15",
+          "CH1N",
+          4
+        ],
+        [
+          "TIM2",
+          "CH2",
+          1
+        ],
+        [
+          "TIM5",
+          "CH2",
+          2
+        ],
+        [
+          "UART4",
+          "RX",
+          8
+        ],
+        [
+          "USART2",
+          "DE",
+          7
+        ],
+        [
+          "USART2",
+          "RTS",
+          7
+        ]
+      ]
     },
     {
       "pin": "PA10",
       "label": "USB_OTG_FS2_ID",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D1",
+          13
+        ],
+        [
+          "HRTIM1",
+          "HRTIM_CHC2",
+          2
+        ],
+        [
+          "LPUART",
+          "LPUART1_RX",
+          3
+        ],
+        [
+          "LTDC",
+          "B1",
+          14
+        ],
+        [
+          "LTDC",
+          "B4",
+          12
+        ],
+        [
+          "MDIOS",
+          "MDIO",
+          11
+        ],
+        [
+          "OTG2_FS",
+          "USB_OTG_FS_ID",
+          10
+        ],
+        [
+          "TIM1",
+          "CH3",
+          1
+        ],
+        [
+          "USART1",
+          "RX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PA11",
       "label": "USB_OTG_FS2_N",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FDCAN1",
+          "RX",
+          9
+        ],
+        [
+          "HRTIM1",
+          "HRTIM_CHD1",
+          2
+        ],
+        [
+          "LPUART",
+          "LPUART1_CTS",
+          3
+        ],
+        [
+          "LTDC",
+          "R4",
+          14
+        ],
+        [
+          "OTG2_FS",
+          "USB_OTG_FS_DM",
+          10
+        ],
+        [
+          "SPI2",
+          "I2S2_WS",
+          5
+        ],
+        [
+          "SPI2",
+          "NSS",
+          5
+        ],
+        [
+          "TIM1",
+          "CH4",
+          1
+        ],
+        [
+          "UART4",
+          "RX",
+          6
+        ],
+        [
+          "USART1",
+          "CTS",
+          7
+        ],
+        [
+          "USART1",
+          "NSS",
+          7
+        ]
+      ]
     },
     {
       "pin": "PA12",
       "label": "USB_OTG_FS2_P",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FDCAN1",
+          "TX",
+          9
+        ],
+        [
+          "HRTIM1",
+          "HRTIM_CHD2",
+          2
+        ],
+        [
+          "LPUART",
+          "LPUART1_DE",
+          3
+        ],
+        [
+          "LPUART",
+          "LPUART1_RTS",
+          3
+        ],
+        [
+          "LTDC",
+          "R5",
+          14
+        ],
+        [
+          "OTG2_FS",
+          "USB_OTG_FS_DP",
+          10
+        ],
+        [
+          "SAI2",
+          "FS_B",
+          8
+        ],
+        [
+          "SPI2",
+          "I2S2_CK",
+          5
+        ],
+        [
+          "SPI2",
+          "SCK",
+          5
+        ],
+        [
+          "TIM1",
+          "ETR",
+          1
+        ],
+        [
+          "UART4",
+          "TX",
+          6
+        ],
+        [
+          "USART1",
+          "DE",
+          7
+        ],
+        [
+          "USART1",
+          "RTS",
+          7
+        ]
+      ]
     },
     {
       "pin": "PA2",
       "label": "MII_MDIO",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "ETH",
+          "MDIO",
+          11
+        ],
+        [
+          "LPTIM4",
+          "OUT",
+          3
+        ],
+        [
+          "LTDC",
+          "R1",
+          14
+        ],
+        [
+          "MDIOS",
+          "MDIO",
+          12
+        ],
+        [
+          "SAI2",
+          "SCK_B",
+          8
+        ],
+        [
+          "TIM15",
+          "CH1",
+          4
+        ],
+        [
+          "TIM2",
+          "CH3",
+          1
+        ],
+        [
+          "TIM5",
+          "CH3",
+          2
+        ],
+        [
+          "USART2",
+          "TX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PA7",
       "label": "MII_RX_DV",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "ETH",
+          "CRS_DV",
+          11
+        ],
+        [
+          "ETH",
+          "RX_DV",
+          11
+        ],
+        [
+          "FMC",
+          "SDNWE",
+          12
+        ],
+        [
+          "SPI1",
+          "I2S1_SDO",
+          5
+        ],
+        [
+          "SPI1",
+          "MOSI",
+          5
+        ],
+        [
+          "SPI6",
+          "MOSI",
+          8
+        ],
+        [
+          "TIM1",
+          "CH1N",
+          1
+        ],
+        [
+          "TIM14",
+          "CH1",
+          9
+        ],
+        [
+          "TIM3",
+          "CH2",
+          2
+        ],
+        [
+          "TIM8",
+          "CH1N",
+          3
+        ]
+      ]
     },
     {
       "pin": "PA9",
       "label": "VBUS_FS2",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D0",
+          13
+        ],
+        [
+          "ETH",
+          "TX_ER",
+          11
+        ],
+        [
+          "HRTIM1",
+          "HRTIM_CHC1",
+          2
+        ],
+        [
+          "I2C3",
+          "SMBA",
+          4
+        ],
+        [
+          "LPUART",
+          "LPUART1_TX",
+          3
+        ],
+        [
+          "LTDC",
+          "R5",
+          14
+        ],
+        [
+          "SPI2",
+          "I2S2_CK",
+          5
+        ],
+        [
+          "SPI2",
+          "SCK",
+          5
+        ],
+        [
+          "TIM1",
+          "CH2",
+          1
+        ],
+        [
+          "USART1",
+          "TX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PB0",
       "label": "MII_RXD2",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DFSDM1",
+          "CKOUT",
+          6
+        ],
+        [
+          "ETH",
+          "RXD2",
+          11
+        ],
+        [
+          "LTDC",
+          "G1",
+          14
+        ],
+        [
+          "LTDC",
+          "R3",
+          9
+        ],
+        [
+          "OTG2_HS",
+          "USB_OTG_HS_ULPI_D1",
+          10
+        ],
+        [
+          "TIM1",
+          "CH2N",
+          1
+        ],
+        [
+          "TIM3",
+          "CH3",
+          2
+        ],
+        [
+          "TIM8",
+          "CH2N",
+          3
+        ],
+        [
+          "UART4",
+          "CTS",
+          8
+        ]
+      ]
     },
     {
       "pin": "PB1",
       "label": "MII_RXD3",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DFSDM1",
+          "DATIN1",
+          6
+        ],
+        [
+          "ETH",
+          "RXD3",
+          11
+        ],
+        [
+          "LTDC",
+          "G0",
+          14
+        ],
+        [
+          "LTDC",
+          "R6",
+          9
+        ],
+        [
+          "OTG2_HS",
+          "USB_OTG_HS_ULPI_D2",
+          10
+        ],
+        [
+          "TIM1",
+          "CH3N",
+          1
+        ],
+        [
+          "TIM3",
+          "CH4",
+          2
+        ],
+        [
+          "TIM8",
+          "CH3N",
+          3
+        ]
+      ]
     },
     {
       "pin": "PB10",
       "label": "VCP_TX",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DFSDM1",
+          "DATIN7",
+          6
+        ],
+        [
+          "ETH",
+          "RX_ER",
+          11
+        ],
+        [
+          "HRTIM1",
+          "HRTIM_SCOUT",
+          2
+        ],
+        [
+          "I2C2",
+          "SCL",
+          4
+        ],
+        [
+          "LPTIM2",
+          "IN1",
+          3
+        ],
+        [
+          "LTDC",
+          "G4",
+          14
+        ],
+        [
+          "OTG2_HS",
+          "USB_OTG_HS_ULPI_D3",
+          10
+        ],
+        [
+          "QUADSPI",
+          "BK1_NCS",
+          9
+        ],
+        [
+          "SPI2",
+          "I2S2_CK",
+          5
+        ],
+        [
+          "SPI2",
+          "SCK",
+          5
+        ],
+        [
+          "TIM2",
+          "CH3",
+          1
+        ],
+        [
+          "USART3",
+          "TX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PB11",
       "label": "VCP_RX",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DFSDM1",
+          "CKIN7",
+          6
+        ],
+        [
+          "ETH",
+          "TX_EN",
+          11
+        ],
+        [
+          "HRTIM1",
+          "HRTIM_SCIN",
+          2
+        ],
+        [
+          "I2C2",
+          "SDA",
+          4
+        ],
+        [
+          "LPTIM2",
+          "ETR",
+          3
+        ],
+        [
+          "LTDC",
+          "G5",
+          14
+        ],
+        [
+          "OTG2_HS",
+          "USB_OTG_HS_ULPI_D4",
+          10
+        ],
+        [
+          "TIM2",
+          "CH4",
+          1
+        ],
+        [
+          "USART3",
+          "RX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PB12",
       "label": "LCD_RST",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "COMP1",
+          "TIM1_BKIN_COMP1",
+          13
+        ],
+        [
+          "COMP1",
+          "TIM1_BKIN_COMP2",
+          13
+        ],
+        [
+          "DFSDM1",
+          "DATIN1",
+          6
+        ],
+        [
+          "ETH",
+          "TXD0",
+          11
+        ],
+        [
+          "FDCAN2",
+          "RX",
+          9
+        ],
+        [
+          "I2C2",
+          "SMBA",
+          4
+        ],
+        [
+          "OTG2_FS",
+          "USB_OTG_HS_ID",
+          12
+        ],
+        [
+          "OTG2_HS",
+          "USB_OTG_HS_ULPI_D5",
+          10
+        ],
+        [
+          "SPI2",
+          "I2S2_WS",
+          5
+        ],
+        [
+          "SPI2",
+          "NSS",
+          5
+        ],
+        [
+          "TIM1",
+          "BKIN",
+          1
+        ],
+        [
+          "UART5",
+          "RX",
+          14
+        ],
+        [
+          "USART3",
+          "CK",
+          7
+        ]
+      ]
     },
     {
       "pin": "PB13",
       "label": "FDCAN2_TX",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DFSDM1",
+          "CKIN1",
+          6
+        ],
+        [
+          "ETH",
+          "TXD1",
+          11
+        ],
+        [
+          "FDCAN2",
+          "TX",
+          9
+        ],
+        [
+          "LPTIM2",
+          "OUT",
+          3
+        ],
+        [
+          "OTG2_HS",
+          "USB_OTG_HS_ULPI_D6",
+          10
+        ],
+        [
+          "SPI2",
+          "I2S2_CK",
+          5
+        ],
+        [
+          "SPI2",
+          "SCK",
+          5
+        ],
+        [
+          "TIM1",
+          "CH1N",
+          1
+        ],
+        [
+          "UART5",
+          "TX",
+          14
+        ],
+        [
+          "USART3",
+          "CTS",
+          7
+        ],
+        [
+          "USART3",
+          "NSS",
+          7
+        ]
+      ]
     },
     {
       "pin": "PB5",
       "label": "FDCAN2_RX",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D10",
+          13
+        ],
+        [
+          "ETH",
+          "PPS_OUT",
+          11
+        ],
+        [
+          "FDCAN2",
+          "RX",
+          9
+        ],
+        [
+          "FMC",
+          "SDCKE1",
+          12
+        ],
+        [
+          "HRTIM1",
+          "HRTIM_EEV7",
+          3
+        ],
+        [
+          "I2C1",
+          "SMBA",
+          4
+        ],
+        [
+          "I2C4",
+          "SMBA",
+          6
+        ],
+        [
+          "OTG2_HS",
+          "USB_OTG_HS_ULPI_D7",
+          10
+        ],
+        [
+          "SPI1",
+          "I2S1_SDO",
+          5
+        ],
+        [
+          "SPI1",
+          "MOSI",
+          5
+        ],
+        [
+          "SPI3",
+          "I2S3_SDO",
+          7
+        ],
+        [
+          "SPI3",
+          "MOSI",
+          7
+        ],
+        [
+          "SPI6",
+          "MOSI",
+          8
+        ],
+        [
+          "TIM17",
+          "BKIN",
+          1
+        ],
+        [
+          "TIM3",
+          "CH2",
+          2
+        ],
+        [
+          "UART5",
+          "RX",
+          14
+        ]
+      ]
     },
     {
       "pin": "PB6",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "CEC",
+          "CEC",
+          5
+        ],
+        [
+          "DCMI",
+          "D5",
+          13
+        ],
+        [
+          "DFSDM1",
+          "DATIN5",
+          11
+        ],
+        [
+          "FDCAN2",
+          "TX",
+          9
+        ],
+        [
+          "FMC",
+          "SDNE1",
+          12
+        ],
+        [
+          "HRTIM1",
+          "HRTIM_EEV8",
+          3
+        ],
+        [
+          "I2C1",
+          "SCL",
+          4
+        ],
+        [
+          "I2C4",
+          "SCL",
+          6
+        ],
+        [
+          "LPUART",
+          "LPUART1_TX",
+          8
+        ],
+        [
+          "QUADSPI",
+          "BK1_NCS",
+          10
+        ],
+        [
+          "TIM16",
+          "CH1N",
+          1
+        ],
+        [
+          "TIM4",
+          "CH1",
+          2
+        ],
+        [
+          "UART5",
+          "TX",
+          14
+        ],
+        [
+          "USART1",
+          "TX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PB8",
       "label": "SDIO1_D4",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D6",
+          13
+        ],
+        [
+          "DFSDM1",
+          "CKIN7",
+          3
+        ],
+        [
+          "ETH",
+          "TXD3",
+          11
+        ],
+        [
+          "FDCAN1",
+          "RX",
+          9
+        ],
+        [
+          "I2C1",
+          "SCL",
+          4
+        ],
+        [
+          "I2C4",
+          "SCL",
+          6
+        ],
+        [
+          "LTDC",
+          "B6",
+          14
+        ],
+        [
+          "SDIO1",
+          "SDMMC1_CKIN",
+          7
+        ],
+        [
+          "SDIO1",
+          "SDMMC1_D4",
+          12
+        ],
+        [
+          "SDIO2",
+          "SDMMC2_D4",
+          10
+        ],
+        [
+          "TIM16",
+          "CH1",
+          1
+        ],
+        [
+          "TIM4",
+          "CH3",
+          2
+        ],
+        [
+          "UART4",
+          "RX",
+          8
+        ]
+      ]
     },
     {
       "pin": "PB9",
       "label": "SDIO1_D5",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D7",
+          13
+        ],
+        [
+          "DFSDM1",
+          "DATIN7",
+          3
+        ],
+        [
+          "FDCAN1",
+          "TX",
+          9
+        ],
+        [
+          "I2C1",
+          "SDA",
+          4
+        ],
+        [
+          "I2C4",
+          "SDA",
+          6
+        ],
+        [
+          "I2C4",
+          "SMBA",
+          11
+        ],
+        [
+          "LTDC",
+          "B7",
+          14
+        ],
+        [
+          "SDIO1",
+          "SDMMC1_CDIR",
+          7
+        ],
+        [
+          "SDIO1",
+          "SDMMC1_D5",
+          12
+        ],
+        [
+          "SDIO2",
+          "SDMMC2_D5",
+          10
+        ],
+        [
+          "SPI2",
+          "I2S2_WS",
+          5
+        ],
+        [
+          "SPI2",
+          "NSS",
+          5
+        ],
+        [
+          "TIM17",
+          "CH1",
+          1
+        ],
+        [
+          "TIM4",
+          "CH4",
+          2
+        ],
+        [
+          "UART4",
+          "TX",
+          8
+        ]
+      ]
     },
     {
       "pin": "PC1",
       "label": "MII_MDC",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DFSDM1",
+          "CKIN4",
+          4
+        ],
+        [
+          "DFSDM1",
+          "DATIN0",
+          3
+        ],
+        [
+          "ETH",
+          "MDC",
+          11
+        ],
+        [
+          "MDIOS",
+          "MDC",
+          12
+        ],
+        [
+          "SAI1",
+          "D1",
+          2
+        ],
+        [
+          "SAI1",
+          "SD_A",
+          6
+        ],
+        [
+          "SAI4",
+          "D1",
+          10
+        ],
+        [
+          "SAI4",
+          "SD_A",
+          8
+        ],
+        [
+          "SDIO2",
+          "SDMMC2_CK",
+          9
+        ],
+        [
+          "SPI2",
+          "I2S2_SDO",
+          5
+        ],
+        [
+          "SPI2",
+          "MOSI",
+          5
+        ],
+        [
+          "TRACE",
+          "DEBUG_TRACED0",
+          0
+        ]
+      ]
     },
     {
       "pin": "PC10",
       "label": "SDIO1_D2",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D8",
+          13
+        ],
+        [
+          "DFSDM1",
+          "CKIN5",
+          3
+        ],
+        [
+          "HRTIM1",
+          "HRTIM_EEV1",
+          2
+        ],
+        [
+          "LTDC",
+          "R2",
+          14
+        ],
+        [
+          "QUADSPI",
+          "BK1_IO1",
+          9
+        ],
+        [
+          "SDIO1",
+          "SDMMC1_D2",
+          12
+        ],
+        [
+          "SPI3",
+          "I2S3_CK",
+          6
+        ],
+        [
+          "SPI3",
+          "SCK",
+          6
+        ],
+        [
+          "UART4",
+          "TX",
+          8
+        ],
+        [
+          "USART3",
+          "TX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PC11",
       "label": "SDIO1_D3",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D4",
+          13
+        ],
+        [
+          "DFSDM1",
+          "DATIN5",
+          3
+        ],
+        [
+          "HRTIM1",
+          "HRTIM_FLT2",
+          2
+        ],
+        [
+          "QUADSPI",
+          "BK2_NCS",
+          9
+        ],
+        [
+          "SDIO1",
+          "SDMMC1_D3",
+          12
+        ],
+        [
+          "SPI3",
+          "I2S3_SDI",
+          6
+        ],
+        [
+          "SPI3",
+          "MISO",
+          6
+        ],
+        [
+          "UART4",
+          "RX",
+          8
+        ],
+        [
+          "USART3",
+          "RX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PC12",
       "label": "SDIO1_CK",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D9",
+          13
+        ],
+        [
+          "HRTIM1",
+          "HRTIM_EEV2",
+          2
+        ],
+        [
+          "SDIO1",
+          "SDMMC1_CK",
+          12
+        ],
+        [
+          "SPI3",
+          "I2S3_SDO",
+          6
+        ],
+        [
+          "SPI3",
+          "MOSI",
+          6
+        ],
+        [
+          "TRACE",
+          "DEBUG_TRACED3",
+          0
+        ],
+        [
+          "UART5",
+          "TX",
+          8
+        ],
+        [
+          "USART3",
+          "CK",
+          7
+        ]
+      ]
     },
     {
       "pin": "PC13",
@@ -171,349 +1357,2152 @@
       "pin": "PC2",
       "label": "MII_TXD2",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DFSDM1",
+          "CKIN1",
+          3
+        ],
+        [
+          "DFSDM1",
+          "CKOUT",
+          6
+        ],
+        [
+          "ETH",
+          "TXD2",
+          11
+        ],
+        [
+          "FMC",
+          "SDNE0",
+          12
+        ],
+        [
+          "OTG2_HS",
+          "USB_OTG_HS_ULPI_DIR",
+          10
+        ],
+        [
+          "SPI2",
+          "I2S2_SDI",
+          5
+        ],
+        [
+          "SPI2",
+          "MISO",
+          5
+        ]
+      ]
     },
     {
       "pin": "PC3",
       "label": "MII_TX_CLK",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DFSDM1",
+          "DATIN1",
+          3
+        ],
+        [
+          "ETH",
+          "TX_CLK",
+          11
+        ],
+        [
+          "FMC",
+          "SDCKE0",
+          12
+        ],
+        [
+          "OTG2_HS",
+          "USB_OTG_HS_ULPI_NXT",
+          10
+        ],
+        [
+          "SPI2",
+          "I2S2_SDO",
+          5
+        ],
+        [
+          "SPI2",
+          "MOSI",
+          5
+        ]
+      ]
     },
     {
       "pin": "PC4",
       "label": "MII_RXD0",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DFSDM1",
+          "CKIN2",
+          3
+        ],
+        [
+          "ETH",
+          "RXD0",
+          11
+        ],
+        [
+          "FMC",
+          "SDNE0",
+          12
+        ],
+        [
+          "SPDIF",
+          "SPDIFRX1_IN2",
+          9
+        ],
+        [
+          "SPI1",
+          "I2S1_MCK",
+          5
+        ]
+      ]
     },
     {
       "pin": "PC5",
       "label": "MII_RXD1",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "COMP1",
+          "OUT",
+          13
+        ],
+        [
+          "DFSDM1",
+          "DATIN2",
+          3
+        ],
+        [
+          "ETH",
+          "RXD1",
+          11
+        ],
+        [
+          "FMC",
+          "SDCKE0",
+          12
+        ],
+        [
+          "SAI1",
+          "D3",
+          2
+        ],
+        [
+          "SAI4",
+          "D3",
+          10
+        ],
+        [
+          "SPDIF",
+          "SPDIFRX1_IN3",
+          9
+        ]
+      ]
     },
     {
       "pin": "PC6",
       "label": "SDIO1_D6",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D0",
+          13
+        ],
+        [
+          "DFSDM1",
+          "CKIN3",
+          4
+        ],
+        [
+          "FMC",
+          "NWAIT",
+          9
+        ],
+        [
+          "HRTIM1",
+          "HRTIM_CHA1",
+          1
+        ],
+        [
+          "LTDC",
+          "HSYNC",
+          14
+        ],
+        [
+          "SDIO1",
+          "SDMMC1_D0DIR",
+          8
+        ],
+        [
+          "SDIO1",
+          "SDMMC1_D6",
+          12
+        ],
+        [
+          "SDIO2",
+          "SDMMC2_D6",
+          10
+        ],
+        [
+          "SPI2",
+          "I2S2_MCK",
+          5
+        ],
+        [
+          "TIM3",
+          "CH1",
+          2
+        ],
+        [
+          "TIM8",
+          "CH1",
+          3
+        ],
+        [
+          "USART6",
+          "TX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PC7",
       "label": "SDIO1_D7",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D1",
+          13
+        ],
+        [
+          "DFSDM1",
+          "DATIN3",
+          4
+        ],
+        [
+          "FMC",
+          "NE1",
+          9
+        ],
+        [
+          "HRTIM1",
+          "HRTIM_CHA2",
+          1
+        ],
+        [
+          "LTDC",
+          "G6",
+          14
+        ],
+        [
+          "SDIO1",
+          "SDMMC1_D123DIR",
+          8
+        ],
+        [
+          "SDIO1",
+          "SDMMC1_D7",
+          12
+        ],
+        [
+          "SDIO2",
+          "SDMMC2_D7",
+          10
+        ],
+        [
+          "SPI3",
+          "I2S3_MCK",
+          6
+        ],
+        [
+          "SWP",
+          "SWPMI1_TX",
+          11
+        ],
+        [
+          "TIM3",
+          "CH2",
+          2
+        ],
+        [
+          "TIM8",
+          "CH2",
+          3
+        ],
+        [
+          "TRACE",
+          "DEBUG_TRGIO",
+          0
+        ],
+        [
+          "USART6",
+          "RX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PC8",
       "label": "SDIO1_D0",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D2",
+          13
+        ],
+        [
+          "FMC",
+          "NCE",
+          9
+        ],
+        [
+          "FMC",
+          "NE2",
+          9
+        ],
+        [
+          "HRTIM1",
+          "HRTIM_CHB1",
+          1
+        ],
+        [
+          "SDIO1",
+          "SDMMC1_D0",
+          12
+        ],
+        [
+          "SWP",
+          "SWPMI1_RX",
+          11
+        ],
+        [
+          "TIM3",
+          "CH3",
+          2
+        ],
+        [
+          "TIM8",
+          "CH3",
+          3
+        ],
+        [
+          "TRACE",
+          "DEBUG_TRACED1",
+          0
+        ],
+        [
+          "UART5",
+          "DE",
+          8
+        ],
+        [
+          "UART5",
+          "RTS",
+          8
+        ],
+        [
+          "USART6",
+          "CK",
+          7
+        ]
+      ]
     },
     {
       "pin": "PC9",
       "label": "SDIO1_D1",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D3",
+          13
+        ],
+        [
+          "I2C3",
+          "SDA",
+          4
+        ],
+        [
+          "LTDC",
+          "B2",
+          14
+        ],
+        [
+          "LTDC",
+          "G3",
+          10
+        ],
+        [
+          "MCO",
+          "RCC_MCO_2",
+          0
+        ],
+        [
+          "QUADSPI",
+          "BK1_IO0",
+          9
+        ],
+        [
+          "SDIO1",
+          "SDMMC1_D1",
+          12
+        ],
+        [
+          "SPI1",
+          "I2S_CKIN",
+          5
+        ],
+        [
+          "SWP",
+          "SWPMI1_SUSPEND",
+          11
+        ],
+        [
+          "TIM3",
+          "CH4",
+          2
+        ],
+        [
+          "TIM8",
+          "CH4",
+          3
+        ],
+        [
+          "UART5",
+          "CTS",
+          8
+        ]
+      ]
     },
     {
       "pin": "PD0",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DFSDM1",
+          "CKIN6",
+          3
+        ],
+        [
+          "FDCAN1",
+          "RX",
+          9
+        ],
+        [
+          "FMC",
+          "D2",
+          12
+        ],
+        [
+          "FMC",
+          "DA2",
+          12
+        ],
+        [
+          "SAI3",
+          "SCK_A",
+          6
+        ],
+        [
+          "UART4",
+          "RX",
+          8
+        ]
+      ]
     },
     {
       "pin": "PD1",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DFSDM1",
+          "DATIN6",
+          3
+        ],
+        [
+          "FDCAN1",
+          "TX",
+          9
+        ],
+        [
+          "FMC",
+          "D3",
+          12
+        ],
+        [
+          "FMC",
+          "DA3",
+          12
+        ],
+        [
+          "SAI3",
+          "SD_A",
+          6
+        ],
+        [
+          "UART4",
+          "TX",
+          8
+        ]
+      ]
     },
     {
       "pin": "PD10",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DFSDM1",
+          "CKOUT",
+          3
+        ],
+        [
+          "FMC",
+          "D15",
+          12
+        ],
+        [
+          "FMC",
+          "DA15",
+          12
+        ],
+        [
+          "LTDC",
+          "B3",
+          14
+        ],
+        [
+          "SAI3",
+          "FS_B",
+          6
+        ],
+        [
+          "USART3",
+          "CK",
+          7
+        ]
+      ]
     },
     {
       "pin": "PD11",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FMC",
+          "A16",
+          12
+        ],
+        [
+          "I2C4",
+          "SMBA",
+          4
+        ],
+        [
+          "LPTIM2",
+          "IN2",
+          3
+        ],
+        [
+          "QUADSPI",
+          "BK1_IO0",
+          9
+        ],
+        [
+          "SAI2",
+          "SD_A",
+          10
+        ],
+        [
+          "USART3",
+          "CTS",
+          7
+        ],
+        [
+          "USART3",
+          "NSS",
+          7
+        ]
+      ]
     },
     {
       "pin": "PD14",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FMC",
+          "D0",
+          12
+        ],
+        [
+          "FMC",
+          "DA0",
+          12
+        ],
+        [
+          "SAI3",
+          "MCLK_B",
+          6
+        ],
+        [
+          "TIM4",
+          "CH3",
+          2
+        ],
+        [
+          "UART8",
+          "CTS",
+          8
+        ]
+      ]
     },
     {
       "pin": "PD15",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FMC",
+          "D1",
+          12
+        ],
+        [
+          "FMC",
+          "DA1",
+          12
+        ],
+        [
+          "SAI3",
+          "MCLK_A",
+          6
+        ],
+        [
+          "TIM4",
+          "CH4",
+          2
+        ],
+        [
+          "UART8",
+          "DE",
+          8
+        ],
+        [
+          "UART8",
+          "RTS",
+          8
+        ]
+      ]
     },
     {
       "pin": "PD2",
       "label": "SDIO1_CMD",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D11",
+          13
+        ],
+        [
+          "SDIO1",
+          "SDMMC1_CMD",
+          12
+        ],
+        [
+          "TIM3",
+          "ETR",
+          2
+        ],
+        [
+          "TRACE",
+          "DEBUG_TRACED2",
+          0
+        ],
+        [
+          "UART5",
+          "RX",
+          8
+        ]
+      ]
     },
     {
       "pin": "PD7",
       "label": "LCD_DISP",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DFSDM1",
+          "CKIN1",
+          6
+        ],
+        [
+          "DFSDM1",
+          "DATIN4",
+          3
+        ],
+        [
+          "FMC",
+          "NE1",
+          12
+        ],
+        [
+          "SDIO2",
+          "SDMMC2_CMD",
+          11
+        ],
+        [
+          "SPDIF",
+          "SPDIFRX1_IN0",
+          9
+        ],
+        [
+          "SPI1",
+          "I2S1_SDO",
+          5
+        ],
+        [
+          "SPI1",
+          "MOSI",
+          5
+        ],
+        [
+          "USART2",
+          "CK",
+          7
+        ]
+      ]
     },
     {
       "pin": "PD8",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DFSDM1",
+          "CKIN3",
+          3
+        ],
+        [
+          "FMC",
+          "D13",
+          12
+        ],
+        [
+          "FMC",
+          "DA13",
+          12
+        ],
+        [
+          "SAI3",
+          "SCK_B",
+          6
+        ],
+        [
+          "SPDIF",
+          "SPDIFRX1_IN1",
+          9
+        ],
+        [
+          "USART3",
+          "TX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PD9",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DFSDM1",
+          "DATIN3",
+          3
+        ],
+        [
+          "FMC",
+          "D14",
+          12
+        ],
+        [
+          "FMC",
+          "DA14",
+          12
+        ],
+        [
+          "SAI3",
+          "SD_B",
+          6
+        ],
+        [
+          "USART3",
+          "RX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PE0",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D2",
+          13
+        ],
+        [
+          "FMC",
+          "NBL0",
+          12
+        ],
+        [
+          "HRTIM1",
+          "HRTIM_SCIN",
+          3
+        ],
+        [
+          "LPTIM1",
+          "ETR",
+          1
+        ],
+        [
+          "LPTIM2",
+          "ETR",
+          4
+        ],
+        [
+          "SAI2",
+          "MCLK_A",
+          10
+        ],
+        [
+          "TIM4",
+          "ETR",
+          2
+        ],
+        [
+          "UART8",
+          "RX",
+          8
+        ]
+      ]
     },
     {
       "pin": "PE1",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D3",
+          13
+        ],
+        [
+          "FMC",
+          "NBL1",
+          12
+        ],
+        [
+          "HRTIM1",
+          "HRTIM_SCOUT",
+          3
+        ],
+        [
+          "LPTIM1",
+          "IN2",
+          1
+        ],
+        [
+          "UART8",
+          "TX",
+          8
+        ]
+      ]
     },
     {
       "pin": "PE10",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DFSDM1",
+          "DATIN4",
+          3
+        ],
+        [
+          "FMC",
+          "D7",
+          12
+        ],
+        [
+          "FMC",
+          "DA7",
+          12
+        ],
+        [
+          "QUADSPI",
+          "BK2_IO3",
+          10
+        ],
+        [
+          "TIM1",
+          "CH2N",
+          1
+        ],
+        [
+          "UART7",
+          "CTS",
+          7
+        ]
+      ]
     },
     {
       "pin": "PE11",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DFSDM1",
+          "CKIN4",
+          3
+        ],
+        [
+          "FMC",
+          "D8",
+          12
+        ],
+        [
+          "FMC",
+          "DA8",
+          12
+        ],
+        [
+          "LTDC",
+          "G3",
+          14
+        ],
+        [
+          "SAI2",
+          "SD_B",
+          10
+        ],
+        [
+          "SPI4",
+          "NSS",
+          5
+        ],
+        [
+          "TIM1",
+          "CH2",
+          1
+        ]
+      ]
     },
     {
       "pin": "PE12",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "COMP1",
+          "OUT",
+          13
+        ],
+        [
+          "DFSDM1",
+          "DATIN5",
+          3
+        ],
+        [
+          "FMC",
+          "D9",
+          12
+        ],
+        [
+          "FMC",
+          "DA9",
+          12
+        ],
+        [
+          "LTDC",
+          "B4",
+          14
+        ],
+        [
+          "SAI2",
+          "SCK_B",
+          10
+        ],
+        [
+          "SPI4",
+          "SCK",
+          5
+        ],
+        [
+          "TIM1",
+          "CH3N",
+          1
+        ]
+      ]
     },
     {
       "pin": "PE13",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "COMP2",
+          "OUT",
+          13
+        ],
+        [
+          "DFSDM1",
+          "CKIN5",
+          3
+        ],
+        [
+          "FMC",
+          "D10",
+          12
+        ],
+        [
+          "FMC",
+          "DA10",
+          12
+        ],
+        [
+          "LTDC",
+          "DE",
+          14
+        ],
+        [
+          "SAI2",
+          "FS_B",
+          10
+        ],
+        [
+          "SPI4",
+          "MISO",
+          5
+        ],
+        [
+          "TIM1",
+          "CH3",
+          1
+        ]
+      ]
     },
     {
       "pin": "PE14",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FMC",
+          "D11",
+          12
+        ],
+        [
+          "FMC",
+          "DA11",
+          12
+        ],
+        [
+          "LTDC",
+          "CLK",
+          14
+        ],
+        [
+          "SAI2",
+          "MCLK_B",
+          10
+        ],
+        [
+          "SPI4",
+          "MOSI",
+          5
+        ],
+        [
+          "TIM1",
+          "CH4",
+          1
+        ]
+      ]
     },
     {
       "pin": "PE15",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "COMP1",
+          "TIM1_BKIN_COMP1",
+          13
+        ],
+        [
+          "COMP1",
+          "TIM1_BKIN_COMP2",
+          13
+        ],
+        [
+          "FMC",
+          "D12",
+          12
+        ],
+        [
+          "FMC",
+          "DA12",
+          12
+        ],
+        [
+          "LTDC",
+          "R7",
+          14
+        ],
+        [
+          "TIM1",
+          "BKIN",
+          1
+        ]
+      ]
     },
     {
       "pin": "PE2",
       "label": "MII_TXD3",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "ETH",
+          "TXD3",
+          11
+        ],
+        [
+          "FMC",
+          "A23",
+          12
+        ],
+        [
+          "QUADSPI",
+          "BK1_IO2",
+          9
+        ],
+        [
+          "SAI1",
+          "CK1",
+          2
+        ],
+        [
+          "SAI1",
+          "MCLK_A",
+          6
+        ],
+        [
+          "SAI4",
+          "CK1",
+          10
+        ],
+        [
+          "SAI4",
+          "MCLK_A",
+          8
+        ],
+        [
+          "SPI4",
+          "SCK",
+          5
+        ],
+        [
+          "TRACE",
+          "DEBUG_TRACECLK",
+          0
+        ]
+      ]
     },
     {
       "pin": "PE4",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D4",
+          13
+        ],
+        [
+          "DFSDM1",
+          "DATIN3",
+          3
+        ],
+        [
+          "FMC",
+          "A20",
+          12
+        ],
+        [
+          "LTDC",
+          "B0",
+          14
+        ],
+        [
+          "SAI1",
+          "D2",
+          2
+        ],
+        [
+          "SAI1",
+          "FS_A",
+          6
+        ],
+        [
+          "SAI4",
+          "D2",
+          10
+        ],
+        [
+          "SAI4",
+          "FS_A",
+          8
+        ],
+        [
+          "SPI4",
+          "NSS",
+          5
+        ],
+        [
+          "TIM15",
+          "CH1N",
+          4
+        ],
+        [
+          "TRACE",
+          "DEBUG_TRACED1",
+          0
+        ]
+      ]
     },
     {
       "pin": "PE5",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D6",
+          13
+        ],
+        [
+          "DFSDM1",
+          "CKIN3",
+          3
+        ],
+        [
+          "FMC",
+          "A21",
+          12
+        ],
+        [
+          "LTDC",
+          "G0",
+          14
+        ],
+        [
+          "SAI1",
+          "CK2",
+          2
+        ],
+        [
+          "SAI1",
+          "SCK_A",
+          6
+        ],
+        [
+          "SAI4",
+          "CK2",
+          10
+        ],
+        [
+          "SAI4",
+          "SCK_A",
+          8
+        ],
+        [
+          "SPI4",
+          "MISO",
+          5
+        ],
+        [
+          "TIM15",
+          "CH1",
+          4
+        ],
+        [
+          "TRACE",
+          "DEBUG_TRACED2",
+          0
+        ]
+      ]
     },
     {
       "pin": "PE7",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DFSDM1",
+          "DATIN2",
+          3
+        ],
+        [
+          "FMC",
+          "D4",
+          12
+        ],
+        [
+          "FMC",
+          "DA4",
+          12
+        ],
+        [
+          "QUADSPI",
+          "BK2_IO0",
+          10
+        ],
+        [
+          "TIM1",
+          "ETR",
+          1
+        ],
+        [
+          "UART7",
+          "RX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PE8",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "COMP2",
+          "OUT",
+          13
+        ],
+        [
+          "DFSDM1",
+          "CKIN2",
+          3
+        ],
+        [
+          "FMC",
+          "D5",
+          12
+        ],
+        [
+          "FMC",
+          "DA5",
+          12
+        ],
+        [
+          "QUADSPI",
+          "BK2_IO1",
+          10
+        ],
+        [
+          "TIM1",
+          "CH1N",
+          1
+        ],
+        [
+          "UART7",
+          "TX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PE9",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DFSDM1",
+          "CKOUT",
+          3
+        ],
+        [
+          "FMC",
+          "D6",
+          12
+        ],
+        [
+          "FMC",
+          "DA6",
+          12
+        ],
+        [
+          "QUADSPI",
+          "BK2_IO2",
+          10
+        ],
+        [
+          "TIM1",
+          "CH1",
+          1
+        ],
+        [
+          "UART7",
+          "DE",
+          7
+        ],
+        [
+          "UART7",
+          "RTS",
+          7
+        ]
+      ]
     },
     {
       "pin": "PF0",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FMC",
+          "A0",
+          12
+        ],
+        [
+          "I2C2",
+          "SDA",
+          4
+        ]
+      ]
     },
     {
       "pin": "PF1",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FMC",
+          "A1",
+          12
+        ],
+        [
+          "I2C2",
+          "SCL",
+          4
+        ]
+      ]
     },
     {
       "pin": "PF10",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D11",
+          13
+        ],
+        [
+          "LTDC",
+          "DE",
+          14
+        ],
+        [
+          "QUADSPI",
+          "CLK",
+          9
+        ],
+        [
+          "SAI1",
+          "D3",
+          2
+        ],
+        [
+          "SAI4",
+          "D3",
+          10
+        ],
+        [
+          "TIM16",
+          "BKIN",
+          1
+        ]
+      ]
     },
     {
       "pin": "PF11",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D12",
+          13
+        ],
+        [
+          "FMC",
+          "SDNRAS",
+          12
+        ],
+        [
+          "SAI2",
+          "SD_B",
+          10
+        ],
+        [
+          "SPI5",
+          "MOSI",
+          5
+        ]
+      ]
     },
     {
       "pin": "PF12",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FMC",
+          "A6",
+          12
+        ]
+      ]
     },
     {
       "pin": "PF13",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DFSDM1",
+          "DATIN6",
+          3
+        ],
+        [
+          "FMC",
+          "A7",
+          12
+        ],
+        [
+          "I2C4",
+          "SMBA",
+          4
+        ]
+      ]
     },
     {
       "pin": "PF14",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DFSDM1",
+          "CKIN6",
+          3
+        ],
+        [
+          "FMC",
+          "A8",
+          12
+        ],
+        [
+          "I2C4",
+          "SCL",
+          4
+        ]
+      ]
     },
     {
       "pin": "PF15",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FMC",
+          "A9",
+          12
+        ],
+        [
+          "I2C4",
+          "SDA",
+          4
+        ]
+      ]
     },
     {
       "pin": "PF2",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FMC",
+          "A2",
+          12
+        ],
+        [
+          "I2C2",
+          "SMBA",
+          4
+        ]
+      ]
     },
     {
       "pin": "PF3",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FMC",
+          "A3",
+          12
+        ]
+      ]
     },
     {
       "pin": "PF4",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FMC",
+          "A4",
+          12
+        ]
+      ]
     },
     {
       "pin": "PF5",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FMC",
+          "A5",
+          12
+        ]
+      ]
     },
     {
       "pin": "PF6",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "QUADSPI",
+          "BK1_IO3",
+          9
+        ],
+        [
+          "SAI1",
+          "SD_B",
+          6
+        ],
+        [
+          "SAI4",
+          "SD_B",
+          8
+        ],
+        [
+          "SPI5",
+          "NSS",
+          5
+        ],
+        [
+          "TIM16",
+          "CH1",
+          1
+        ],
+        [
+          "UART7",
+          "RX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PF7",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "QUADSPI",
+          "BK1_IO2",
+          9
+        ],
+        [
+          "SAI1",
+          "MCLK_B",
+          6
+        ],
+        [
+          "SAI4",
+          "MCLK_B",
+          8
+        ],
+        [
+          "SPI5",
+          "SCK",
+          5
+        ],
+        [
+          "TIM17",
+          "CH1",
+          1
+        ],
+        [
+          "UART7",
+          "TX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PF9",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "QUADSPI",
+          "BK1_IO1",
+          10
+        ],
+        [
+          "SAI1",
+          "FS_B",
+          6
+        ],
+        [
+          "SAI4",
+          "FS_B",
+          8
+        ],
+        [
+          "SPI5",
+          "MOSI",
+          5
+        ],
+        [
+          "TIM14",
+          "CH1",
+          9
+        ],
+        [
+          "TIM17",
+          "CH1N",
+          1
+        ],
+        [
+          "UART7",
+          "CTS",
+          7
+        ]
+      ]
     },
     {
       "pin": "PG0",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FMC",
+          "A10",
+          12
+        ]
+      ]
     },
     {
       "pin": "PG1",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FMC",
+          "A11",
+          12
+        ]
+      ]
     },
     {
       "pin": "PG10",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D2",
+          13
+        ],
+        [
+          "FMC",
+          "NE3",
+          12
+        ],
+        [
+          "HRTIM1",
+          "HRTIM_FLT5",
+          2
+        ],
+        [
+          "LTDC",
+          "B2",
+          14
+        ],
+        [
+          "LTDC",
+          "G3",
+          9
+        ],
+        [
+          "SAI2",
+          "SD_B",
+          10
+        ],
+        [
+          "SPI1",
+          "I2S1_WS",
+          5
+        ],
+        [
+          "SPI1",
+          "NSS",
+          5
+        ]
+      ]
     },
     {
       "pin": "PG11",
       "label": "MII_TX_EN",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D3",
+          13
+        ],
+        [
+          "ETH",
+          "TX_EN",
+          11
+        ],
+        [
+          "HRTIM1",
+          "HRTIM_EEV4",
+          2
+        ],
+        [
+          "LPTIM1",
+          "IN2",
+          1
+        ],
+        [
+          "LTDC",
+          "B3",
+          14
+        ],
+        [
+          "SDIO2",
+          "SDMMC2_D2",
+          10
+        ],
+        [
+          "SPDIF",
+          "SPDIFRX1_IN0",
+          8
+        ],
+        [
+          "SPI1",
+          "I2S1_CK",
+          5
+        ],
+        [
+          "SPI1",
+          "SCK",
+          5
+        ]
+      ]
     },
     {
       "pin": "PG12",
       "label": "MII_TXD1",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "ETH",
+          "TXD1",
+          11
+        ],
+        [
+          "FMC",
+          "NE4",
+          12
+        ],
+        [
+          "HRTIM1",
+          "HRTIM_EEV5",
+          2
+        ],
+        [
+          "LPTIM1",
+          "IN1",
+          1
+        ],
+        [
+          "LTDC",
+          "B1",
+          14
+        ],
+        [
+          "LTDC",
+          "B4",
+          9
+        ],
+        [
+          "SPDIF",
+          "SPDIFRX1_IN1",
+          8
+        ],
+        [
+          "SPI6",
+          "MISO",
+          5
+        ],
+        [
+          "USART6",
+          "DE",
+          7
+        ],
+        [
+          "USART6",
+          "RTS",
+          7
+        ]
+      ]
     },
     {
       "pin": "PG13",
       "label": "MII_TXD0",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "ETH",
+          "TXD0",
+          11
+        ],
+        [
+          "FMC",
+          "A24",
+          12
+        ],
+        [
+          "HRTIM1",
+          "HRTIM_EEV10",
+          2
+        ],
+        [
+          "LPTIM1",
+          "OUT",
+          1
+        ],
+        [
+          "LTDC",
+          "R0",
+          14
+        ],
+        [
+          "SPI6",
+          "SCK",
+          5
+        ],
+        [
+          "TRACE",
+          "DEBUG_TRACED0",
+          0
+        ],
+        [
+          "USART6",
+          "CTS",
+          7
+        ],
+        [
+          "USART6",
+          "NSS",
+          7
+        ]
+      ]
     },
     {
       "pin": "PG15",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D13",
+          13
+        ],
+        [
+          "FMC",
+          "SDNCAS",
+          12
+        ],
+        [
+          "USART6",
+          "CTS",
+          7
+        ],
+        [
+          "USART6",
+          "NSS",
+          7
+        ]
+      ]
     },
     {
       "pin": "PG2",
       "label": "LCD_INT",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "COMP1",
+          "TIM8_BKIN_COMP1",
+          11
+        ],
+        [
+          "COMP1",
+          "TIM8_BKIN_COMP2",
+          11
+        ],
+        [
+          "FMC",
+          "A12",
+          12
+        ],
+        [
+          "TIM8",
+          "BKIN",
+          3
+        ]
+      ]
     },
     {
       "pin": "PG4",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "COMP1",
+          "TIM1_BKIN2_COMP1",
+          11
+        ],
+        [
+          "COMP1",
+          "TIM1_BKIN2_COMP2",
+          11
+        ],
+        [
+          "FMC",
+          "A14",
+          12
+        ],
+        [
+          "FMC",
+          "BA0",
+          12
+        ],
+        [
+          "TIM1",
+          "BKIN2",
+          1
+        ]
+      ]
     },
     {
       "pin": "PG5",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FMC",
+          "A15",
+          12
+        ],
+        [
+          "FMC",
+          "BA1",
+          12
+        ],
+        [
+          "TIM1",
+          "ETR",
+          1
+        ]
+      ]
     },
     {
       "pin": "PG8",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "ETH",
+          "PPS_OUT",
+          11
+        ],
+        [
+          "FMC",
+          "SDCLK",
+          12
+        ],
+        [
+          "LTDC",
+          "G7",
+          14
+        ],
+        [
+          "SPDIF",
+          "SPDIFRX1_IN2",
+          8
+        ],
+        [
+          "SPI6",
+          "NSS",
+          5
+        ],
+        [
+          "TIM8",
+          "ETR",
+          3
+        ],
+        [
+          "USART6",
+          "DE",
+          7
+        ],
+        [
+          "USART6",
+          "RTS",
+          7
+        ]
+      ]
     },
     {
       "pin": "PH0-OSC_IN (PH0)",
@@ -531,265 +3520,1039 @@
       "pin": "PH11",
       "label": "USB_OTG_FS2_OverCurrent",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D2",
+          13
+        ],
+        [
+          "FMC",
+          "D19",
+          12
+        ],
+        [
+          "I2C4",
+          "SCL",
+          4
+        ],
+        [
+          "LTDC",
+          "R5",
+          14
+        ],
+        [
+          "TIM5",
+          "CH2",
+          2
+        ]
+      ]
     },
     {
       "pin": "PH13",
       "label": "FDCAN1_TX",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FDCAN1",
+          "TX",
+          9
+        ],
+        [
+          "FMC",
+          "D21",
+          12
+        ],
+        [
+          "LTDC",
+          "G2",
+          14
+        ],
+        [
+          "TIM8",
+          "CH1N",
+          3
+        ],
+        [
+          "UART4",
+          "TX",
+          8
+        ]
+      ]
     },
     {
       "pin": "PH14",
       "label": "FDCAN2_RX",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D4",
+          13
+        ],
+        [
+          "FDCAN1",
+          "RX",
+          9
+        ],
+        [
+          "FMC",
+          "D22",
+          12
+        ],
+        [
+          "LTDC",
+          "G3",
+          14
+        ],
+        [
+          "TIM8",
+          "CH2N",
+          3
+        ],
+        [
+          "UART4",
+          "RX",
+          8
+        ]
+      ]
     },
     {
       "pin": "PH2",
       "label": "MII_CRS",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "ETH",
+          "CRS",
+          11
+        ],
+        [
+          "FMC",
+          "SDCKE0",
+          12
+        ],
+        [
+          "LPTIM1",
+          "IN2",
+          1
+        ],
+        [
+          "LTDC",
+          "R0",
+          14
+        ],
+        [
+          "QUADSPI",
+          "BK2_IO0",
+          9
+        ],
+        [
+          "SAI2",
+          "SCK_B",
+          10
+        ]
+      ]
     },
     {
       "pin": "PH3",
       "label": "MII_COL",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "ETH",
+          "COL",
+          11
+        ],
+        [
+          "FMC",
+          "SDNE0",
+          12
+        ],
+        [
+          "LTDC",
+          "R1",
+          14
+        ],
+        [
+          "QUADSPI",
+          "BK2_IO1",
+          9
+        ],
+        [
+          "SAI2",
+          "MCLK_B",
+          10
+        ]
+      ]
     },
     {
       "pin": "PH5",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FMC",
+          "SDNWE",
+          12
+        ],
+        [
+          "I2C2",
+          "SDA",
+          4
+        ],
+        [
+          "SPI5",
+          "NSS",
+          5
+        ]
+      ]
     },
     {
       "pin": "PH6",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D8",
+          13
+        ],
+        [
+          "ETH",
+          "RXD2",
+          11
+        ],
+        [
+          "FMC",
+          "SDNE1",
+          12
+        ],
+        [
+          "I2C2",
+          "SMBA",
+          4
+        ],
+        [
+          "SPI5",
+          "SCK",
+          5
+        ],
+        [
+          "TIM12",
+          "CH1",
+          2
+        ]
+      ]
     },
     {
       "pin": "PH7",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D9",
+          13
+        ],
+        [
+          "ETH",
+          "RXD3",
+          11
+        ],
+        [
+          "FMC",
+          "SDCKE1",
+          12
+        ],
+        [
+          "I2C3",
+          "SCL",
+          4
+        ],
+        [
+          "SPI5",
+          "MISO",
+          5
+        ]
+      ]
     },
     {
       "pin": "PH9",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D0",
+          13
+        ],
+        [
+          "FMC",
+          "D17",
+          12
+        ],
+        [
+          "I2C3",
+          "SMBA",
+          4
+        ],
+        [
+          "LTDC",
+          "R3",
+          14
+        ],
+        [
+          "TIM12",
+          "CH2",
+          2
+        ]
+      ]
     },
     {
       "pin": "PI0",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D13",
+          13
+        ],
+        [
+          "FMC",
+          "D24",
+          12
+        ],
+        [
+          "LTDC",
+          "G5",
+          14
+        ],
+        [
+          "SPI2",
+          "I2S2_WS",
+          5
+        ],
+        [
+          "SPI2",
+          "NSS",
+          5
+        ],
+        [
+          "TIM5",
+          "CH4",
+          2
+        ]
+      ]
     },
     {
       "pin": "PI1",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "COMP1",
+          "TIM8_BKIN2_COMP1",
+          11
+        ],
+        [
+          "COMP1",
+          "TIM8_BKIN2_COMP2",
+          11
+        ],
+        [
+          "DCMI",
+          "D8",
+          13
+        ],
+        [
+          "FMC",
+          "D25",
+          12
+        ],
+        [
+          "LTDC",
+          "G6",
+          14
+        ],
+        [
+          "SPI2",
+          "I2S2_CK",
+          5
+        ],
+        [
+          "SPI2",
+          "SCK",
+          5
+        ],
+        [
+          "TIM8",
+          "BKIN2",
+          3
+        ]
+      ]
     },
     {
       "pin": "PI10",
       "label": "MII_RX_ER",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "ETH",
+          "RX_ER",
+          11
+        ],
+        [
+          "FMC",
+          "D31",
+          12
+        ],
+        [
+          "LTDC",
+          "HSYNC",
+          14
+        ]
+      ]
     },
     {
       "pin": "PI12",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "ETH",
+          "TX_ER",
+          11
+        ],
+        [
+          "LTDC",
+          "HSYNC",
+          14
+        ]
+      ]
     },
     {
       "pin": "PI13",
       "label": "LD2 [Green Led]",
       "kind": "led",
-      "af": []
+      "af": [
+        [
+          "LTDC",
+          "VSYNC",
+          14
+        ]
+      ]
     },
     {
       "pin": "PI14",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LTDC",
+          "CLK",
+          14
+        ]
+      ]
     },
     {
       "pin": "PI15",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LTDC",
+          "G2",
+          9
+        ],
+        [
+          "LTDC",
+          "R0",
+          14
+        ]
+      ]
     },
     {
       "pin": "PI4",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "COMP1",
+          "TIM8_BKIN_COMP1",
+          11
+        ],
+        [
+          "COMP1",
+          "TIM8_BKIN_COMP2",
+          11
+        ],
+        [
+          "DCMI",
+          "D5",
+          13
+        ],
+        [
+          "FMC",
+          "NBL2",
+          12
+        ],
+        [
+          "LTDC",
+          "B4",
+          14
+        ],
+        [
+          "SAI2",
+          "MCLK_A",
+          10
+        ],
+        [
+          "TIM8",
+          "BKIN",
+          3
+        ]
+      ]
     },
     {
       "pin": "PI5",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "VSYNC",
+          13
+        ],
+        [
+          "FMC",
+          "NBL3",
+          12
+        ],
+        [
+          "LTDC",
+          "B5",
+          14
+        ],
+        [
+          "SAI2",
+          "SCK_A",
+          10
+        ],
+        [
+          "TIM8",
+          "CH1",
+          3
+        ]
+      ]
     },
     {
       "pin": "PI6",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D6",
+          13
+        ],
+        [
+          "FMC",
+          "D28",
+          12
+        ],
+        [
+          "LTDC",
+          "B6",
+          14
+        ],
+        [
+          "SAI2",
+          "SD_A",
+          10
+        ],
+        [
+          "TIM8",
+          "CH2",
+          3
+        ]
+      ]
     },
     {
       "pin": "PI7",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "DCMI",
+          "D7",
+          13
+        ],
+        [
+          "FMC",
+          "D29",
+          12
+        ],
+        [
+          "LTDC",
+          "B7",
+          14
+        ],
+        [
+          "SAI2",
+          "FS_A",
+          10
+        ],
+        [
+          "TIM8",
+          "CH3",
+          3
+        ]
+      ]
     },
     {
       "pin": "PI9",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FDCAN1",
+          "RX",
+          9
+        ],
+        [
+          "FMC",
+          "D30",
+          12
+        ],
+        [
+          "LTDC",
+          "VSYNC",
+          14
+        ],
+        [
+          "UART4",
+          "RX",
+          8
+        ]
+      ]
     },
     {
       "pin": "PJ0",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LTDC",
+          "R1",
+          14
+        ],
+        [
+          "LTDC",
+          "R7",
+          9
+        ]
+      ]
     },
     {
       "pin": "PJ1",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LTDC",
+          "R2",
+          14
+        ]
+      ]
     },
     {
       "pin": "PJ10",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LTDC",
+          "G3",
+          14
+        ],
+        [
+          "SPI5",
+          "MOSI",
+          5
+        ],
+        [
+          "TIM1",
+          "CH2N",
+          1
+        ],
+        [
+          "TIM8",
+          "CH2",
+          3
+        ]
+      ]
     },
     {
       "pin": "PJ11",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LTDC",
+          "G4",
+          14
+        ],
+        [
+          "SPI5",
+          "MISO",
+          5
+        ],
+        [
+          "TIM1",
+          "CH2",
+          1
+        ],
+        [
+          "TIM8",
+          "CH2N",
+          3
+        ]
+      ]
     },
     {
       "pin": "PJ12",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LTDC",
+          "B0",
+          14
+        ],
+        [
+          "LTDC",
+          "G3",
+          9
+        ],
+        [
+          "TRACE",
+          "DEBUG_TRGOUT",
+          0
+        ]
+      ]
     },
     {
       "pin": "PJ13",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LTDC",
+          "B1",
+          14
+        ],
+        [
+          "LTDC",
+          "B4",
+          9
+        ]
+      ]
     },
     {
       "pin": "PJ14",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LTDC",
+          "B2",
+          14
+        ]
+      ]
     },
     {
       "pin": "PJ15",
       "label": "LCD_DISP",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LTDC",
+          "B3",
+          14
+        ]
+      ]
     },
     {
       "pin": "PJ2",
       "label": "LD1 [Red Led]",
       "kind": "led",
-      "af": []
+      "af": [
+        [
+          "LTDC",
+          "R3",
+          14
+        ]
+      ]
     },
     {
       "pin": "PJ3",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LTDC",
+          "R4",
+          14
+        ]
+      ]
     },
     {
       "pin": "PJ4",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LTDC",
+          "R5",
+          14
+        ]
+      ]
     },
     {
       "pin": "PJ5",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LTDC",
+          "R6",
+          14
+        ]
+      ]
     },
     {
       "pin": "PJ6",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LTDC",
+          "R7",
+          14
+        ],
+        [
+          "TIM8",
+          "CH2",
+          3
+        ]
+      ]
     },
     {
       "pin": "PJ7",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LTDC",
+          "G0",
+          14
+        ],
+        [
+          "TIM8",
+          "CH2N",
+          3
+        ],
+        [
+          "TRACE",
+          "DEBUG_TRGIN",
+          0
+        ]
+      ]
     },
     {
       "pin": "PJ8",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LTDC",
+          "G1",
+          14
+        ],
+        [
+          "TIM1",
+          "CH3N",
+          1
+        ],
+        [
+          "TIM8",
+          "CH1",
+          3
+        ],
+        [
+          "UART8",
+          "TX",
+          8
+        ]
+      ]
     },
     {
       "pin": "PJ9",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LTDC",
+          "G2",
+          14
+        ],
+        [
+          "TIM1",
+          "CH3",
+          1
+        ],
+        [
+          "TIM8",
+          "CH1N",
+          3
+        ],
+        [
+          "UART8",
+          "RX",
+          8
+        ]
+      ]
     },
     {
       "pin": "PK0",
       "label": "LCD_BL",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LTDC",
+          "G5",
+          14
+        ],
+        [
+          "SPI5",
+          "SCK",
+          5
+        ],
+        [
+          "TIM1",
+          "CH1N",
+          1
+        ],
+        [
+          "TIM8",
+          "CH3",
+          3
+        ]
+      ]
     },
     {
       "pin": "PK2",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "COMP1",
+          "TIM1_BKIN_COMP1",
+          11
+        ],
+        [
+          "COMP1",
+          "TIM1_BKIN_COMP2",
+          11
+        ],
+        [
+          "COMP1",
+          "TIM8_BKIN_COMP1",
+          10
+        ],
+        [
+          "COMP1",
+          "TIM8_BKIN_COMP2",
+          10
+        ],
+        [
+          "LTDC",
+          "G7",
+          14
+        ],
+        [
+          "TIM1",
+          "BKIN",
+          1
+        ],
+        [
+          "TIM8",
+          "BKIN",
+          3
+        ]
+      ]
     },
     {
       "pin": "PK3",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LTDC",
+          "B4",
+          14
+        ]
+      ]
     },
     {
       "pin": "PK4",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LTDC",
+          "B5",
+          14
+        ]
+      ]
     },
     {
       "pin": "PK5",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LTDC",
+          "B6",
+          14
+        ]
+      ]
     },
     {
       "pin": "PK6",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LTDC",
+          "B7",
+          14
+        ]
+      ]
     },
     {
       "pin": "PK7",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LTDC",
+          "DE",
+          14
+        ]
+      ]
     },
     {
       "pin": "VP_SYS_M4_VS_Systick",
@@ -864,6 +4627,11 @@
       "source": null,
       "commit": null,
       "license": null
+    },
+    "af": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

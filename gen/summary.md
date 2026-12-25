@@ -3,12 +3,12 @@
 - Boards (canonical): **460**
 - Board symbols (boards with real pin data): **243** (89 header-mapped)
 - Board footprints (measured pads): **31** (24 with measured outline, 7 pads-only)
-- MCU family libraries: **28**
-- Concrete MCU symbols: **2940** (545 shared parent symbols)
-- MCU documents: **2282**
-- MCU union (ST aliases + embassy chips): **3114**
-- Logged conflicts: **220**
-- MCU footprint mapping: official symbols **2290**, unique package match **374**, unmapped **276**
+- MCU family libraries: **30**
+- Concrete MCU symbols: **3283** (545 shared parent symbols)
+- MCU documents: **2625**
+- MCU union (ST aliases + modm devices): **9761**
+- Logged conflicts: **202**
+- MCU footprint mapping: official symbols **2290**, unique package match **588**, unmapped **405**
 - MCU symbols with ST datasheet URL: **2290**
 
 ## Boards by batch
@@ -40,7 +40,8 @@
 - MCU symbols without a matching stock KiCad footprint (official symbol name or unique package match)
   leave the `Footprint` property blank and are listed in `gen/unmatched_footprints.csv`.
 - ST datasheet URLs come from matching official KiCad STM32 symbols; unmatched parts leave `Datasheet` blank.
-- F1 parts have no AF indices in the sources (AFIO remap instead), so their AF lists are empty.
+- F1 parts use AFIO remapping and have no AF numbers in ST GPIO XML, so their AF lists are empty.
+- STM32C5/G5/H7P pins, packages, memory and AF numbers come from modm-devices (MPL-2.0).
 
 ## Conflicts
 
@@ -60,10 +61,10 @@
 | armstrap-eagle-1024.mcu.ram_bytes | STM32_open_pin_data | 131072 | platform-ststm32 | 196608 | STM32_open_pin_data |
 | armstrap-eagle-2048.mcu.flash_bytes | STM32_open_pin_data | 1048576 | platform-ststm32 | 2091752 | STM32_open_pin_data |
 | armstrap-eagle-2048.mcu.ram_bytes | STM32_open_pin_data | 196608 | platform-ststm32 | 262144 | STM32_open_pin_data |
-| b-g473e-zest1s.mcu.flash_bytes | STM32_open_pin_data | 131072 | stm32-data-generated | 262144 | STM32_open_pin_data |
-| b-g474e-dpow1.mcu.flash_bytes | STM32_open_pin_data | 131072 | stm32-data-generated | 262144 | STM32_open_pin_data |
-| b-l475e-iot01a1.mcu.flash_bytes | STM32_open_pin_data | 262144 | stm32-data-generated | 524288 | STM32_open_pin_data |
-| b-l475e-iot01a2.mcu.flash_bytes | STM32_open_pin_data | 262144 | stm32-data-generated | 524288 | STM32_open_pin_data |
-| b-l4s5i-iot01a.mcu.flash_bytes | STM32_open_pin_data | 2097152 | stm32-data-generated | 4194304 | STM32_open_pin_data |
 | blackpill-f103c8-128k.mcu.flash_bytes | STM32_open_pin_data | 65536 | platform-ststm32 | 131072 | STM32_open_pin_data |
-| ... | | | | | (200 more in conflicts.csv) |
+| blackpill-f303cc.mcu.flash_bytes | STM32_open_pin_data | 131072 | platform-ststm32 | 262144 | STM32_open_pin_data |
+| blackpill-f303cc.mcu.ram_bytes | STM32_open_pin_data | 32768 | platform-ststm32 | 40960 | STM32_open_pin_data |
+| bluepill-f103c6.mcu.flash_bytes | STM32_open_pin_data | 16384 | platform-ststm32 | 32768 | STM32_open_pin_data |
+| bluepill-f103c6.mcu.ram_bytes | STM32_open_pin_data | 6144 | platform-ststm32 | 10240 | STM32_open_pin_data |
+| bluepill-f103c8-128k.mcu.flash_bytes | STM32_open_pin_data | 65536 | platform-ststm32 | 131072 | STM32_open_pin_data |
+| ... | | | | | (182 more in conflicts.csv) |

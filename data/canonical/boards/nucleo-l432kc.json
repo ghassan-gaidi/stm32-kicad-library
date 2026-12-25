@@ -73,11 +73,6 @@
           "power": false,
           "af": [
             [
-              "CRS",
-              "SYNC",
-              10
-            ],
-            [
               "I2C1",
               "SDA",
               4
@@ -96,6 +91,11 @@
               "USART1",
               "RX",
               7
+            ],
+            [
+              "USB_FS",
+              "CRS_SYNC",
+              10
             ]
           ]
         },
@@ -156,8 +156,8 @@
               7
             ],
             [
-              "USB",
-              "DP",
+              "USB_FS",
+              "USB_DP",
               10
             ]
           ]
@@ -348,8 +348,8 @@
               14
             ],
             [
-              "RCC",
               "MCO",
+              "RCC_MCO",
               0
             ],
             [
@@ -395,6 +395,11 @@
               6
             ],
             [
+              "COMP1",
+              "TIM1_BKIN2_COMP1",
+              12
+            ],
+            [
               "SPI1",
               "MISO",
               5
@@ -403,11 +408,6 @@
               "TIM1",
               "BKIN2",
               2
-            ],
-            [
-              "TIM1",
-              "BKIN2_COMP1",
-              12
             ],
             [
               "TIM1",
@@ -420,8 +420,8 @@
               7
             ],
             [
-              "USB",
-              "DM",
+              "USB_FS",
+              "USB_DM",
               10
             ]
           ]
@@ -512,6 +512,11 @@
               "SPI3",
               "MISO",
               6
+            ],
+            [
+              "TRACE",
+              "SYS_JTRST",
+              0
             ],
             [
               "TSC",
@@ -666,6 +671,11 @@
               6
             ],
             [
+              "COMP2",
+              "TIM1_BKIN_COMP2",
+              12
+            ],
+            [
               "LPUART1",
               "CTS",
               8
@@ -684,11 +694,6 @@
               "TIM1",
               "BKIN",
               1
-            ],
-            [
-              "TIM1",
-              "BKIN_COMP2",
-              12
             ],
             [
               "TIM16",
@@ -937,6 +942,11 @@
               "TIM2",
               "CH2",
               1
+            ],
+            [
+              "TRACE",
+              "SYS_JTDO-SWO",
+              0
             ],
             [
               "USART1",
@@ -1322,9 +1332,9 @@
       "license": "(c) STMicroelectronics, no license stated; factual pin assignments only"
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

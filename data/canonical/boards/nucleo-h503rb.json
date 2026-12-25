@@ -45,7 +45,7 @@
         ],
         [
           "SPI2",
-          "I2S_WS",
+          "I2S2_WS",
           5
         ],
         [
@@ -67,6 +67,11 @@
           "TIM3",
           "CH2",
           2
+        ],
+        [
+          "TRACE",
+          "DEBUG_TRGIO",
+          0
         ],
         [
           "USART1",
@@ -127,7 +132,7 @@
         ],
         [
           "SPI2",
-          "I2S_CK",
+          "I2S2_CK",
           5
         ],
         [
@@ -154,6 +159,11 @@
           "TIM3",
           "CH4",
           2
+        ],
+        [
+          "TRACE",
+          "DEBUG_TRACED3",
+          0
         ],
         [
           "USART1",
@@ -217,7 +227,7 @@
         ],
         [
           "SPI1",
-          "I2S_SDI",
+          "I2S1_SDI",
           4
         ],
         [
@@ -227,7 +237,7 @@
         ],
         [
           "SPI2",
-          "I2S_WS",
+          "I2S2_WS",
           5
         ],
         [
@@ -237,7 +247,7 @@
         ],
         [
           "SPI3",
-          "I2S_SDO",
+          "I2S3_SDO",
           6
         ],
         [
@@ -284,12 +294,12 @@
         ],
         [
           "SPI1",
-          "I2S_SDO",
+          "I2S1_SDO",
           4
         ],
         [
           "SPI1",
-          "I2S_WS",
+          "I2S1_WS",
           5
         ],
         [
@@ -304,12 +314,12 @@
         ],
         [
           "SPI3",
-          "I2S_SDI",
+          "I2S3_SDI",
           10
         ],
         [
           "SPI3",
-          "I2S_WS",
+          "I2S3_WS",
           6
         ],
         [
@@ -360,6 +370,11 @@
       "kind": "led",
       "af": [
         [
+          "CSTOP",
+          "PWR_CSTOP",
+          0
+        ],
+        [
           "LPTIM1",
           "CH1",
           4
@@ -385,18 +400,13 @@
           8
         ],
         [
-          "PWR",
-          "CSTOP",
-          0
-        ],
-        [
           "SPI1",
-          "I2S_CK",
+          "I2S1_CK",
           5
         ],
         [
           "SPI1",
-          "I2S_MCK",
+          "I2S1_MCK",
           6
         ],
         [
@@ -406,7 +416,7 @@
         ],
         [
           "SPI2",
-          "I2S_CK",
+          "I2S2_CK",
           7
         ],
         [
@@ -416,7 +426,7 @@
         ],
         [
           "SPI3",
-          "I2S_SDO",
+          "I2S3_SDO",
           10
         ],
         [
@@ -468,7 +478,7 @@
         ],
         [
           "SPI1",
-          "I2S_SDI",
+          "I2S1_SDI",
           4
         ],
         [
@@ -478,7 +488,7 @@
         ],
         [
           "SPI2",
-          "I2S_CK",
+          "I2S2_CK",
           5
         ],
         [
@@ -488,7 +498,7 @@
         ],
         [
           "SPI3",
-          "I2S_SDO",
+          "I2S3_SDO",
           10
         ],
         [
@@ -500,6 +510,11 @@
           "TIM1",
           "CH2",
           1
+        ],
+        [
+          "TRACE",
+          "DEBUG_TRACED2",
+          0
         ],
         [
           "USART1",
@@ -535,7 +550,7 @@
         ],
         [
           "SPI2",
-          "I2S_SDI",
+          "I2S2_SDI",
           5
         ],
         [
@@ -596,13 +611,13 @@
           8
         ],
         [
-          "RTC",
-          "REFIN",
+          "RTC_50Hz",
+          "RTC_REFIN",
           0
         ],
         [
           "SPI2",
-          "I2S_SDO",
+          "I2S2_SDO",
           5
         ],
         [
@@ -612,12 +627,12 @@
         ],
         [
           "SPI3",
-          "I2S_MCK",
+          "I2S3_MCK",
           10
         ],
         [
           "SPI3",
-          "I2S_SDI",
+          "I2S3_SDI",
           6
         ],
         [
@@ -695,7 +710,7 @@
         ],
         [
           "SPI1",
-          "I2S_SDI",
+          "I2S1_SDI",
           5
         ],
         [
@@ -705,7 +720,7 @@
         ],
         [
           "SPI3",
-          "I2S_CK",
+          "I2S3_CK",
           6
         ],
         [
@@ -760,7 +775,7 @@
       "af": [
         [
           "SPI3",
-          "I2S_WS",
+          "I2S3_WS",
           6
         ],
         [
@@ -782,6 +797,11 @@
           "TIM3",
           "ETR",
           2
+        ],
+        [
+          "TRACE",
+          "DEBUG_TRACED2",
+          0
         ],
         [
           "USART2",
@@ -893,9 +913,9 @@
       "license": null
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

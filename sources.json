@@ -6,14 +6,14 @@
       "url": "https://github.com/STMicroelectronics/STM32_open_pin_data",
       "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
       "license": "BSD-3-Clause",
-      "used_for": "MCU pins/signals/packages, ST board .ioc pin configuration"
+      "used_for": "MCU pins/signals/GPIO AF numbers/packages, ST board .ioc pin configuration"
     },
     {
-      "name": "stm32-data-generated",
-      "url": "https://github.com/embassy-rs/stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null,
-      "used_for": "alternate-function numbers and embassy-only MCU union"
+      "name": "modm-devices",
+      "url": "https://github.com/modm-io/modm-devices",
+      "commit": "738aae292ec529205f63b7047fd464efdfa310fb",
+      "license": "MPL-2.0",
+      "used_for": "STM32C5/STM32G5/STM32H7P pin, package, memory, core and AF data"
     },
     {
       "name": "platform-ststm32",

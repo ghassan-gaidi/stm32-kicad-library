@@ -29,8 +29,13 @@
       "kind": "button",
       "af": [
         [
-          "RTC",
-          "TAMP2",
+          "MCO",
+          "RTC_TAMP2",
+          0
+        ],
+        [
+          "MCO",
+          "SYS_WKUP1",
           0
         ],
         [
@@ -44,13 +49,24 @@
       "pin": "PA13",
       "label": "SWDIO",
       "kind": "debug",
-      "af": []
+      "af": [
+        [
+          "IR",
+          "OUT",
+          1
+        ]
+      ]
     },
     {
       "pin": "PA14",
       "label": "SWCLK",
       "kind": "gpio",
       "af": [
+        [
+          "MCO",
+          "SYS_SWCLK",
+          0
+        ],
         [
           "USART2",
           "TX",
@@ -76,8 +92,8 @@
       "kind": "led",
       "af": [
         [
-          "TIM3",
-          "CH4",
+          "MCO",
+          "TIM3_CH4",
           0
         ]
       ]
@@ -145,9 +161,9 @@
       "license": null
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

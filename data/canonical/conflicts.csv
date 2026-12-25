@@ -13,11 +13,6 @@ armstrap-eagle-1024.mcu.flash_bytes,STM32_open_pin_data,524288,platform-ststm32,
 armstrap-eagle-1024.mcu.ram_bytes,STM32_open_pin_data,131072,platform-ststm32,196608,STM32_open_pin_data,ST package RAM vs board metadata
 armstrap-eagle-2048.mcu.flash_bytes,STM32_open_pin_data,1048576,platform-ststm32,2091752,STM32_open_pin_data,ST package flash vs board metadata
 armstrap-eagle-2048.mcu.ram_bytes,STM32_open_pin_data,196608,platform-ststm32,262144,STM32_open_pin_data,ST package RAM vs board metadata
-b-g473e-zest1s.mcu.flash_bytes,STM32_open_pin_data,131072,stm32-data-generated,262144,STM32_open_pin_data,embassy chip STM32G473QB
-b-g474e-dpow1.mcu.flash_bytes,STM32_open_pin_data,131072,stm32-data-generated,262144,STM32_open_pin_data,embassy chip STM32G474RB
-b-l475e-iot01a1.mcu.flash_bytes,STM32_open_pin_data,262144,stm32-data-generated,524288,STM32_open_pin_data,embassy chip STM32L475VC
-b-l475e-iot01a2.mcu.flash_bytes,STM32_open_pin_data,262144,stm32-data-generated,524288,STM32_open_pin_data,embassy chip STM32L475VC
-b-l4s5i-iot01a.mcu.flash_bytes,STM32_open_pin_data,2097152,stm32-data-generated,4194304,STM32_open_pin_data,embassy chip STM32L4S5VI
 blackpill-f103c8-128k.mcu.flash_bytes,STM32_open_pin_data,65536,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board metadata
 blackpill-f303cc.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,262144,STM32_open_pin_data,ST package flash vs board metadata
 blackpill-f303cc.mcu.ram_bytes,STM32_open_pin_data,32768,platform-ststm32,40960,STM32_open_pin_data,ST package RAM vs board metadata
@@ -75,12 +70,10 @@ nucleo-f411re.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288
 nucleo-f412zg.mcu.flash_bytes,STM32_open_pin_data,524288,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board upload maximum
 nucleo-f413zh.mcu.flash_bytes,STM32_open_pin_data,1048576,platform-ststm32,1572864,STM32_open_pin_data,ST package flash vs board upload maximum
 nucleo-f439zi.mcu.flash_bytes,STM32_open_pin_data,1048576,platform-ststm32,2097152,STM32_open_pin_data,ST package flash vs board upload maximum
-nucleo-f439zi.mcu.flash_bytes,STM32_open_pin_data,1048576,stm32-data-generated,2097152,STM32_open_pin_data,embassy chip STM32F439ZG
 nucleo-f446re.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board upload maximum
 nucleo-f446ze.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board upload maximum
 nucleo-f722ze.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board upload maximum
 nucleo-f722ze.mcu.ram_bytes,STM32_open_pin_data,196608,platform-ststm32,262144,STM32_open_pin_data,ST package RAM vs board upload maximum
-nucleo-f767zi.mcu.flash_bytes,STM32_open_pin_data,2097152,stm32-data-generated,4194304,STM32_open_pin_data,embassy chip STM32F767ZI
 nucleo-f767zi.mcu.ram_bytes,STM32_open_pin_data,393216,platform-ststm32,524288,STM32_open_pin_data,ST package RAM vs board upload maximum
 nucleo-g031k8.mcu.flash_bytes,STM32_open_pin_data,16384,platform-ststm32,65536,STM32_open_pin_data,ST package flash vs board upload maximum
 nucleo-g071rb.mcu.flash_bytes,STM32_open_pin_data,32768,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board upload maximum
@@ -88,7 +81,6 @@ nucleo-g0b1re.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,524288
 nucleo-g431kb.mcu.flash_bytes,STM32_open_pin_data,32768,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board upload maximum
 nucleo-g431rb.mcu.flash_bytes,STM32_open_pin_data,32768,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board upload maximum
 nucleo-g474re.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board upload maximum
-nucleo-g474re.mcu.flash_bytes,STM32_open_pin_data,131072,stm32-data-generated,262144,STM32_open_pin_data,embassy chip STM32G474RB
 nucleo-g491re.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board upload maximum
 nucleo-g491re.mcu.ram_bytes,STM32_open_pin_data,131072,platform-ststm32,114688,STM32_open_pin_data,ST package RAM vs board upload maximum
 nucleo-h723zg.mcu.ram_bytes,STM32_open_pin_data,577536,platform-ststm32,327680,STM32_open_pin_data,ST package RAM vs board upload maximum
@@ -103,13 +95,9 @@ nucleo-l073rz.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,196608
 nucleo-l432kc.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,262144,STM32_open_pin_data,ST package flash vs board upload maximum
 nucleo-l452re.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board upload maximum
 nucleo-l476rg.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board upload maximum
-nucleo-l476rg.mcu.flash_bytes,STM32_open_pin_data,262144,stm32-data-generated,524288,STM32_open_pin_data,embassy chip STM32L476RC
 nucleo-l476rg.mcu.ram_bytes,STM32_open_pin_data,131072,platform-ststm32,98304,STM32_open_pin_data,ST package RAM vs board upload maximum
 nucleo-l496zg.mcu.flash_bytes,STM32_open_pin_data,524288,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board upload maximum
-nucleo-l496zg.mcu.flash_bytes,STM32_open_pin_data,524288,stm32-data-generated,1048576,STM32_open_pin_data,embassy chip STM32L496ZE
-nucleo-l4p5zg.mcu.flash_bytes,STM32_open_pin_data,524288,stm32-data-generated,1048576,STM32_open_pin_data,embassy chip STM32L4P5ZE
 nucleo-l4r5zi.mcu.flash_bytes,STM32_open_pin_data,1048576,platform-ststm32,2097152,STM32_open_pin_data,ST package flash vs board upload maximum
-nucleo-l4r5zi.mcu.flash_bytes,STM32_open_pin_data,1048576,stm32-data-generated,2097152,STM32_open_pin_data,embassy chip STM32L4R5ZG
 nucleo-l552ze-q.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board upload maximum
 nucleo-l552ze-q.mcu.ram_bytes,STM32_open_pin_data,262144,platform-ststm32,196608,STM32_open_pin_data,ST package RAM vs board upload maximum
 nucleo-u575zi-q.mcu.ram_bytes,STM32_open_pin_data,804864,platform-ststm32,786432,STM32_open_pin_data,ST package RAM vs board upload maximum
@@ -137,7 +125,6 @@ sigma-ic-agafia-sg0.mcu.flash_bytes,STM32_open_pin_data,32768,platform-ststm32,1
 sparky-v1-f303.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,262144,STM32_open_pin_data,ST package flash vs board metadata
 sparky-v1-f303.mcu.ram_bytes,STM32_open_pin_data,32768,platform-ststm32,40960,STM32_open_pin_data,ST package RAM vs board metadata
 st-sensor-node.mcu.flash_bytes,STM32_open_pin_data,524288,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board metadata
-steval-smartag2.mcu.flash_bytes,STM32_open_pin_data,524288,stm32-data-generated,1048576,STM32_open_pin_data,embassy chip STM32L4P5CE
 stm32-e407.mcu.flash_bytes,STM32_open_pin_data,524288,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board metadata
 stm32-h407.mcu.flash_bytes,STM32_open_pin_data,524288,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board metadata
 stm3210c-eval.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,262144,STM32_open_pin_data,ST package flash vs board upload maximum
@@ -188,13 +175,8 @@ stm32f413rh-320k-ram-1536k-flash.mcu.flash_bytes,STM32_open_pin_data,1048576,pla
 stm32f417vg-128k-ram-1024k-flash.mcu.flash_bytes,STM32_open_pin_data,524288,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board metadata
 stm32f446re-128k-ram-512k-flash.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
 stm32f7508-dk.mcu.ram_bytes,STM32_open_pin_data,327680,platform-ststm32,348160,STM32_open_pin_data,ST package RAM vs board upload maximum
-stm32g0c1e-ev.mcu.flash_bytes,STM32_open_pin_data,262144,stm32-data-generated,524288,STM32_open_pin_data,embassy chip STM32G0C1VC
-stm32g474e-eval.mcu.flash_bytes,STM32_open_pin_data,131072,stm32-data-generated,262144,STM32_open_pin_data,embassy chip STM32G474QB
-stm32g484e-eval.mcu.flash_bytes,STM32_open_pin_data,524288,stm32-data-generated,1048576,STM32_open_pin_data,embassy chip STM32G484QE
 stm32h747i-disco.mcu.ram_bytes,STM32_open_pin_data,884736,platform-ststm32,524288,STM32_open_pin_data,ST package RAM vs board upload maximum
 stm32h750vbt6-1024k-ram-128k-flash.mcu.ram_bytes,STM32_open_pin_data,884736,platform-ststm32,524288,STM32_open_pin_data,ST package RAM vs board metadata
-stm32l476g-disco.mcu.flash_bytes,STM32_open_pin_data,262144,stm32-data-generated,524288,STM32_open_pin_data,embassy chip STM32L476VC
-stm32l476g-eval.mcu.flash_bytes,STM32_open_pin_data,524288,stm32-data-generated,1048576,STM32_open_pin_data,embassy chip STM32L476ZE
 thunderpack-v1-0.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,196608,STM32_open_pin_data,ST package flash vs board metadata
 thunderpack-v1-1.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
 tiny-stm103t.mcu.flash_bytes,STM32_open_pin_data,65536,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board metadata

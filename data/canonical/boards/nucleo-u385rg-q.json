@@ -27,19 +27,127 @@
       "pin": "PA10",
       "label": "VCP_RX(USART1)",
       "kind": "uart",
-      "af": []
+      "af": [
+        [
+          "CRS",
+          "SYNC",
+          0
+        ],
+        [
+          "LPTIM2",
+          "IN2",
+          2
+        ],
+        [
+          "LPUART1",
+          "RX",
+          8
+        ],
+        [
+          "MCO2",
+          "RCC_MCO2",
+          11
+        ],
+        [
+          "SAI1",
+          "D1",
+          3
+        ],
+        [
+          "SAI1",
+          "SD_A",
+          13
+        ],
+        [
+          "TIM1",
+          "CH3",
+          1
+        ],
+        [
+          "TIM17",
+          "BKIN",
+          14
+        ],
+        [
+          "USART1",
+          "RX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PA11",
       "label": "USB_DM",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FDCAN1",
+          "RX",
+          9
+        ],
+        [
+          "SPI1",
+          "MISO",
+          5
+        ],
+        [
+          "TIM1",
+          "BKIN2",
+          2
+        ],
+        [
+          "TIM1",
+          "CH4",
+          1
+        ],
+        [
+          "USART1",
+          "CTS",
+          7
+        ],
+        [
+          "USART1",
+          "NSS",
+          7
+        ]
+      ]
     },
     {
       "pin": "PA12",
       "label": "USB_DP",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FDCAN1",
+          "TX",
+          9
+        ],
+        [
+          "SPI1",
+          "MOSI",
+          5
+        ],
+        [
+          "TIM1",
+          "ETR",
+          1
+        ],
+        [
+          "TIM4",
+          "ETR",
+          2
+        ],
+        [
+          "USART1",
+          "DE",
+          7
+        ],
+        [
+          "USART1",
+          "RTS",
+          7
+        ]
+      ]
     },
     {
       "pin": "PA13 (JTMS/SWDIO)",
@@ -63,7 +171,43 @@
       "pin": "PA9",
       "label": "VCP_TX(USART1)",
       "kind": "uart",
-      "af": []
+      "af": [
+        [
+          "LPUART1",
+          "TX",
+          8
+        ],
+        [
+          "MCO",
+          "RCC_MCO",
+          0
+        ],
+        [
+          "SAI1",
+          "FS_A",
+          13
+        ],
+        [
+          "SPI2",
+          "SCK",
+          3
+        ],
+        [
+          "TIM1",
+          "CH2",
+          1
+        ],
+        [
+          "TIM15",
+          "BKIN",
+          14
+        ],
+        [
+          "USART1",
+          "TX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PB3 (JTDO/TRACESWO)",
@@ -93,7 +237,23 @@
       "pin": "PC2",
       "label": "VSENSE(ADC2_IN1)",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LPTIM1",
+          "IN2",
+          1
+        ],
+        [
+          "OCTOSPI1",
+          "IO5",
+          10
+        ],
+        [
+          "SPI2",
+          "MISO",
+          5
+        ]
+      ]
     },
     {
       "pin": "VP_ADC2_TempSens_Input",
@@ -187,6 +347,11 @@
       "source": null,
       "commit": null,
       "license": null
+    },
+    "af": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

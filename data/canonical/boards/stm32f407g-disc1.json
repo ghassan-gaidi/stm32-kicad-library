@@ -54,6 +54,11 @@
           3
         ],
         [
+          "TRACE",
+          "SYS_WKUP",
+          0
+        ],
+        [
           "UART4",
           "TX",
           8
@@ -76,6 +81,11 @@
           13
         ],
         [
+          "OTG_FS",
+          "USB_OTG_FS_ID",
+          10
+        ],
+        [
           "TIM1",
           "CH3",
           1
@@ -84,11 +94,6 @@
           "USART1",
           "RX",
           7
-        ],
-        [
-          "USB_OTG_FS",
-          "ID",
-          10
         ]
       ]
     },
@@ -103,6 +108,11 @@
           9
         ],
         [
+          "OTG_FS",
+          "USB_OTG_FS_DM",
+          10
+        ],
+        [
           "TIM1",
           "CH4",
           1
@@ -111,11 +121,6 @@
           "USART1",
           "CTS",
           7
-        ],
-        [
-          "USB_OTG_FS",
-          "DM",
-          10
         ]
       ]
     },
@@ -130,6 +135,11 @@
           9
         ],
         [
+          "OTG_FS",
+          "USB_OTG_FS_DP",
+          10
+        ],
+        [
           "TIM1",
           "ETR",
           1
@@ -138,11 +148,6 @@
           "USART1",
           "RTS",
           7
-        ],
-        [
-          "USB_OTG_FS",
-          "DP",
-          10
         ]
       ]
     },
@@ -150,13 +155,25 @@
       "pin": "PA13",
       "label": "SWDIO",
       "kind": "debug",
-      "af": []
+      "af": [
+        [
+          "TRACE",
+          "SYS_JTMS-SWDIO",
+          0
+        ]
+      ]
     },
     {
       "pin": "PA14",
       "label": "SWCLK",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "TRACE",
+          "SYS_JTCK-SWCLK",
+          0
+        ]
+      ]
     },
     {
       "pin": "PA4",
@@ -169,13 +186,18 @@
           13
         ],
         [
+          "OTG_HS_FS",
+          "USB_OTG_HS_SOF",
+          12
+        ],
+        [
           "SPI1",
           "NSS",
           5
         ],
         [
           "SPI3",
-          "I2S_WS",
+          "I2S3_WS",
           6
         ],
         [
@@ -187,11 +209,6 @@
           "USART2",
           "CK",
           7
-        ],
-        [
-          "USB_OTG_HS",
-          "SOF",
-          12
         ]
       ]
     },
@@ -200,6 +217,11 @@
       "label": "SPI1_SCK [LIS302DL_SCL/SPC]",
       "kind": "gpio",
       "af": [
+        [
+          "OTG_HS",
+          "USB_OTG_HS_ULPI_CK",
+          10
+        ],
         [
           "SPI1",
           "SCK",
@@ -219,11 +241,6 @@
           "TIM8",
           "CH1N",
           3
-        ],
-        [
-          "USB_OTG_HS",
-          "ULPI_CK",
-          10
         ]
       ]
     },
@@ -349,8 +366,13 @@
           4
         ],
         [
+          "OTG_HS",
+          "USB_OTG_HS_ULPI_D3",
+          10
+        ],
+        [
           "SPI2",
-          "I2S_CK",
+          "I2S2_CK",
           5
         ],
         [
@@ -367,11 +389,6 @@
           "USART3",
           "TX",
           7
-        ],
-        [
-          "USB_OTG_HS",
-          "ULPI_D3",
-          10
         ]
       ]
     },
@@ -393,7 +410,7 @@
         ],
         [
           "SPI3",
-          "I2S_CK",
+          "I2S3_CK",
           6
         ],
         [
@@ -405,6 +422,11 @@
           "TIM2",
           "CH2",
           1
+        ],
+        [
+          "TRACE",
+          "SYS_JTDO-SWO",
+          0
         ]
       ]
     },
@@ -467,7 +489,7 @@
         ],
         [
           "SPI2",
-          "I2S_WS",
+          "I2S2_WS",
           5
         ],
         [
@@ -493,8 +515,8 @@
       "kind": "gpio",
       "af": [
         [
-          "USB_OTG_HS",
-          "ULPI_STP",
+          "OTG_HS",
+          "USB_OTG_HS_ULPI_STP",
           10
         ]
       ]
@@ -516,7 +538,7 @@
         ],
         [
           "SPI3",
-          "I2S_CK",
+          "I2S3_CK",
           6
         ],
         [
@@ -553,7 +575,7 @@
         ],
         [
           "SPI3",
-          "I2S_SD",
+          "I2S3_SD",
           6
         ],
         [
@@ -579,8 +601,8 @@
       "kind": "gpio",
       "af": [
         [
-          "RCC",
-          "OSC32_IN",
+          "TRACE",
+          "RCC_OSC32_IN",
           0
         ]
       ]
@@ -591,8 +613,8 @@
       "kind": "gpio",
       "af": [
         [
-          "RCC",
-          "OSC32_OUT",
+          "TRACE",
+          "RCC_OSC32_OUT",
           0
         ]
       ]
@@ -608,19 +630,19 @@
           11
         ],
         [
+          "OTG_HS",
+          "USB_OTG_HS_ULPI_NXT",
+          10
+        ],
+        [
           "SPI2",
-          "I2S_SD",
+          "I2S2_SD",
           5
         ],
         [
           "SPI2",
           "MOSI",
           5
-        ],
-        [
-          "USB_OTG_HS",
-          "ULPI_NXT",
-          10
         ]
       ]
     },
@@ -641,7 +663,7 @@
         ],
         [
           "SPI3",
-          "I2S_MCK",
+          "I2S3_MCK",
           6
         ],
         [
@@ -809,6 +831,11 @@
           "FSMC",
           "A19",
           12
+        ],
+        [
+          "TRACE",
+          "SYS_TRACED0",
+          0
         ]
       ]
     },
@@ -818,8 +845,8 @@
       "kind": "gpio",
       "af": [
         [
-          "RCC",
-          "OSC_IN",
+          "TRACE",
+          "RCC_OSC_IN",
           0
         ]
       ]
@@ -830,8 +857,8 @@
       "kind": "gpio",
       "af": [
         [
-          "RCC",
-          "OSC_OUT",
+          "TRACE",
+          "RCC_OSC_OUT",
           0
         ]
       ]
@@ -921,9 +948,9 @@
       "license": null
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

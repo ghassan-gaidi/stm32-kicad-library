@@ -113,6 +113,16 @@
           "LPTIM2",
           "CH1",
           14
+        ],
+        [
+          "PTA",
+          "ACTIVE",
+          10
+        ],
+        [
+          "RF",
+          "ANTSW1",
+          11
         ]
       ]
     },
@@ -125,6 +135,21 @@
           "LPTIM1",
           "CH1",
           2
+        ],
+        [
+          "PTA",
+          "ACTIVE",
+          8
+        ],
+        [
+          "PTA",
+          "STATUS",
+          10
+        ],
+        [
+          "RF",
+          "ANTSW0",
+          11
         ],
         [
           "SAI1",
@@ -222,6 +247,11 @@
           "PWR",
           "CSLEEP",
           0
+        ],
+        [
+          "SAI1",
+          "AUDIOCLK",
+          13
         ],
         [
           "SAI1",
@@ -375,8 +405,8 @@
           2
         ],
         [
-          "RCC",
           "MCO",
+          "RCC_MCO",
           0
         ],
         [
@@ -501,6 +531,16 @@
           9
         ],
         [
+          "PTA",
+          "GRANT",
+          10
+        ],
+        [
+          "RF",
+          "EXTPABYP1",
+          11
+        ],
+        [
           "TIM16",
           "BKIN",
           14
@@ -521,6 +561,11 @@
           "I2C3",
           "SCL",
           6
+        ],
+        [
+          "RF",
+          "ANTSW2",
+          11
         ],
         [
           "USART1",
@@ -562,6 +607,11 @@
           3
         ],
         [
+          "TRACE",
+          "DEBUG_TRACED3",
+          6
+        ],
+        [
           "XSPI1",
           "IO2",
           10
@@ -582,6 +632,11 @@
           "TIM2",
           "ETR",
           2
+        ],
+        [
+          "TRACE",
+          "DEBUG_TRACECLK",
+          6
         ],
         [
           "XSPI1",
@@ -643,8 +698,8 @@
           8
         ],
         [
-          "RTC",
-          "REFIN",
+          "RTC_50Hz",
+          "RTC_REFIN",
           0
         ],
         [
@@ -782,9 +837,9 @@
       "license": null
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

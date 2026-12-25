@@ -130,6 +130,11 @@
           6
         ],
         [
+          "SWDIO",
+          "SYS_SWDIO",
+          0
+        ],
+        [
           "USB",
           "NOE",
           2
@@ -145,6 +150,11 @@
           "LPUART1",
           "TX",
           6
+        ],
+        [
+          "SWCLK",
+          "SYS_SWCLK",
+          0
         ],
         [
           "USART2",
@@ -523,7 +533,7 @@
       "af": [
         [
           "SPI2",
-          "I2S_WS",
+          "I2S2_WS",
           1
         ],
         [
@@ -545,7 +555,7 @@
       "af": [
         [
           "SPI2",
-          "I2S_CK",
+          "I2S2_CK",
           1
         ],
         [
@@ -606,7 +616,7 @@
         ],
         [
           "SPI2",
-          "I2S_MCK",
+          "I2S2_MCK",
           2
         ],
         [
@@ -628,7 +638,7 @@
       "af": [
         [
           "SPI2",
-          "I2S_SD",
+          "I2S2_SD",
           1
         ],
         [
@@ -941,8 +951,8 @@
       "kind": "gpio",
       "af": [
         [
-          "CRS",
-          "SYNC",
+          "USB",
+          "CRS_SYNC",
           0
         ]
       ]
@@ -1032,9 +1042,9 @@
       "license": null
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

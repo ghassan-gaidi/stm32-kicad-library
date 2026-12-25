@@ -117,7 +117,58 @@
             "mcu:PA0"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "HSP1",
+              "SNP0",
+              11
+            ],
+            [
+              "SAI1",
+              "AUDIOCLK",
+              13
+            ],
+            [
+              "SPI3",
+              "RDY",
+              6
+            ],
+            [
+              "TIM12",
+              "CH1",
+              2
+            ],
+            [
+              "TIM2",
+              "CH1",
+              1
+            ],
+            [
+              "TIM2",
+              "ETR",
+              14
+            ],
+            [
+              "TIM8",
+              "ETR",
+              3
+            ],
+            [
+              "UART4",
+              "TX",
+              8
+            ],
+            [
+              "USART2",
+              "CTS",
+              7
+            ],
+            [
+              "USART2",
+              "NSS",
+              7
+            ]
+          ]
         },
         {
           "position": 2,
@@ -128,7 +179,73 @@
             "mcu:PA1"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "HSP1",
+              "SNP1",
+              11
+            ],
+            [
+              "I2C1",
+              "SMBA",
+              4
+            ],
+            [
+              "I2C2",
+              "SMBA",
+              3
+            ],
+            [
+              "I3C1",
+              "SDA",
+              6
+            ],
+            [
+              "LPTIM1",
+              "CH2",
+              0
+            ],
+            [
+              "OCTOSPI1",
+              "DQS",
+              10
+            ],
+            [
+              "SPI1",
+              "SCK",
+              5
+            ],
+            [
+              "TIM12",
+              "CH2",
+              2
+            ],
+            [
+              "TIM15",
+              "CH1N",
+              14
+            ],
+            [
+              "TIM2",
+              "CH2",
+              1
+            ],
+            [
+              "UART4",
+              "RX",
+              8
+            ],
+            [
+              "USART2",
+              "DE",
+              7
+            ],
+            [
+              "USART2",
+              "RTS",
+              7
+            ]
+          ]
         },
         {
           "position": 3,
@@ -139,7 +256,43 @@
             "mcu:PA4"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "HSP1",
+              "SNP4",
+              11
+            ],
+            [
+              "LPTIM2",
+              "CH1",
+              14
+            ],
+            [
+              "OCTOSPI1",
+              "NCS",
+              3
+            ],
+            [
+              "SAI1",
+              "FS_B",
+              13
+            ],
+            [
+              "SPI1",
+              "NSS",
+              5
+            ],
+            [
+              "SPI3",
+              "NSS",
+              6
+            ],
+            [
+              "USART2",
+              "CK",
+              7
+            ]
+          ]
         },
         {
           "position": 4,
@@ -150,7 +303,53 @@
             "mcu:PB0"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "COMP1",
+              "OUT",
+              12
+            ],
+            [
+              "LPTIM3",
+              "CH1",
+              4
+            ],
+            [
+              "OCTOSPI1",
+              "IO1",
+              10
+            ],
+            [
+              "SAI1",
+              "AUDIOCLK",
+              13
+            ],
+            [
+              "SPI1",
+              "NSS",
+              5
+            ],
+            [
+              "TIM1",
+              "CH2N",
+              1
+            ],
+            [
+              "TIM3",
+              "CH3",
+              2
+            ],
+            [
+              "TIM8",
+              "CH2N",
+              3
+            ],
+            [
+              "USART3",
+              "CK",
+              7
+            ]
+          ]
         },
         {
           "position": 5,
@@ -161,7 +360,53 @@
             "mcu:PC1"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C3",
+              "SDA",
+              4
+            ],
+            [
+              "I3C1",
+              "SDA",
+              5
+            ],
+            [
+              "I3C2",
+              "SDA",
+              6
+            ],
+            [
+              "LPTIM1",
+              "CH1",
+              1
+            ],
+            [
+              "LPUART1",
+              "TX",
+              8
+            ],
+            [
+              "OCTOSPI1",
+              "IO4",
+              10
+            ],
+            [
+              "SAI1",
+              "SD_A",
+              13
+            ],
+            [
+              "SPI2",
+              "MOSI",
+              3
+            ],
+            [
+              "TRACE",
+              "DEBUG_TRACED0",
+              0
+            ]
+          ]
         },
         {
           "position": 6,
@@ -172,7 +417,48 @@
             "mcu:PC0"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C3",
+              "SCL",
+              4
+            ],
+            [
+              "I3C2",
+              "SCL",
+              6
+            ],
+            [
+              "LPTIM1",
+              "IN1",
+              1
+            ],
+            [
+              "LPTIM2",
+              "IN1",
+              14
+            ],
+            [
+              "LPUART1",
+              "RX",
+              8
+            ],
+            [
+              "OCTOSPI1",
+              "IO7",
+              3
+            ],
+            [
+              "SDMMC1",
+              "D5",
+              12
+            ],
+            [
+              "SPI2",
+              "RDY",
+              5
+            ]
+          ]
         }
       ]
     },
@@ -188,7 +474,23 @@
             "mcu:PD9"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM2",
+              "IN2",
+              2
+            ],
+            [
+              "LPTIM3",
+              "IN1",
+              14
+            ],
+            [
+              "USART3",
+              "RX",
+              7
+            ]
+          ]
         },
         {
           "position": 2,
@@ -199,7 +501,13 @@
             "mcu:PD8"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "USART3",
+              "TX",
+              7
+            ]
+          ]
         },
         {
           "position": 3,
@@ -210,7 +518,33 @@
             "mcu:PE13"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "OCTOSPI1",
+              "IO1",
+              10
+            ],
+            [
+              "SPI1",
+              "SCK",
+              5
+            ],
+            [
+              "SPI4",
+              "MISO",
+              6
+            ],
+            [
+              "TIM1",
+              "CH3",
+              1
+            ],
+            [
+              "TSC",
+              "G5_IO4",
+              9
+            ]
+          ]
         },
         {
           "position": 4,
@@ -245,7 +579,43 @@
             "mcu:PC6"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "OCTOSPI1",
+              "IO3",
+              10
+            ],
+            [
+              "PWR",
+              "CSLEEP",
+              0
+            ],
+            [
+              "SDMMC1",
+              "D0DIR",
+              8
+            ],
+            [
+              "SDMMC1",
+              "D6",
+              12
+            ],
+            [
+              "TIM3",
+              "CH1",
+              2
+            ],
+            [
+              "TIM8",
+              "CH1",
+              3
+            ],
+            [
+              "TSC",
+              "G4_IO1",
+              9
+            ]
+          ]
         },
         {
           "position": 7,
@@ -256,7 +626,73 @@
             "mcu:PB10"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "COMP1",
+              "OUT",
+              12
+            ],
+            [
+              "I2C2",
+              "SCL",
+              4
+            ],
+            [
+              "I2C4",
+              "SCL",
+              11
+            ],
+            [
+              "I3C1",
+              "SCL",
+              6
+            ],
+            [
+              "I3C2",
+              "SCL",
+              3
+            ],
+            [
+              "LPTIM3",
+              "CH1",
+              2
+            ],
+            [
+              "LPUART1",
+              "RX",
+              8
+            ],
+            [
+              "OCTOSPI1",
+              "CLK",
+              10
+            ],
+            [
+              "SAI1",
+              "SCK_A",
+              13
+            ],
+            [
+              "SPI2",
+              "SCK",
+              5
+            ],
+            [
+              "TIM2",
+              "CH3",
+              1
+            ],
+            [
+              "TSC",
+              "SYNC",
+              9
+            ],
+            [
+              "USART3",
+              "TX",
+              7
+            ]
+          ]
         },
         {
           "position": 8,
@@ -267,7 +703,58 @@
             "mcu:PA8"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM2",
+              "CH1",
+              14
+            ],
+            [
+              "MCO",
+              "RCC_MCO",
+              0
+            ],
+            [
+              "MCO2",
+              "RCC_MCO2",
+              11
+            ],
+            [
+              "SAI1",
+              "CK2",
+              3
+            ],
+            [
+              "SAI1",
+              "SCK_A",
+              13
+            ],
+            [
+              "SPI1",
+              "RDY",
+              5
+            ],
+            [
+              "SPI4",
+              "SCK",
+              6
+            ],
+            [
+              "SYS",
+              "DEBUG_TRACECLK",
+              12
+            ],
+            [
+              "TIM1",
+              "CH1",
+              1
+            ],
+            [
+              "USART1",
+              "CK",
+              7
+            ]
+          ]
         }
       ]
     },
@@ -283,7 +770,33 @@
             "mcu:PE11"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "OCTOSPI1",
+              "NCS",
+              10
+            ],
+            [
+              "SPI1",
+              "RDY",
+              5
+            ],
+            [
+              "SPI4",
+              "NSS",
+              6
+            ],
+            [
+              "TIM1",
+              "CH2",
+              1
+            ],
+            [
+              "TSC",
+              "G5_IO2",
+              9
+            ]
+          ]
         },
         {
           "position": 2,
@@ -294,7 +807,38 @@
             "mcu:PC7"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM2",
+              "CH2",
+              14
+            ],
+            [
+              "SDMMC1",
+              "D123DIR",
+              8
+            ],
+            [
+              "SDMMC1",
+              "D7",
+              12
+            ],
+            [
+              "TIM3",
+              "CH2",
+              2
+            ],
+            [
+              "TIM8",
+              "CH2",
+              3
+            ],
+            [
+              "TSC",
+              "G4_IO2",
+              9
+            ]
+          ]
         },
         {
           "position": 3,
@@ -305,7 +849,18 @@
             "mcu:PD14"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM3",
+              "CH1",
+              14
+            ],
+            [
+              "TIM4",
+              "CH3",
+              2
+            ]
+          ]
         },
         {
           "position": 4,
@@ -316,7 +871,63 @@
             "mcu:PA7"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C3",
+              "SCL",
+              4
+            ],
+            [
+              "I3C1",
+              "SCL",
+              6
+            ],
+            [
+              "LPTIM2",
+              "CH2",
+              13
+            ],
+            [
+              "OCTOSPI1",
+              "IO2",
+              10
+            ],
+            [
+              "PWR",
+              "CSTOP",
+              0
+            ],
+            [
+              "SPI1",
+              "MOSI",
+              5
+            ],
+            [
+              "TIM1",
+              "CH1N",
+              1
+            ],
+            [
+              "TIM17",
+              "CH1",
+              14
+            ],
+            [
+              "TIM3",
+              "CH2",
+              2
+            ],
+            [
+              "TIM8",
+              "CH1N",
+              3
+            ],
+            [
+              "USART3",
+              "TX",
+              7
+            ]
+          ]
         },
         {
           "position": 5,
@@ -327,7 +938,68 @@
             "mcu:PA6"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C2",
+              "SDA",
+              4
+            ],
+            [
+              "I3C1",
+              "SDA",
+              6
+            ],
+            [
+              "I3C2",
+              "SDA",
+              3
+            ],
+            [
+              "LPUART1",
+              "CTS",
+              8
+            ],
+            [
+              "OCTOSPI1",
+              "IO3",
+              10
+            ],
+            [
+              "SPI1",
+              "MISO",
+              5
+            ],
+            [
+              "TIM1",
+              "BKIN",
+              1
+            ],
+            [
+              "TIM16",
+              "CH1",
+              14
+            ],
+            [
+              "TIM3",
+              "CH1",
+              2
+            ],
+            [
+              "TIM8",
+              "BKIN",
+              13
+            ],
+            [
+              "USART3",
+              "CTS",
+              7
+            ],
+            [
+              "USART3",
+              "NSS",
+              7
+            ]
+          ]
         },
         {
           "position": 6,
@@ -338,7 +1010,48 @@
             "mcu:PA5"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "HSP1",
+              "SNP5",
+              11
+            ],
+            [
+              "LPTIM2",
+              "ETR",
+              14
+            ],
+            [
+              "PWR",
+              "CSLEEP",
+              0
+            ],
+            [
+              "SPI1",
+              "SCK",
+              5
+            ],
+            [
+              "TIM2",
+              "CH1",
+              1
+            ],
+            [
+              "TIM2",
+              "ETR",
+              2
+            ],
+            [
+              "TIM8",
+              "CH1N",
+              3
+            ],
+            [
+              "USART3",
+              "RX",
+              7
+            ]
+          ]
         },
         {
           "position": 7,
@@ -369,7 +1082,68 @@
             "mcu:PB7"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C1",
+              "SDA",
+              4
+            ],
+            [
+              "I2C4",
+              "SDA",
+              12
+            ],
+            [
+              "I3C1",
+              "SDA",
+              5
+            ],
+            [
+              "I3C2",
+              "SDA",
+              6
+            ],
+            [
+              "LPTIM1",
+              "IN2",
+              1
+            ],
+            [
+              "OCTOSPI1",
+              "IO6",
+              10
+            ],
+            [
+              "TIM17",
+              "CH1N",
+              14
+            ],
+            [
+              "TIM4",
+              "CH2",
+              2
+            ],
+            [
+              "TIM8",
+              "BKIN",
+              3
+            ],
+            [
+              "TSC",
+              "G2_IO4",
+              9
+            ],
+            [
+              "UART4",
+              "CTS",
+              8
+            ],
+            [
+              "USART1",
+              "RX",
+              7
+            ]
+          ]
         },
         {
           "position": 10,
@@ -380,7 +1154,73 @@
             "mcu:PB6"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "FDCAN2",
+              "TX",
+              11
+            ],
+            [
+              "I2C1",
+              "SCL",
+              4
+            ],
+            [
+              "I2C4",
+              "SCL",
+              12
+            ],
+            [
+              "I3C1",
+              "SCL",
+              5
+            ],
+            [
+              "I3C2",
+              "SCL",
+              6
+            ],
+            [
+              "LPTIM1",
+              "ETR",
+              1
+            ],
+            [
+              "OCTOSPI1",
+              "IO5",
+              10
+            ],
+            [
+              "SAI1",
+              "FS_B",
+              13
+            ],
+            [
+              "TIM16",
+              "CH1N",
+              14
+            ],
+            [
+              "TIM4",
+              "CH1",
+              2
+            ],
+            [
+              "TIM8",
+              "BKIN2",
+              3
+            ],
+            [
+              "TSC",
+              "G2_IO3",
+              9
+            ],
+            [
+              "USART1",
+              "TX",
+              7
+            ]
+          ]
         }
       ]
     },
@@ -395,7 +1235,58 @@
             "PC10"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "ADF1",
+              "CCK1",
+              3
+            ],
+            [
+              "HSP1",
+              "SNP5",
+              11
+            ],
+            [
+              "LPTIM3",
+              "ETR",
+              2
+            ],
+            [
+              "OCTOSPI1",
+              "IO0",
+              10
+            ],
+            [
+              "SDMMC1",
+              "D2",
+              12
+            ],
+            [
+              "SPI3",
+              "SCK",
+              6
+            ],
+            [
+              "TRACE",
+              "DEBUG_TRACED1",
+              0
+            ],
+            [
+              "TSC",
+              "G3_IO2",
+              9
+            ],
+            [
+              "UART4",
+              "TX",
+              8
+            ],
+            [
+              "USART3",
+              "TX",
+              7
+            ]
+          ]
         },
         {
           "position": 2,
@@ -405,7 +1296,53 @@
             "PC11"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "ADF1",
+              "SDI0",
+              3
+            ],
+            [
+              "HSP1",
+              "SNP4",
+              11
+            ],
+            [
+              "LPTIM3",
+              "IN1",
+              2
+            ],
+            [
+              "OCTOSPI1",
+              "NCS",
+              5
+            ],
+            [
+              "SDMMC1",
+              "D3",
+              12
+            ],
+            [
+              "SPI3",
+              "MISO",
+              6
+            ],
+            [
+              "TSC",
+              "G3_IO3",
+              9
+            ],
+            [
+              "UART4",
+              "RX",
+              8
+            ],
+            [
+              "USART3",
+              "RX",
+              7
+            ]
+          ]
         },
         {
           "position": 3,
@@ -415,7 +1352,48 @@
             "PC12"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "HSP1",
+              "SNP3",
+              11
+            ],
+            [
+              "OCTOSPI1",
+              "IO1",
+              10
+            ],
+            [
+              "SDMMC1",
+              "CK",
+              12
+            ],
+            [
+              "SPI3",
+              "MOSI",
+              6
+            ],
+            [
+              "TRACE",
+              "DEBUG_TRACED3",
+              0
+            ],
+            [
+              "TSC",
+              "G3_IO4",
+              9
+            ],
+            [
+              "UART5",
+              "TX",
+              8
+            ],
+            [
+              "USART3",
+              "CK",
+              7
+            ]
+          ]
         },
         {
           "position": 4,
@@ -425,7 +1403,58 @@
             "PD2"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "HSP1",
+              "SNP0",
+              11
+            ],
+            [
+              "LPTIM4",
+              "ETR",
+              13
+            ],
+            [
+              "OCTOSPI1",
+              "IO2",
+              10
+            ],
+            [
+              "SDMMC1",
+              "CMD",
+              12
+            ],
+            [
+              "TIM3",
+              "ETR",
+              2
+            ],
+            [
+              "TRACE",
+              "DEBUG_TRACED2",
+              0
+            ],
+            [
+              "TSC",
+              "SYNC",
+              9
+            ],
+            [
+              "UART5",
+              "RX",
+              8
+            ],
+            [
+              "USART3",
+              "DE",
+              7
+            ],
+            [
+              "USART3",
+              "RTS",
+              7
+            ]
+          ]
         },
         {
           "position": 5,
@@ -476,7 +1505,23 @@
             "PF6"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "OCTOSPI1",
+              "IO3",
+              10
+            ],
+            [
+              "SAI1",
+              "SD_B",
+              13
+            ],
+            [
+              "TIM12",
+              "CH1",
+              2
+            ]
+          ]
         },
         {
           "position": 10,
@@ -486,7 +1531,23 @@
             "PD1"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "FDCAN1",
+              "TX",
+              9
+            ],
+            [
+              "HSP1",
+              "SNP1",
+              11
+            ],
+            [
+              "SPI2",
+              "SCK",
+              5
+            ]
+          ]
         },
         {
           "position": 11,
@@ -496,7 +1557,28 @@
             "PF7"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "FDCAN1",
+              "RX",
+              9
+            ],
+            [
+              "OCTOSPI1",
+              "IO2",
+              10
+            ],
+            [
+              "SAI1",
+              "MCLK_B",
+              13
+            ],
+            [
+              "TIM12",
+              "CH2",
+              2
+            ]
+          ]
         },
         {
           "position": 12,
@@ -516,7 +1598,23 @@
             "PA13"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "IR",
+              "OUT",
+              1
+            ],
+            [
+              "SAI1",
+              "SD_B",
+              13
+            ],
+            [
+              "TRACE",
+              "DEBUG_JTMS-SWDIO",
+              0
+            ]
+          ]
         },
         {
           "position": 14,
@@ -536,7 +1634,43 @@
             "PA14"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C1",
+              "SMBA",
+              4
+            ],
+            [
+              "I2C2",
+              "SMBA",
+              3
+            ],
+            [
+              "I2C3",
+              "SMBA",
+              5
+            ],
+            [
+              "I2C4",
+              "SMBA",
+              11
+            ],
+            [
+              "LPTIM1",
+              "CH1",
+              1
+            ],
+            [
+              "SAI1",
+              "FS_B",
+              13
+            ],
+            [
+              "TRACE",
+              "DEBUG_JTCK-SWCLK",
+              0
+            ]
+          ]
         },
         {
           "position": 16,
@@ -556,7 +1690,68 @@
             "PA15"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "SAI1",
+              "D2",
+              3
+            ],
+            [
+              "SPI1",
+              "NSS",
+              5
+            ],
+            [
+              "SPI3",
+              "NSS",
+              6
+            ],
+            [
+              "TIM2",
+              "CH1",
+              1
+            ],
+            [
+              "TIM2",
+              "ETR",
+              2
+            ],
+            [
+              "TRACE",
+              "DEBUG_JTDI",
+              0
+            ],
+            [
+              "TSC",
+              "G3_IO1",
+              9
+            ],
+            [
+              "UART4",
+              "DE",
+              8
+            ],
+            [
+              "UART4",
+              "RTS",
+              8
+            ],
+            [
+              "USART2",
+              "RX",
+              4
+            ],
+            [
+              "USART3",
+              "DE",
+              7
+            ],
+            [
+              "USART3",
+              "RTS",
+              7
+            ]
+          ]
         },
         {
           "position": 18,
@@ -596,7 +1791,38 @@
             "PD13"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C3",
+              "SDA",
+              4
+            ],
+            [
+              "I3C1",
+              "SDA",
+              3
+            ],
+            [
+              "LPTIM2",
+              "CH1",
+              14
+            ],
+            [
+              "LPTIM4",
+              "IN1",
+              13
+            ],
+            [
+              "TIM4",
+              "CH2",
+              2
+            ],
+            [
+              "TSC",
+              "G6_IO4",
+              9
+            ]
+          ]
         },
         {
           "position": 22,
@@ -646,7 +1872,23 @@
             "PD5"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "OCTOSPI1",
+              "IO5",
+              10
+            ],
+            [
+              "SPI2",
+              "RDY",
+              5
+            ],
+            [
+              "USART2",
+              "TX",
+              7
+            ]
+          ]
         },
         {
           "position": 27,
@@ -666,7 +1908,58 @@
             "PA0"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "HSP1",
+              "SNP0",
+              11
+            ],
+            [
+              "SAI1",
+              "AUDIOCLK",
+              13
+            ],
+            [
+              "SPI3",
+              "RDY",
+              6
+            ],
+            [
+              "TIM12",
+              "CH1",
+              2
+            ],
+            [
+              "TIM2",
+              "CH1",
+              1
+            ],
+            [
+              "TIM2",
+              "ETR",
+              14
+            ],
+            [
+              "TIM8",
+              "ETR",
+              3
+            ],
+            [
+              "UART4",
+              "TX",
+              8
+            ],
+            [
+              "USART2",
+              "CTS",
+              7
+            ],
+            [
+              "USART2",
+              "NSS",
+              7
+            ]
+          ]
         },
         {
           "position": 29,
@@ -686,7 +1979,73 @@
             "PA1"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "HSP1",
+              "SNP1",
+              11
+            ],
+            [
+              "I2C1",
+              "SMBA",
+              4
+            ],
+            [
+              "I2C2",
+              "SMBA",
+              3
+            ],
+            [
+              "I3C1",
+              "SDA",
+              6
+            ],
+            [
+              "LPTIM1",
+              "CH2",
+              0
+            ],
+            [
+              "OCTOSPI1",
+              "DQS",
+              10
+            ],
+            [
+              "SPI1",
+              "SCK",
+              5
+            ],
+            [
+              "TIM12",
+              "CH2",
+              2
+            ],
+            [
+              "TIM15",
+              "CH1N",
+              14
+            ],
+            [
+              "TIM2",
+              "CH2",
+              1
+            ],
+            [
+              "UART4",
+              "RX",
+              8
+            ],
+            [
+              "USART2",
+              "DE",
+              7
+            ],
+            [
+              "USART2",
+              "RTS",
+              7
+            ]
+          ]
         },
         {
           "position": 31,
@@ -706,7 +2065,43 @@
             "PA4"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "HSP1",
+              "SNP4",
+              11
+            ],
+            [
+              "LPTIM2",
+              "CH1",
+              14
+            ],
+            [
+              "OCTOSPI1",
+              "NCS",
+              3
+            ],
+            [
+              "SAI1",
+              "FS_B",
+              13
+            ],
+            [
+              "SPI1",
+              "NSS",
+              5
+            ],
+            [
+              "SPI3",
+              "NSS",
+              6
+            ],
+            [
+              "USART2",
+              "CK",
+              7
+            ]
+          ]
         },
         {
           "position": 33,
@@ -726,7 +2121,53 @@
             "PB0"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "COMP1",
+              "OUT",
+              12
+            ],
+            [
+              "LPTIM3",
+              "CH1",
+              4
+            ],
+            [
+              "OCTOSPI1",
+              "IO1",
+              10
+            ],
+            [
+              "SAI1",
+              "AUDIOCLK",
+              13
+            ],
+            [
+              "SPI1",
+              "NSS",
+              5
+            ],
+            [
+              "TIM1",
+              "CH2N",
+              1
+            ],
+            [
+              "TIM3",
+              "CH3",
+              2
+            ],
+            [
+              "TIM8",
+              "CH2N",
+              3
+            ],
+            [
+              "USART3",
+              "CK",
+              7
+            ]
+          ]
         },
         {
           "position": 35,
@@ -736,7 +2177,23 @@
             "PC2"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM1",
+              "IN2",
+              1
+            ],
+            [
+              "OCTOSPI1",
+              "IO5",
+              10
+            ],
+            [
+              "SPI2",
+              "MISO",
+              5
+            ]
+          ]
         },
         {
           "position": 36,
@@ -746,7 +2203,53 @@
             "PC1"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C3",
+              "SDA",
+              4
+            ],
+            [
+              "I3C1",
+              "SDA",
+              5
+            ],
+            [
+              "I3C2",
+              "SDA",
+              6
+            ],
+            [
+              "LPTIM1",
+              "CH1",
+              1
+            ],
+            [
+              "LPUART1",
+              "TX",
+              8
+            ],
+            [
+              "OCTOSPI1",
+              "IO4",
+              10
+            ],
+            [
+              "SAI1",
+              "SD_A",
+              13
+            ],
+            [
+              "SPI2",
+              "MOSI",
+              3
+            ],
+            [
+              "TRACE",
+              "DEBUG_TRACED0",
+              0
+            ]
+          ]
         },
         {
           "position": 37,
@@ -756,7 +2259,43 @@
             "PC3"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM1",
+              "ETR",
+              1
+            ],
+            [
+              "LPTIM2",
+              "ETR",
+              14
+            ],
+            [
+              "LPTIM3",
+              "CH1",
+              2
+            ],
+            [
+              "OCTOSPI1",
+              "IO6",
+              10
+            ],
+            [
+              "SAI1",
+              "D1",
+              3
+            ],
+            [
+              "SAI1",
+              "SD_A",
+              13
+            ],
+            [
+              "SPI2",
+              "MOSI",
+              5
+            ]
+          ]
         },
         {
           "position": 38,
@@ -766,7 +2305,48 @@
             "PC0"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C3",
+              "SCL",
+              4
+            ],
+            [
+              "I3C2",
+              "SCL",
+              6
+            ],
+            [
+              "LPTIM1",
+              "IN1",
+              1
+            ],
+            [
+              "LPTIM2",
+              "IN1",
+              14
+            ],
+            [
+              "LPUART1",
+              "RX",
+              8
+            ],
+            [
+              "OCTOSPI1",
+              "IO7",
+              3
+            ],
+            [
+              "SDMMC1",
+              "D5",
+              12
+            ],
+            [
+              "SPI2",
+              "RDY",
+              5
+            ]
+          ]
         }
       ]
     },
@@ -781,7 +2361,43 @@
             "PC9"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM3",
+              "CH2",
+              14
+            ],
+            [
+              "SDMMC1",
+              "D1",
+              12
+            ],
+            [
+              "TIM3",
+              "CH4",
+              2
+            ],
+            [
+              "TIM8",
+              "BKIN2",
+              1
+            ],
+            [
+              "TIM8",
+              "CH4",
+              3
+            ],
+            [
+              "TRACE",
+              "DEBUG_TRACED0",
+              0
+            ],
+            [
+              "TSC",
+              "G4_IO4",
+              9
+            ]
+          ]
         },
         {
           "position": 2,
@@ -791,7 +2407,38 @@
             "PC8"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM3",
+              "CH1",
+              14
+            ],
+            [
+              "PWR",
+              "CSTOP",
+              0
+            ],
+            [
+              "SDMMC1",
+              "D0",
+              12
+            ],
+            [
+              "TIM3",
+              "CH3",
+              2
+            ],
+            [
+              "TIM8",
+              "CH3",
+              3
+            ],
+            [
+              "TSC",
+              "G4_IO3",
+              9
+            ]
+          ]
         },
         {
           "position": 3,
@@ -801,7 +2448,73 @@
             "PB6"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "FDCAN2",
+              "TX",
+              11
+            ],
+            [
+              "I2C1",
+              "SCL",
+              4
+            ],
+            [
+              "I2C4",
+              "SCL",
+              12
+            ],
+            [
+              "I3C1",
+              "SCL",
+              5
+            ],
+            [
+              "I3C2",
+              "SCL",
+              6
+            ],
+            [
+              "LPTIM1",
+              "ETR",
+              1
+            ],
+            [
+              "OCTOSPI1",
+              "IO5",
+              10
+            ],
+            [
+              "SAI1",
+              "FS_B",
+              13
+            ],
+            [
+              "TIM16",
+              "CH1N",
+              14
+            ],
+            [
+              "TIM4",
+              "CH1",
+              2
+            ],
+            [
+              "TIM8",
+              "BKIN2",
+              3
+            ],
+            [
+              "TSC",
+              "G2_IO3",
+              9
+            ],
+            [
+              "USART1",
+              "TX",
+              7
+            ]
+          ]
         },
         {
           "position": 4,
@@ -811,7 +2524,18 @@
             "PD15"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM3",
+              "CH2",
+              14
+            ],
+            [
+              "TIM4",
+              "CH4",
+              2
+            ]
+          ]
         },
         {
           "position": 5,
@@ -821,7 +2545,68 @@
             "PB7"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C1",
+              "SDA",
+              4
+            ],
+            [
+              "I2C4",
+              "SDA",
+              12
+            ],
+            [
+              "I3C1",
+              "SDA",
+              5
+            ],
+            [
+              "I3C2",
+              "SDA",
+              6
+            ],
+            [
+              "LPTIM1",
+              "IN2",
+              1
+            ],
+            [
+              "OCTOSPI1",
+              "IO6",
+              10
+            ],
+            [
+              "TIM17",
+              "CH1N",
+              14
+            ],
+            [
+              "TIM4",
+              "CH2",
+              2
+            ],
+            [
+              "TIM8",
+              "BKIN",
+              3
+            ],
+            [
+              "TSC",
+              "G2_IO4",
+              9
+            ],
+            [
+              "UART4",
+              "CTS",
+              8
+            ],
+            [
+              "USART1",
+              "RX",
+              7
+            ]
+          ]
         },
         {
           "position": 6,
@@ -831,7 +2616,83 @@
             "PB4"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "ADF1",
+              "SDI0",
+              3
+            ],
+            [
+              "I2C3",
+              "SDA",
+              4
+            ],
+            [
+              "LPTIM1",
+              "CH2",
+              1
+            ],
+            [
+              "OCTOSPI1",
+              "IO4",
+              10
+            ],
+            [
+              "SAI1",
+              "MCLK_B",
+              13
+            ],
+            [
+              "SPI1",
+              "MISO",
+              5
+            ],
+            [
+              "SPI3",
+              "MISO",
+              6
+            ],
+            [
+              "TIM17",
+              "BKIN",
+              14
+            ],
+            [
+              "TIM3",
+              "CH1",
+              2
+            ],
+            [
+              "TRACE",
+              "DEBUG_NJTRST",
+              0
+            ],
+            [
+              "TSC",
+              "G2_IO1",
+              9
+            ],
+            [
+              "UART5",
+              "DE",
+              8
+            ],
+            [
+              "UART5",
+              "RTS",
+              8
+            ],
+            [
+              "USART1",
+              "CTS",
+              7
+            ],
+            [
+              "USART1",
+              "NSS",
+              7
+            ]
+          ]
         },
         {
           "position": 7,
@@ -869,7 +2730,48 @@
             "PB11"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "COMP2",
+              "OUT",
+              12
+            ],
+            [
+              "I2C2",
+              "SDA",
+              4
+            ],
+            [
+              "I2C4",
+              "SDA",
+              11
+            ],
+            [
+              "LPUART1",
+              "TX",
+              8
+            ],
+            [
+              "OCTOSPI1",
+              "NCS",
+              10
+            ],
+            [
+              "SPI2",
+              "RDY",
+              5
+            ],
+            [
+              "TIM2",
+              "CH4",
+              1
+            ],
+            [
+              "USART3",
+              "RX",
+              7
+            ]
+          ]
         },
         {
           "position": 11,
@@ -879,7 +2781,48 @@
             "PA5"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "HSP1",
+              "SNP5",
+              11
+            ],
+            [
+              "LPTIM2",
+              "ETR",
+              14
+            ],
+            [
+              "PWR",
+              "CSLEEP",
+              0
+            ],
+            [
+              "SPI1",
+              "SCK",
+              5
+            ],
+            [
+              "TIM2",
+              "CH1",
+              1
+            ],
+            [
+              "TIM2",
+              "ETR",
+              2
+            ],
+            [
+              "TIM8",
+              "CH1N",
+              3
+            ],
+            [
+              "USART3",
+              "RX",
+              7
+            ]
+          ]
         },
         {
           "position": 12,
@@ -889,7 +2832,43 @@
             "PA12"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "FDCAN1",
+              "TX",
+              9
+            ],
+            [
+              "SPI1",
+              "MOSI",
+              5
+            ],
+            [
+              "SPI4",
+              "MOSI",
+              6
+            ],
+            [
+              "TIM1",
+              "ETR",
+              1
+            ],
+            [
+              "TIM4",
+              "ETR",
+              2
+            ],
+            [
+              "USART1",
+              "DE",
+              7
+            ],
+            [
+              "USART1",
+              "RTS",
+              7
+            ]
+          ]
         },
         {
           "position": 13,
@@ -899,7 +2878,68 @@
             "PA6"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C2",
+              "SDA",
+              4
+            ],
+            [
+              "I3C1",
+              "SDA",
+              6
+            ],
+            [
+              "I3C2",
+              "SDA",
+              3
+            ],
+            [
+              "LPUART1",
+              "CTS",
+              8
+            ],
+            [
+              "OCTOSPI1",
+              "IO3",
+              10
+            ],
+            [
+              "SPI1",
+              "MISO",
+              5
+            ],
+            [
+              "TIM1",
+              "BKIN",
+              1
+            ],
+            [
+              "TIM16",
+              "CH1",
+              14
+            ],
+            [
+              "TIM3",
+              "CH1",
+              2
+            ],
+            [
+              "TIM8",
+              "BKIN",
+              13
+            ],
+            [
+              "USART3",
+              "CTS",
+              7
+            ],
+            [
+              "USART3",
+              "NSS",
+              7
+            ]
+          ]
         },
         {
           "position": 14,
@@ -909,7 +2949,43 @@
             "PA11"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "FDCAN1",
+              "RX",
+              9
+            ],
+            [
+              "SPI1",
+              "MISO",
+              5
+            ],
+            [
+              "SPI4",
+              "MISO",
+              6
+            ],
+            [
+              "TIM1",
+              "BKIN2",
+              2
+            ],
+            [
+              "TIM1",
+              "CH4",
+              1
+            ],
+            [
+              "USART1",
+              "CTS",
+              7
+            ],
+            [
+              "USART1",
+              "NSS",
+              7
+            ]
+          ]
         },
         {
           "position": 15,
@@ -919,7 +2995,63 @@
             "PA7"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C3",
+              "SCL",
+              4
+            ],
+            [
+              "I3C1",
+              "SCL",
+              6
+            ],
+            [
+              "LPTIM2",
+              "CH2",
+              13
+            ],
+            [
+              "OCTOSPI1",
+              "IO2",
+              10
+            ],
+            [
+              "PWR",
+              "CSTOP",
+              0
+            ],
+            [
+              "SPI1",
+              "MOSI",
+              5
+            ],
+            [
+              "TIM1",
+              "CH1N",
+              1
+            ],
+            [
+              "TIM17",
+              "CH1",
+              14
+            ],
+            [
+              "TIM3",
+              "CH2",
+              2
+            ],
+            [
+              "TIM8",
+              "CH1N",
+              3
+            ],
+            [
+              "USART3",
+              "TX",
+              7
+            ]
+          ]
         },
         {
           "position": 16,
@@ -929,7 +3061,28 @@
             "PE15"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "OCTOSPI1",
+              "IO3",
+              10
+            ],
+            [
+              "SPI1",
+              "MOSI",
+              5
+            ],
+            [
+              "TIM1",
+              "BKIN",
+              1
+            ],
+            [
+              "TIM1",
+              "CH4N",
+              3
+            ]
+          ]
         },
         {
           "position": 17,
@@ -939,7 +3092,18 @@
             "PD14"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM3",
+              "CH1",
+              14
+            ],
+            [
+              "TIM4",
+              "CH3",
+              2
+            ]
+          ]
         },
         {
           "position": 18,
@@ -949,7 +3113,43 @@
             "PA2"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "HSP1",
+              "SNP2",
+              11
+            ],
+            [
+              "LPUART1",
+              "TX",
+              8
+            ],
+            [
+              "OCTOSPI1",
+              "NCS",
+              10
+            ],
+            [
+              "SPI1",
+              "RDY",
+              5
+            ],
+            [
+              "TIM15",
+              "CH1",
+              14
+            ],
+            [
+              "TIM2",
+              "CH3",
+              1
+            ],
+            [
+              "USART2",
+              "TX",
+              7
+            ]
+          ]
         },
         {
           "position": 19,
@@ -959,7 +3159,38 @@
             "PC7"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM2",
+              "CH2",
+              14
+            ],
+            [
+              "SDMMC1",
+              "D123DIR",
+              8
+            ],
+            [
+              "SDMMC1",
+              "D7",
+              12
+            ],
+            [
+              "TIM3",
+              "CH2",
+              2
+            ],
+            [
+              "TIM8",
+              "CH2",
+              3
+            ],
+            [
+              "TSC",
+              "G4_IO2",
+              9
+            ]
+          ]
         },
         {
           "position": 20,
@@ -979,7 +3210,33 @@
             "PE11"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "OCTOSPI1",
+              "NCS",
+              10
+            ],
+            [
+              "SPI1",
+              "RDY",
+              5
+            ],
+            [
+              "SPI4",
+              "NSS",
+              6
+            ],
+            [
+              "TIM1",
+              "CH2",
+              1
+            ],
+            [
+              "TSC",
+              "G5_IO2",
+              9
+            ]
+          ]
         },
         {
           "position": 22,
@@ -989,7 +3246,43 @@
             "PB2"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C2",
+              "SCL",
+              3
+            ],
+            [
+              "I2C3",
+              "SMBA",
+              4
+            ],
+            [
+              "I3C1",
+              "SCL",
+              6
+            ],
+            [
+              "LPTIM1",
+              "CH1",
+              1
+            ],
+            [
+              "OCTOSPI1",
+              "DQS",
+              10
+            ],
+            [
+              "SPI1",
+              "RDY",
+              5
+            ],
+            [
+              "TIM8",
+              "CH4N",
+              13
+            ]
+          ]
         },
         {
           "position": 23,
@@ -999,7 +3292,58 @@
             "PA8"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM2",
+              "CH1",
+              14
+            ],
+            [
+              "MCO",
+              "RCC_MCO",
+              0
+            ],
+            [
+              "MCO2",
+              "RCC_MCO2",
+              11
+            ],
+            [
+              "SAI1",
+              "CK2",
+              3
+            ],
+            [
+              "SAI1",
+              "SCK_A",
+              13
+            ],
+            [
+              "SPI1",
+              "RDY",
+              5
+            ],
+            [
+              "SPI4",
+              "SCK",
+              6
+            ],
+            [
+              "SYS",
+              "DEBUG_TRACECLK",
+              12
+            ],
+            [
+              "TIM1",
+              "CH1",
+              1
+            ],
+            [
+              "USART1",
+              "CK",
+              7
+            ]
+          ]
         },
         {
           "position": 24,
@@ -1009,7 +3353,58 @@
             "PB1"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM2",
+              "IN1",
+              14
+            ],
+            [
+              "LPTIM3",
+              "CH2",
+              4
+            ],
+            [
+              "LPUART1",
+              "DE",
+              8
+            ],
+            [
+              "LPUART1",
+              "RTS",
+              8
+            ],
+            [
+              "OCTOSPI1",
+              "IO0",
+              10
+            ],
+            [
+              "TIM1",
+              "CH3N",
+              1
+            ],
+            [
+              "TIM3",
+              "CH4",
+              2
+            ],
+            [
+              "TIM8",
+              "CH3N",
+              3
+            ],
+            [
+              "USART3",
+              "DE",
+              7
+            ],
+            [
+              "USART3",
+              "RTS",
+              7
+            ]
+          ]
         },
         {
           "position": 25,
@@ -1019,7 +3414,73 @@
             "PB10"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "COMP1",
+              "OUT",
+              12
+            ],
+            [
+              "I2C2",
+              "SCL",
+              4
+            ],
+            [
+              "I2C4",
+              "SCL",
+              11
+            ],
+            [
+              "I3C1",
+              "SCL",
+              6
+            ],
+            [
+              "I3C2",
+              "SCL",
+              3
+            ],
+            [
+              "LPTIM3",
+              "CH1",
+              2
+            ],
+            [
+              "LPUART1",
+              "RX",
+              8
+            ],
+            [
+              "OCTOSPI1",
+              "CLK",
+              10
+            ],
+            [
+              "SAI1",
+              "SCK_A",
+              13
+            ],
+            [
+              "SPI2",
+              "SCK",
+              5
+            ],
+            [
+              "TIM2",
+              "CH3",
+              1
+            ],
+            [
+              "TSC",
+              "SYNC",
+              9
+            ],
+            [
+              "USART3",
+              "TX",
+              7
+            ]
+          ]
         },
         {
           "position": 26,
@@ -1029,7 +3490,48 @@
             "PB15"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM2",
+              "IN2",
+              2
+            ],
+            [
+              "RTC",
+              "REFIN",
+              0
+            ],
+            [
+              "SAI1",
+              "D3",
+              3
+            ],
+            [
+              "SPI2",
+              "MOSI",
+              5
+            ],
+            [
+              "TIM1",
+              "CH3N",
+              1
+            ],
+            [
+              "TIM15",
+              "CH2",
+              14
+            ],
+            [
+              "TIM8",
+              "CH3N",
+              13
+            ],
+            [
+              "TSC",
+              "G1_IO4",
+              9
+            ]
+          ]
         },
         {
           "position": 27,
@@ -1039,7 +3541,43 @@
             "PC6"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "OCTOSPI1",
+              "IO3",
+              10
+            ],
+            [
+              "PWR",
+              "CSLEEP",
+              0
+            ],
+            [
+              "SDMMC1",
+              "D0DIR",
+              8
+            ],
+            [
+              "SDMMC1",
+              "D6",
+              12
+            ],
+            [
+              "TIM3",
+              "CH1",
+              2
+            ],
+            [
+              "TIM8",
+              "CH1",
+              3
+            ],
+            [
+              "TSC",
+              "G4_IO1",
+              9
+            ]
+          ]
         },
         {
           "position": 28,
@@ -1049,7 +3587,58 @@
             "PB14"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C2",
+              "SDA",
+              4
+            ],
+            [
+              "I3C2",
+              "SDA",
+              6
+            ],
+            [
+              "LPTIM3",
+              "ETR",
+              2
+            ],
+            [
+              "SPI2",
+              "MISO",
+              5
+            ],
+            [
+              "TIM1",
+              "CH2N",
+              1
+            ],
+            [
+              "TIM15",
+              "CH1",
+              14
+            ],
+            [
+              "TIM8",
+              "CH2N",
+              3
+            ],
+            [
+              "TSC",
+              "G1_IO3",
+              9
+            ],
+            [
+              "USART3",
+              "DE",
+              7
+            ],
+            [
+              "USART3",
+              "RTS",
+              7
+            ]
+          ]
         },
         {
           "position": 29,
@@ -1069,7 +3658,68 @@
             "PB13"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "FDCAN2",
+              "TX",
+              11
+            ],
+            [
+              "I2C2",
+              "SCL",
+              4
+            ],
+            [
+              "I3C1",
+              "SCL",
+              3
+            ],
+            [
+              "I3C2",
+              "SCL",
+              6
+            ],
+            [
+              "LPTIM3",
+              "IN1",
+              2
+            ],
+            [
+              "LPUART1",
+              "CTS",
+              8
+            ],
+            [
+              "SPI2",
+              "SCK",
+              5
+            ],
+            [
+              "TIM1",
+              "CH1N",
+              1
+            ],
+            [
+              "TIM15",
+              "CH1N",
+              14
+            ],
+            [
+              "TSC",
+              "G1_IO2",
+              9
+            ],
+            [
+              "USART3",
+              "CTS",
+              7
+            ],
+            [
+              "USART3",
+              "NSS",
+              7
+            ]
+          ]
         },
         {
           "position": 31,
@@ -1099,7 +3749,33 @@
             "PE13"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "OCTOSPI1",
+              "IO1",
+              10
+            ],
+            [
+              "SPI1",
+              "SCK",
+              5
+            ],
+            [
+              "SPI4",
+              "MISO",
+              6
+            ],
+            [
+              "TIM1",
+              "CH3",
+              1
+            ],
+            [
+              "TSC",
+              "G5_IO4",
+              9
+            ]
+          ]
         },
         {
           "position": 34,
@@ -1109,7 +3785,48 @@
             "PA3"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "HSP1",
+              "SNP3",
+              11
+            ],
+            [
+              "LPUART1",
+              "RX",
+              8
+            ],
+            [
+              "OCTOSPI1",
+              "CLK",
+              10
+            ],
+            [
+              "SAI1",
+              "CK1",
+              3
+            ],
+            [
+              "SAI1",
+              "MCLK_A",
+              13
+            ],
+            [
+              "TIM15",
+              "CH2",
+              14
+            ],
+            [
+              "TIM2",
+              "CH4",
+              1
+            ],
+            [
+              "USART2",
+              "RX",
+              7
+            ]
+          ]
         },
         {
           "position": 35,
@@ -1119,7 +3836,13 @@
             "PD8"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "USART3",
+              "TX",
+              7
+            ]
+          ]
         },
         {
           "position": 36,
@@ -1129,7 +3852,48 @@
             "PD12"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C3",
+              "SCL",
+              4
+            ],
+            [
+              "I2C4",
+              "SDA",
+              5
+            ],
+            [
+              "I3C1",
+              "SCL",
+              3
+            ],
+            [
+              "LPTIM2",
+              "IN1",
+              14
+            ],
+            [
+              "TIM4",
+              "CH1",
+              2
+            ],
+            [
+              "TSC",
+              "G6_IO3",
+              9
+            ],
+            [
+              "USART3",
+              "DE",
+              7
+            ],
+            [
+              "USART3",
+              "RTS",
+              7
+            ]
+          ]
         },
         {
           "position": 37,
@@ -1139,7 +3903,23 @@
             "PD9"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM2",
+              "IN2",
+              2
+            ],
+            [
+              "LPTIM3",
+              "IN1",
+              14
+            ],
+            [
+              "USART3",
+              "RX",
+              7
+            ]
+          ]
         },
         {
           "position": 38,
@@ -1149,7 +3929,38 @@
             "PD11"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C3",
+              "SMBA",
+              4
+            ],
+            [
+              "I2C4",
+              "SCL",
+              5
+            ],
+            [
+              "LPTIM2",
+              "ETR",
+              14
+            ],
+            [
+              "TSC",
+              "G6_IO2",
+              9
+            ],
+            [
+              "USART3",
+              "CTS",
+              7
+            ],
+            [
+              "USART3",
+              "NSS",
+              7
+            ]
+          ]
         }
       ]
     },
@@ -1164,7 +3975,38 @@
             "PE2"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "SAI1",
+              "CK1",
+              3
+            ],
+            [
+              "SAI1",
+              "MCLK_A",
+              13
+            ],
+            [
+              "SPI4",
+              "SCK",
+              5
+            ],
+            [
+              "TIM3",
+              "ETR",
+              2
+            ],
+            [
+              "TRACE",
+              "DEBUG_TRACECLK",
+              0
+            ],
+            [
+              "TSC",
+              "G7_IO1",
+              9
+            ]
+          ]
         },
         {
           "position": 2,
@@ -1174,7 +4016,38 @@
             "PE3"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "OCTOSPI1",
+              "DQS",
+              3
+            ],
+            [
+              "SAI1",
+              "SD_B",
+              13
+            ],
+            [
+              "SPI4",
+              "RDY",
+              5
+            ],
+            [
+              "TIM3",
+              "CH1",
+              2
+            ],
+            [
+              "TRACE",
+              "DEBUG_TRACED0",
+              0
+            ],
+            [
+              "TSC",
+              "G7_IO2",
+              9
+            ]
+          ]
         },
         {
           "position": 3,
@@ -1184,7 +4057,38 @@
             "PE5"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "SAI1",
+              "CK2",
+              3
+            ],
+            [
+              "SAI1",
+              "SCK_A",
+              13
+            ],
+            [
+              "SPI4",
+              "MISO",
+              5
+            ],
+            [
+              "TIM3",
+              "CH3",
+              2
+            ],
+            [
+              "TRACE",
+              "DEBUG_TRACED2",
+              0
+            ],
+            [
+              "TSC",
+              "G7_IO4",
+              9
+            ]
+          ]
         },
         {
           "position": 4,
@@ -1194,7 +4098,33 @@
             "PE6"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "SAI1",
+              "D1",
+              3
+            ],
+            [
+              "SAI1",
+              "SD_A",
+              13
+            ],
+            [
+              "SPI4",
+              "MOSI",
+              5
+            ],
+            [
+              "TIM3",
+              "CH4",
+              2
+            ],
+            [
+              "TRACE",
+              "DEBUG_TRACED3",
+              0
+            ]
+          ]
         },
         {
           "position": 5,
@@ -1204,7 +4134,38 @@
             "PE4"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "SAI1",
+              "D2",
+              3
+            ],
+            [
+              "SAI1",
+              "FS_A",
+              13
+            ],
+            [
+              "SPI4",
+              "NSS",
+              5
+            ],
+            [
+              "TIM3",
+              "CH2",
+              2
+            ],
+            [
+              "TRACE",
+              "DEBUG_TRACED1",
+              0
+            ],
+            [
+              "TSC",
+              "G7_IO3",
+              9
+            ]
+          ]
         },
         {
           "position": 6,
@@ -1222,7 +4183,18 @@
             "PF2"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C2",
+              "SMBA",
+              4
+            ],
+            [
+              "LPTIM3",
+              "CH2",
+              2
+            ]
+          ]
         },
         {
           "position": 8,
@@ -1232,7 +4204,13 @@
             "PF0"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C2",
+              "SDA",
+              4
+            ]
+          ]
         },
         {
           "position": 9,
@@ -1250,7 +4228,13 @@
             "PF1"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C2",
+              "SCL",
+              4
+            ]
+          ]
         },
         {
           "position": 11,
@@ -1270,7 +4254,13 @@
             "PF4"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM3",
+              "ETR",
+              2
+            ]
+          ]
         },
         {
           "position": 13,
@@ -1280,7 +4270,13 @@
             "PF5"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM3",
+              "CH1",
+              2
+            ]
+          ]
         },
         {
           "position": 14,
@@ -1290,7 +4286,13 @@
             "PF3"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM3",
+              "IN1",
+              2
+            ]
+          ]
         },
         {
           "position": 15,
@@ -1300,7 +4302,23 @@
             "PF9"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "OCTOSPI1",
+              "IO1",
+              10
+            ],
+            [
+              "SAI1",
+              "FS_B",
+              13
+            ],
+            [
+              "TIM15",
+              "CH1",
+              14
+            ]
+          ]
         },
         {
           "position": 16,
@@ -1310,7 +4328,48 @@
             "PA9"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPUART1",
+              "TX",
+              8
+            ],
+            [
+              "MCO",
+              "RCC_MCO",
+              0
+            ],
+            [
+              "SAI1",
+              "FS_A",
+              13
+            ],
+            [
+              "SPI2",
+              "SCK",
+              3
+            ],
+            [
+              "SPI4",
+              "NSS",
+              6
+            ],
+            [
+              "TIM1",
+              "CH2",
+              1
+            ],
+            [
+              "TIM15",
+              "BKIN",
+              14
+            ],
+            [
+              "USART1",
+              "TX",
+              7
+            ]
+          ]
         },
         {
           "position": 17,
@@ -1328,7 +4387,58 @@
             "PA10"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "CRS",
+              "SYNC",
+              0
+            ],
+            [
+              "LPTIM2",
+              "IN2",
+              2
+            ],
+            [
+              "LPUART1",
+              "RX",
+              8
+            ],
+            [
+              "MCO2",
+              "RCC_MCO2",
+              11
+            ],
+            [
+              "SAI1",
+              "D1",
+              3
+            ],
+            [
+              "SAI1",
+              "SD_A",
+              13
+            ],
+            [
+              "SPI4",
+              "RDY",
+              6
+            ],
+            [
+              "TIM1",
+              "CH3",
+              1
+            ],
+            [
+              "TIM17",
+              "BKIN",
+              14
+            ],
+            [
+              "USART1",
+              "RX",
+              7
+            ]
+          ]
         },
         {
           "position": 19,
@@ -1338,7 +4448,28 @@
             "PD0"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "FDCAN1",
+              "RX",
+              9
+            ],
+            [
+              "HSP1",
+              "SNP2",
+              11
+            ],
+            [
+              "SPI2",
+              "NSS",
+              5
+            ],
+            [
+              "TIM8",
+              "CH4N",
+              3
+            ]
+          ]
         },
         {
           "position": 20,
@@ -1348,7 +4479,13 @@
             "PE1"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "TIM17",
+              "CH1",
+              14
+            ]
+          ]
         },
         {
           "position": 21,
@@ -1358,7 +4495,28 @@
             "PD4"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "OCTOSPI1",
+              "IO4",
+              10
+            ],
+            [
+              "SPI2",
+              "MOSI",
+              5
+            ],
+            [
+              "USART2",
+              "DE",
+              7
+            ],
+            [
+              "USART2",
+              "RTS",
+              7
+            ]
+          ]
         },
         {
           "position": 22,
@@ -1378,7 +4536,18 @@
             "PF13"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C4",
+              "SMBA",
+              5
+            ],
+            [
+              "LPTIM4",
+              "OUT",
+              13
+            ]
+          ]
         },
         {
           "position": 24,
@@ -1388,7 +4557,13 @@
             "PF12"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM4",
+              "ETR",
+              13
+            ]
+          ]
         },
         {
           "position": 25,
@@ -1398,7 +4573,13 @@
             "PG1"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "TSC",
+              "G8_IO4",
+              9
+            ]
+          ]
         },
         {
           "position": 26,
@@ -1408,7 +4589,13 @@
             "PG0"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "TSC",
+              "G8_IO3",
+              9
+            ]
+          ]
         },
         {
           "position": 27,
@@ -1418,7 +4605,33 @@
             "PD6"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "OCTOSPI1",
+              "IO6",
+              10
+            ],
+            [
+              "SAI1",
+              "D1",
+              3
+            ],
+            [
+              "SAI1",
+              "SD_A",
+              13
+            ],
+            [
+              "SPI3",
+              "MOSI",
+              5
+            ],
+            [
+              "USART2",
+              "RX",
+              7
+            ]
+          ]
         },
         {
           "position": 28,
@@ -1428,7 +4641,23 @@
             "PD7"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM4",
+              "OUT",
+              13
+            ],
+            [
+              "OCTOSPI1",
+              "IO7",
+              10
+            ],
+            [
+              "USART2",
+              "CK",
+              7
+            ]
+          ]
         },
         {
           "position": 29,
@@ -1438,7 +4667,68 @@
             "PB9"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "FDCAN1",
+              "TX",
+              9
+            ],
+            [
+              "I2C1",
+              "SDA",
+              4
+            ],
+            [
+              "I3C1",
+              "SDA",
+              7
+            ],
+            [
+              "I3C2",
+              "SDA",
+              6
+            ],
+            [
+              "IR",
+              "OUT",
+              1
+            ],
+            [
+              "SAI1",
+              "D2",
+              3
+            ],
+            [
+              "SAI1",
+              "FS_A",
+              13
+            ],
+            [
+              "SDMMC1",
+              "CDIR",
+              8
+            ],
+            [
+              "SDMMC1",
+              "D5",
+              12
+            ],
+            [
+              "SPI2",
+              "NSS",
+              5
+            ],
+            [
+              "TIM17",
+              "CH1",
+              14
+            ],
+            [
+              "TIM4",
+              "CH4",
+              2
+            ]
+          ]
         },
         {
           "position": 30,
@@ -1456,7 +4746,63 @@
             "PB8"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "FDCAN1",
+              "RX",
+              9
+            ],
+            [
+              "I2C1",
+              "SCL",
+              4
+            ],
+            [
+              "I3C1",
+              "SCL",
+              7
+            ],
+            [
+              "I3C2",
+              "SCL",
+              5
+            ],
+            [
+              "SAI1",
+              "CK1",
+              3
+            ],
+            [
+              "SAI1",
+              "MCLK_A",
+              13
+            ],
+            [
+              "SDMMC1",
+              "CKIN",
+              8
+            ],
+            [
+              "SDMMC1",
+              "D4",
+              12
+            ],
+            [
+              "SPI3",
+              "RDY",
+              6
+            ],
+            [
+              "TIM16",
+              "CH1",
+              14
+            ],
+            [
+              "TIM4",
+              "CH3",
+              2
+            ]
+          ]
         },
         {
           "position": 32,
@@ -1489,7 +4835,28 @@
             "PD3"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "SPI2",
+              "MISO",
+              5
+            ],
+            [
+              "SPI2",
+              "SCK",
+              3
+            ],
+            [
+              "USART2",
+              "CTS",
+              7
+            ],
+            [
+              "USART2",
+              "NSS",
+              7
+            ]
+          ]
         },
         {
           "position": 3,
@@ -1499,7 +4866,18 @@
             "PE0"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "TIM16",
+              "CH1",
+              14
+            ],
+            [
+              "TIM4",
+              "ETR",
+              2
+            ]
+          ]
         },
         {
           "position": 4,
@@ -1509,7 +4887,23 @@
             "PF8"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "FDCAN1",
+              "TX",
+              9
+            ],
+            [
+              "OCTOSPI1",
+              "IO0",
+              10
+            ],
+            [
+              "SAI1",
+              "SCK_B",
+              13
+            ]
+          ]
         },
         {
           "position": 5,
@@ -1519,7 +4913,18 @@
             "PF10"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "OCTOSPI1",
+              "CLK",
+              3
+            ],
+            [
+              "TIM15",
+              "CH2",
+              14
+            ]
+          ]
         },
         {
           "position": 6,
@@ -1529,7 +4934,33 @@
             "PD10"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C4",
+              "SMBA",
+              5
+            ],
+            [
+              "LPTIM2",
+              "CH2",
+              2
+            ],
+            [
+              "LPTIM3",
+              "ETR",
+              14
+            ],
+            [
+              "TSC",
+              "G6_IO1",
+              9
+            ],
+            [
+              "USART3",
+              "CK",
+              7
+            ]
+          ]
         },
         {
           "position": 7,
@@ -1539,7 +4970,33 @@
             "PE14"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "OCTOSPI1",
+              "IO2",
+              10
+            ],
+            [
+              "SPI1",
+              "MISO",
+              5
+            ],
+            [
+              "SPI4",
+              "MOSI",
+              6
+            ],
+            [
+              "TIM1",
+              "BKIN2",
+              2
+            ],
+            [
+              "TIM1",
+              "CH4",
+              1
+            ]
+          ]
         },
         {
           "position": 8,
@@ -1549,7 +5006,33 @@
             "PE12"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "OCTOSPI1",
+              "IO0",
+              10
+            ],
+            [
+              "SPI1",
+              "NSS",
+              5
+            ],
+            [
+              "SPI4",
+              "SCK",
+              6
+            ],
+            [
+              "TIM1",
+              "CH3N",
+              1
+            ],
+            [
+              "TSC",
+              "G5_IO3",
+              9
+            ]
+          ]
         },
         {
           "position": 9,
@@ -1559,7 +5042,38 @@
             "PE10"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "ADF1",
+              "SDI0",
+              3
+            ],
+            [
+              "OCTOSPI1",
+              "CLK",
+              10
+            ],
+            [
+              "SAI1",
+              "MCLK_B",
+              13
+            ],
+            [
+              "SPI4",
+              "RDY",
+              6
+            ],
+            [
+              "TIM1",
+              "CH2N",
+              1
+            ],
+            [
+              "TSC",
+              "G5_IO1",
+              9
+            ]
+          ]
         },
         {
           "position": 10,
@@ -1569,7 +5083,28 @@
             "PE9"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "ADF1",
+              "CCK0",
+              3
+            ],
+            [
+              "OCTOSPI1",
+              "NCLK",
+              10
+            ],
+            [
+              "SAI1",
+              "FS_B",
+              13
+            ],
+            [
+              "TIM1",
+              "CH1",
+              1
+            ]
+          ]
         },
         {
           "position": 11,
@@ -1579,7 +5114,18 @@
             "PE8"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "SAI1",
+              "SCK_B",
+              13
+            ],
+            [
+              "TIM1",
+              "CH1N",
+              1
+            ]
+          ]
         },
         {
           "position": 12,
@@ -1589,7 +5135,18 @@
             "PE7"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "SAI1",
+              "SD_B",
+              13
+            ],
+            [
+              "TIM1",
+              "ETR",
+              1
+            ]
+          ]
         },
         {
           "position": 13,
@@ -1599,7 +5156,18 @@
             "PF15"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C4",
+              "SDA",
+              5
+            ],
+            [
+              "TSC",
+              "G8_IO2",
+              9
+            ]
+          ]
         },
         {
           "position": 14,
@@ -1609,7 +5177,18 @@
             "PF14"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C4",
+              "SCL",
+              5
+            ],
+            [
+              "TSC",
+              "G8_IO1",
+              9
+            ]
+          ]
         },
         {
           "position": 15,
@@ -1619,7 +5198,18 @@
             "PF11"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM4",
+              "IN1",
+              13
+            ],
+            [
+              "OCTOSPI1",
+              "NCLK",
+              3
+            ]
+          ]
         },
         {
           "position": 16,
@@ -1639,7 +5229,33 @@
             "PG8"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C3",
+              "SDA",
+              4
+            ],
+            [
+              "I3C1",
+              "SDA",
+              5
+            ],
+            [
+              "LPUART1",
+              "RX",
+              8
+            ],
+            [
+              "OCTOSPI1",
+              "IO2",
+              10
+            ],
+            [
+              "SDMMC1",
+              "D6",
+              11
+            ]
+          ]
         },
         {
           "position": 18,
@@ -1649,7 +5265,43 @@
             "PG7"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C3",
+              "SCL",
+              4
+            ],
+            [
+              "I3C1",
+              "SCL",
+              5
+            ],
+            [
+              "LPUART1",
+              "TX",
+              8
+            ],
+            [
+              "OCTOSPI1",
+              "CLK",
+              10
+            ],
+            [
+              "SAI1",
+              "CK1",
+              3
+            ],
+            [
+              "SAI1",
+              "MCLK_A",
+              13
+            ],
+            [
+              "SDMMC1",
+              "D5",
+              11
+            ]
+          ]
         },
         {
           "position": 19,
@@ -1659,7 +5311,28 @@
             "PG5"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPUART1",
+              "CTS",
+              8
+            ],
+            [
+              "OCTOSPI1",
+              "IO1",
+              10
+            ],
+            [
+              "SDMMC1",
+              "D3",
+              11
+            ],
+            [
+              "SPI1",
+              "NSS",
+              5
+            ]
+          ]
         },
         {
           "position": 20,
@@ -1669,7 +5342,53 @@
             "PG6"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C3",
+              "SMBA",
+              4
+            ],
+            [
+              "LPUART1",
+              "DE",
+              8
+            ],
+            [
+              "LPUART1",
+              "RTS",
+              8
+            ],
+            [
+              "OCTOSPI1",
+              "DQS",
+              3
+            ],
+            [
+              "OCTOSPI1",
+              "IO5",
+              10
+            ],
+            [
+              "SDMMC1",
+              "D4",
+              11
+            ],
+            [
+              "SPI1",
+              "RDY",
+              5
+            ],
+            [
+              "USART1",
+              "CTS",
+              7
+            ],
+            [
+              "USART1",
+              "NSS",
+              7
+            ]
+          ]
         },
         {
           "position": 21,
@@ -1679,7 +5398,23 @@
             "PG3"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "OCTOSPI1",
+              "IO4",
+              10
+            ],
+            [
+              "SDMMC1",
+              "D1",
+              11
+            ],
+            [
+              "SPI1",
+              "MISO",
+              5
+            ]
+          ]
         },
         {
           "position": 22,
@@ -1689,7 +5424,23 @@
             "PG4"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "OCTOSPI1",
+              "IO0",
+              10
+            ],
+            [
+              "SDMMC1",
+              "D2",
+              11
+            ],
+            [
+              "SPI1",
+              "MOSI",
+              5
+            ]
+          ]
         },
         {
           "position": 23,
@@ -1699,7 +5450,23 @@
             "PG15"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C1",
+              "SMBA",
+              4
+            ],
+            [
+              "LPTIM1",
+              "CH1",
+              1
+            ],
+            [
+              "OCTOSPI1",
+              "DQS",
+              10
+            ]
+          ]
         },
         {
           "position": 24,
@@ -1709,7 +5476,28 @@
             "PG2"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "OCTOSPI1",
+              "IO3",
+              10
+            ],
+            [
+              "SDMMC1",
+              "D0",
+              11
+            ],
+            [
+              "SPI1",
+              "SCK",
+              5
+            ],
+            [
+              "USART1",
+              "CK",
+              7
+            ]
+          ]
         },
         {
           "position": 25,
@@ -1729,7 +5517,38 @@
             "PG9"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "OCTOSPI1",
+              "IO6",
+              10
+            ],
+            [
+              "SDMMC1",
+              "D0DIR",
+              8
+            ],
+            [
+              "SDMMC1",
+              "D7",
+              11
+            ],
+            [
+              "SPI3",
+              "SCK",
+              6
+            ],
+            [
+              "TIM15",
+              "CH1N",
+              14
+            ],
+            [
+              "USART1",
+              "TX",
+              7
+            ]
+          ]
         },
         {
           "position": 27,
@@ -1739,7 +5558,33 @@
             "PG13"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C1",
+              "SDA",
+              4
+            ],
+            [
+              "I3C2",
+              "SCL",
+              5
+            ],
+            [
+              "OCTOSPI1",
+              "CLK",
+              10
+            ],
+            [
+              "SPI3",
+              "RDY",
+              6
+            ],
+            [
+              "USART1",
+              "CK",
+              7
+            ]
+          ]
         },
         {
           "position": 28,
@@ -1757,7 +5602,28 @@
             "PG14"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C1",
+              "SCL",
+              4
+            ],
+            [
+              "I3C2",
+              "SDA",
+              5
+            ],
+            [
+              "LPTIM1",
+              "CH2",
+              1
+            ],
+            [
+              "OCTOSPI1",
+              "NCLK",
+              10
+            ]
+          ]
         },
         {
           "position": 30,
@@ -1767,7 +5633,43 @@
             "PG10"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM1",
+              "IN1",
+              1
+            ],
+            [
+              "OCTOSPI1",
+              "IO7",
+              10
+            ],
+            [
+              "SDMMC1",
+              "CK",
+              11
+            ],
+            [
+              "SDMMC1",
+              "D123DIR",
+              8
+            ],
+            [
+              "SPI3",
+              "MISO",
+              6
+            ],
+            [
+              "TIM15",
+              "CH1",
+              14
+            ],
+            [
+              "USART1",
+              "RX",
+              7
+            ]
+          ]
         },
         {
           "position": 31,
@@ -1785,7 +5687,38 @@
             "PG12"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM1",
+              "ETR",
+              1
+            ],
+            [
+              "OCTOSPI1",
+              "NCS",
+              10
+            ],
+            [
+              "SDMMC1",
+              "CDIR",
+              8
+            ],
+            [
+              "SPI3",
+              "NSS",
+              6
+            ],
+            [
+              "USART1",
+              "DE",
+              7
+            ],
+            [
+              "USART1",
+              "RTS",
+              7
+            ]
+          ]
         }
       ]
     }
@@ -1795,19 +5728,142 @@
       "pin": "PA10",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "CRS",
+          "SYNC",
+          0
+        ],
+        [
+          "LPTIM2",
+          "IN2",
+          2
+        ],
+        [
+          "LPUART1",
+          "RX",
+          8
+        ],
+        [
+          "MCO2",
+          "RCC_MCO2",
+          11
+        ],
+        [
+          "SAI1",
+          "D1",
+          3
+        ],
+        [
+          "SAI1",
+          "SD_A",
+          13
+        ],
+        [
+          "SPI4",
+          "RDY",
+          6
+        ],
+        [
+          "TIM1",
+          "CH3",
+          1
+        ],
+        [
+          "TIM17",
+          "BKIN",
+          14
+        ],
+        [
+          "USART1",
+          "RX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PA11",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FDCAN1",
+          "RX",
+          9
+        ],
+        [
+          "SPI1",
+          "MISO",
+          5
+        ],
+        [
+          "SPI4",
+          "MISO",
+          6
+        ],
+        [
+          "TIM1",
+          "BKIN2",
+          2
+        ],
+        [
+          "TIM1",
+          "CH4",
+          1
+        ],
+        [
+          "USART1",
+          "CTS",
+          7
+        ],
+        [
+          "USART1",
+          "NSS",
+          7
+        ]
+      ]
     },
     {
       "pin": "PA12",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FDCAN1",
+          "TX",
+          9
+        ],
+        [
+          "SPI1",
+          "MOSI",
+          5
+        ],
+        [
+          "SPI4",
+          "MOSI",
+          6
+        ],
+        [
+          "TIM1",
+          "ETR",
+          1
+        ],
+        [
+          "TIM4",
+          "ETR",
+          2
+        ],
+        [
+          "USART1",
+          "DE",
+          7
+        ],
+        [
+          "USART1",
+          "RTS",
+          7
+        ]
+      ]
     },
     {
       "pin": "PA13 (JTMS/SWDIO)",
@@ -1831,13 +5887,90 @@
       "pin": "PA4",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "HSP1",
+          "SNP4",
+          11
+        ],
+        [
+          "LPTIM2",
+          "CH1",
+          14
+        ],
+        [
+          "OCTOSPI1",
+          "NCS",
+          3
+        ],
+        [
+          "SAI1",
+          "FS_B",
+          13
+        ],
+        [
+          "SPI1",
+          "NSS",
+          5
+        ],
+        [
+          "SPI3",
+          "NSS",
+          6
+        ],
+        [
+          "USART2",
+          "CK",
+          7
+        ]
+      ]
     },
     {
       "pin": "PA9",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LPUART1",
+          "TX",
+          8
+        ],
+        [
+          "MCO",
+          "RCC_MCO",
+          0
+        ],
+        [
+          "SAI1",
+          "FS_A",
+          13
+        ],
+        [
+          "SPI2",
+          "SCK",
+          3
+        ],
+        [
+          "SPI4",
+          "NSS",
+          6
+        ],
+        [
+          "TIM1",
+          "CH2",
+          1
+        ],
+        [
+          "TIM15",
+          "BKIN",
+          14
+        ],
+        [
+          "USART1",
+          "TX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PB3 (JTDO/TRACESWO)",
@@ -1867,31 +6000,106 @@
       "pin": "PC2",
       "label": "VSENSE(ADC2_IN1)",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LPTIM1",
+          "IN2",
+          1
+        ],
+        [
+          "OCTOSPI1",
+          "IO5",
+          10
+        ],
+        [
+          "SPI2",
+          "MISO",
+          5
+        ]
+      ]
     },
     {
       "pin": "PD7",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LPTIM4",
+          "OUT",
+          13
+        ],
+        [
+          "OCTOSPI1",
+          "IO7",
+          10
+        ],
+        [
+          "USART2",
+          "CK",
+          7
+        ]
+      ]
     },
     {
       "pin": "PF12",
       "label": "VBUS_DET",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LPTIM4",
+          "ETR",
+          13
+        ]
+      ]
     },
     {
       "pin": "PF7",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FDCAN1",
+          "RX",
+          9
+        ],
+        [
+          "OCTOSPI1",
+          "IO2",
+          10
+        ],
+        [
+          "SAI1",
+          "MCLK_B",
+          13
+        ],
+        [
+          "TIM12",
+          "CH2",
+          2
+        ]
+      ]
     },
     {
       "pin": "PF8",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "FDCAN1",
+          "TX",
+          9
+        ],
+        [
+          "OCTOSPI1",
+          "IO0",
+          10
+        ],
+        [
+          "SAI1",
+          "SCK_B",
+          13
+        ]
+      ]
     },
     {
       "pin": "VP_ADC2_TempSens_Input",
@@ -1997,6 +6205,11 @@
       "source": "UM3599 STM32U3 Nucleo-144 board (MB2222)",
       "commit": "Rev 1 (Feb-2026)",
       "license": "(c) STMicroelectronics, no license stated; factual pin assignments only"
+    },
+    "af": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

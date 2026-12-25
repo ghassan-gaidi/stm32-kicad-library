@@ -2,7 +2,8 @@
 """Merge normalized sources into canonical boards/MCUs and conflicts.csv.
 
 Precedence (fixed by the plan):
-  ST open_pin_data > embassy AF > Arduino names > PlatformIO metadata > KiCad physical > curated vendor data
+  ST open_pin_data (pins, AF) > modm-devices (families absent from ST) >
+  Arduino names > PlatformIO metadata > KiCad physical > curated vendor data
 
 ST board documents come from .ioc files; PlatformIO supplies board metadata,
 Arduino supplies pin names for third-party cards, and piit79 KiCad supplies the
@@ -328,14 +329,10 @@ def apply_curated(doc, curated, arduino_pins, af_map):
         doc["licenses"]["physical"] = psrc["license"]
 
 
-def af_for_board(mcu_doc, embassy):
+def af_for_board(mcu_doc):
     if not mcu_doc:
-        return {}, None
-    chips = embassy["chips"]
-    for alias in mcu_doc["identity"]["part_aliases"]:
-        if alias in chips:
-            return chips[alias]["af"], alias
-    return {}, None
+        return {}
+    return mcu_doc.get("af") or {}
 
 
 def main():
@@ -343,7 +340,6 @@ def main():
     CANON_BOARDS.mkdir(parents=True, exist_ok=True)
 
     mcus, alias_map = load_canonical_mcus()
-    embassy = load_json(NORMALIZED / "embassy_af.json")
     platformio = load_json(NORMALIZED / "platformio.json")["boards"]
     arduino = load_json(NORMALIZED / "arduino.json")
     kicad = load_json(NORMALIZED / "kicad.json")
@@ -378,18 +374,14 @@ def main():
             doc["mcu"]["package"] = mcu_doc["identity"]["package"]
             doc["mcu"]["flash_bytes"] = mcu_doc["memory"]["flash_bytes"]
             doc["mcu"]["ram_bytes"] = mcu_doc["memory"]["ram_bytes"]
-            af, chip_name = af_for_board(mcu_doc, embassy)
+            af = af_for_board(mcu_doc)
             doc["provenance"]["mcu"] = {
                 "source": ST_SRC,
                 "commit": mcu_doc["provenance"]["identity"]["commit"],
                 "license": "BSD-3-Clause",
             }
             if af:
-                doc["provenance"]["af"] = {
-                    "source": "stm32-data-generated",
-                    "commit": embassy["commit"],
-                    "license": embassy["license"],
-                }
+                doc["provenance"]["af"] = dict(mcu_doc["provenance"]["af"])
             for pin in doc["used_pins"]:
                 pin["af"] = af.get(pin["pin"].split("-")[0], [])
 
@@ -445,13 +437,9 @@ def main():
 
         variant = arduino["variants"].get(pio.get("variant") or "", {})
         arduino_pins = variant.get("pins", {})
-        af, chip_name = af_for_board(mcu_doc, embassy)
+        af = af_for_board(mcu_doc)
         if af:
-            doc["provenance"]["af"] = {
-                "source": "stm32-data-generated",
-                "commit": embassy["commit"],
-                "license": embassy["license"],
-            }
+            doc["provenance"]["af"] = dict(mcu_doc["provenance"]["af"])
 
         key = kicad_match(pio["name"], pio["vendor"], kicad)
         if key:
@@ -524,25 +512,8 @@ def main():
         if doc["headers"]:
             continue
         mcu_doc = mcus.get(doc["mcu"]["part_number"])
-        af, _chip = af_for_board(mcu_doc, embassy) if mcu_doc else ({}, None)
+        af = af_for_board(mcu_doc)
         apply_curated(doc, curated, {}, af)
-
-    # ---- conflict: embassy memory vs ST ----------------------------------
-    for doc in boards.values():
-        if doc["identity"]["source"] != "ioc":
-            continue
-        mcu_doc = mcus.get(doc["mcu"]["part_number"])
-        if not mcu_doc:
-            continue
-        for alias in mcu_doc["identity"]["part_aliases"]:
-            chip = embassy["chips"].get(alias)
-            if not chip or not chip.get("flash_bytes") or not mcu_doc["memory"]["flash_bytes"]:
-                continue
-            if chip["flash_bytes"] != mcu_doc["memory"]["flash_bytes"]:
-                conflicts.append(
-                    (f"{doc['identity']['slug']}.mcu.flash_bytes", ST_SRC, mcu_doc["memory"]["flash_bytes"], "stm32-data-generated", chip["flash_bytes"], ST_SRC, f"embassy chip {alias}")
-                )
-            break
 
     # ---- conflict: Arduino upload size vs PlatformIO ---------------------
     arduino_by_name = {alnum(board.get("name") or ""): board for board in arduino["boards"].values()}
@@ -561,16 +532,8 @@ def main():
                 (f"{slugify(pio['name'])}.mcu.flash_bytes", ARDUINO_SRC, arduino_size, PIO_SRC, pio["flash_bytes"], PIO_SRC, "Arduino upload maximum vs PlatformIO maximum_size")
             )
 
-    # ---- attach AF to MCU documents and write them ------------------------
+    # ---- write MCU documents (AF already attached by the parsers) -------
     for part, doc in mcus.items():
-        af, chip_name = af_for_board(doc, embassy)
-        if af:
-            doc["af"] = af
-            doc["provenance"]["af"] = {
-                "source": "stm32-data-generated",
-                "commit": embassy["commit"],
-                "license": embassy["license"],
-            }
         write_json(CANON_MCUS / f"{part}.json", doc)
 
     # ---- write boards deterministically ----------------------------------
@@ -585,7 +548,11 @@ def main():
         for row in sorted(conflicts):
             writer.writerow(row)
 
-    union = load_json(NORMALIZED / "mcu_union.json")
+    modm = load_json(NORMALIZED / "modm.json")
+    union = set(modm["valid_devices"])
+    for doc in mcus.values():
+        union.add(doc["identity"]["part_number"])
+        union.update(doc["identity"]["part_aliases"])
     write_json(
         CANONICAL / "index.json",
         {
@@ -599,7 +566,7 @@ def main():
                 for kind in sorted({doc["identity"]["kind"] for doc in boards.values()})
             },
             "mcu_documents": len(mcus),
-            "mcu_union": union["union"],
+            "mcu_union": len(union),
             "conflicts": len(conflicts),
             "merged_variant_duplicates": removed,
         },
@@ -607,7 +574,7 @@ def main():
 
     print(
         f"merge: {len(boards)} boards ({removed} duplicate .ioc variants merged), "
-        f"{len(mcus)} MCU documents, {union['union']} MCU union, {len(conflicts)} conflicts"
+        f"{len(mcus)} MCU documents, {len(union)} MCU union, {len(conflicts)} conflicts"
     )
     return 0
 

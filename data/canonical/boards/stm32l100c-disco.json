@@ -29,14 +29,24 @@
       "kind": "button",
       "af": [
         [
-          "RTC",
-          "TAMP2",
+          "MCO",
+          "SYS_WKUP1",
+          0
+        ],
+        [
+          "TAMPER",
+          "RTC_TAMP2",
           0
         ],
         [
           "TIM2",
           "CH1",
           1
+        ],
+        [
+          "TIM_IC1",
+          "TIMX_IC1",
+          14
         ],
         [
           "USART2",
@@ -49,13 +59,35 @@
       "pin": "PA13",
       "label": "SWDIO",
       "kind": "debug",
-      "af": []
+      "af": [
+        [
+          "MCO",
+          "SYS_JTMS-SWDIO",
+          0
+        ],
+        [
+          "TIM_IC2",
+          "TIMX_IC2",
+          14
+        ]
+      ]
     },
     {
       "pin": "PA14",
       "label": "SWCLK",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "MCO",
+          "SYS_JTCK-SWCLK",
+          0
+        ],
+        [
+          "TIM_IC3",
+          "TIMX_IC3",
+          14
+        ]
+      ]
     },
     {
       "pin": "PB3",
@@ -68,13 +100,18 @@
           11
         ],
         [
+          "MCO",
+          "SYS_JTDO-TRACESWO",
+          0
+        ],
+        [
           "SPI1",
           "SCK",
           5
         ],
         [
           "SPI3",
-          "I2S_CK",
+          "I2S3_CK",
           6
         ],
         [
@@ -95,9 +132,14 @@
       "kind": "gpio",
       "af": [
         [
-          "RCC",
-          "OSC32_IN",
+          "MCO",
+          "RCC_OSC32_IN",
           0
+        ],
+        [
+          "TIM_IC3",
+          "TIMX_IC3",
+          14
         ]
       ]
     },
@@ -107,9 +149,14 @@
       "kind": "gpio",
       "af": [
         [
-          "RCC",
-          "OSC32_OUT",
+          "MCO",
+          "RCC_OSC32_OUT",
           0
+        ],
+        [
+          "TIM_IC4",
+          "TIMX_IC4",
+          14
         ]
       ]
     },
@@ -127,6 +174,11 @@
           "TIM3",
           "CH3",
           2
+        ],
+        [
+          "TIM_IC1",
+          "TIMX_IC1",
+          14
         ]
       ]
     },
@@ -144,6 +196,11 @@
           "TIM3",
           "CH4",
           2
+        ],
+        [
+          "TIM_IC2",
+          "TIMX_IC2",
+          14
         ]
       ]
     },
@@ -153,8 +210,8 @@
       "kind": "gpio",
       "af": [
         [
-          "RCC",
-          "OSC_IN",
+          "MCO",
+          "RCC_OSC_IN",
           0
         ]
       ]
@@ -165,8 +222,8 @@
       "kind": "gpio",
       "af": [
         [
-          "RCC",
-          "OSC_OUT",
+          "MCO",
+          "RCC_OSC_OUT",
           0
         ]
       ]
@@ -240,9 +297,9 @@
       "license": null
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

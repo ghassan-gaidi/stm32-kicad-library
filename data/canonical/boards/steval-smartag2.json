@@ -81,8 +81,8 @@
           4
         ],
         [
-          "OCTOSPIM",
-          "P1_DQS",
+          "OCTOSPIM_P1",
+          "DQS",
           10
         ],
         [
@@ -138,6 +138,11 @@
           11
         ],
         [
+          "OTG_FS",
+          "USB_OTG_FS_ID",
+          10
+        ],
+        [
           "SAI1",
           "D1",
           3
@@ -161,11 +166,6 @@
           "USART1",
           "RX",
           7
-        ],
-        [
-          "USB_OTG_FS",
-          "ID",
-          10
         ]
       ]
     },
@@ -185,19 +185,24 @@
           11
         ],
         [
+          "OTG_FS",
+          "USB_OTG_FS_DM",
+          10
+        ],
+        [
           "SPI1",
           "MISO",
           5
         ],
         [
           "TIM1",
-          "BKIN2",
-          12
-        ],
-        [
-          "TIM1",
           "CH4",
           1
+        ],
+        [
+          "TIM1_COMP1",
+          "TIM1_BKIN2",
+          12
         ],
         [
           "USART1",
@@ -208,11 +213,6 @@
           "USART1",
           "NSS",
           7
-        ],
-        [
-          "USB_OTG_FS",
-          "DM",
-          10
         ]
       ]
     },
@@ -230,6 +230,11 @@
           "LTDC",
           "VSYNC",
           11
+        ],
+        [
+          "OTG_FS",
+          "USB_OTG_FS_DP",
+          10
         ],
         [
           "SPI1",
@@ -250,11 +255,6 @@
           "USART1",
           "RTS",
           7
-        ],
-        [
-          "USB_OTG_FS",
-          "DP",
-          10
         ]
       ]
     },
@@ -287,8 +287,8 @@
           8
         ],
         [
-          "OCTOSPIM",
-          "P1_NCS",
+          "OCTOSPIM_P1",
+          "NCS",
           10
         ],
         [
@@ -329,8 +329,8 @@
           8
         ],
         [
-          "OCTOSPIM",
-          "P1_CLK",
+          "OCTOSPIM_P1",
+          "CLK",
           10
         ],
         [
@@ -381,8 +381,8 @@
           11
         ],
         [
-          "OCTOSPIM",
-          "P1_NCS",
+          "OCTOSPIM_P1",
+          "NCS",
           3
         ],
         [
@@ -455,8 +455,8 @@
           8
         ],
         [
-          "OCTOSPIM",
-          "P1_IO3",
+          "OCTOSPIM_P1",
+          "IO3",
           10
         ],
         [
@@ -465,14 +465,14 @@
           5
         ],
         [
-          "TIM1",
-          "BKIN",
-          12
-        ],
-        [
           "TIM16",
           "CH1",
           14
+        ],
+        [
+          "TIM1_COMP1",
+          "TIM1_BKIN",
+          12
         ],
         [
           "TIM3",
@@ -480,8 +480,8 @@
           2
         ],
         [
-          "TIM8",
-          "BKIN",
+          "TIM8_COMP1",
+          "TIM8_BKIN",
           13
         ],
         [
@@ -507,8 +507,8 @@
           4
         ],
         [
-          "OCTOSPIM",
-          "P1_IO2",
+          "OCTOSPIM_P1",
+          "IO2",
           10
         ],
         [
@@ -591,8 +591,8 @@
           11
         ],
         [
-          "OCTOSPIM",
-          "P1_IO1",
+          "OCTOSPIM_P1",
+          "IO1",
           10
         ],
         [
@@ -658,8 +658,8 @@
           11
         ],
         [
-          "OCTOSPIM",
-          "P1_IO0",
+          "OCTOSPIM_P1",
+          "IO0",
           10
         ],
         [
@@ -715,13 +715,13 @@
           8
         ],
         [
-          "OCTOSPIM",
-          "P1_CLK",
+          "OCTOSPIM_P1",
+          "CLK",
           10
         ],
         [
-          "OCTOSPIM",
-          "P1_IO3",
+          "OCTOSPIM_P1",
+          "IO3",
           6
         ],
         [
@@ -782,8 +782,8 @@
           11
         ],
         [
-          "OCTOSPIM",
-          "P1_NCS",
+          "OCTOSPIM_P1",
+          "NCS",
           10
         ],
         [
@@ -824,8 +824,8 @@
           8
         ],
         [
-          "OCTOSPIM",
-          "P1_NCLK",
+          "OCTOSPIM_P1",
+          "NCLK",
           10
         ],
         [
@@ -844,14 +844,14 @@
           5
         ],
         [
-          "TIM1",
-          "BKIN",
-          3
-        ],
-        [
           "TIM15",
           "BKIN",
           14
+        ],
+        [
+          "TIM1_COMP1",
+          "TIM1_BKIN",
+          3
         ],
         [
           "TSC",
@@ -886,8 +886,8 @@
           8
         ],
         [
-          "OCTOSPIM",
-          "P1_IO1",
+          "OCTOSPIM_P1",
+          "IO1",
           10
         ],
         [
@@ -943,8 +943,8 @@
           4
         ],
         [
-          "OCTOSPIM",
-          "P1_IO6",
+          "OCTOSPIM_P1",
+          "IO6",
           10
         ],
         [
@@ -1005,13 +1005,13 @@
           6
         ],
         [
-          "OCTOSPIM",
-          "P1_IO7",
+          "OCTOSPIM_P1",
+          "IO7",
           10
         ],
         [
-          "RTC",
-          "REFIN",
+          "RTC_50Hz",
+          "RTC_REFIN",
           0
         ],
         [
@@ -1072,8 +1072,8 @@
           1
         ],
         [
-          "OCTOSPIM",
-          "P1_DQS",
+          "OCTOSPIM_P1",
+          "DQS",
           10
         ]
       ]
@@ -1111,8 +1111,8 @@
           1
         ],
         [
-          "OCTOSPIM",
-          "P1_IO0",
+          "OCTOSPIM_P1",
+          "IO0",
           3
         ],
         [
@@ -1193,8 +1193,8 @@
           2
         ],
         [
-          "TIM8",
-          "BKIN2",
+          "TIM8_COMP2",
+          "TIM8_BKIN2",
           12
         ],
         [
@@ -1245,8 +1245,8 @@
           2
         ],
         [
-          "TIM8",
-          "BKIN",
+          "TIM8_COMP1",
+          "TIM8_BKIN",
           13
         ],
         [
@@ -1332,6 +1332,11 @@
           "I2C1",
           "SDA",
           4
+        ],
+        [
+          "IR",
+          "OUT",
+          1
         ],
         [
           "SAI1",
@@ -1459,9 +1464,9 @@
       "license": null
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

@@ -8,17 +8,17 @@
 
 | Position | Pin | Silkscreen | Arduino | Power | AF |
 |---|---|---|---|---|---|
-|  | PA0 | PUSH1_BUTTON |  |  |  |
-|  | PA1 | VCP_TX |  |  |  |
-|  | PA2 |  |  |  |  |
-|  | PA3 |  |  |  |  |
-|  | PA7 | PUSH2_BUTTON |  |  |  |
-|  | PB0 | PUSH3_BUTTON |  |  |  |
-|  | PB12 |  |  |  |  |
-|  | PB13 |  |  |  |  |
-|  | PB14 | VCP_RX |  |  |  |
-|  | PB15 | LED2 |  |  |  |
-|  | PB2 | LED3 |  |  |  |
-|  | PB7 | LED1 |  |  |  |
+|  | PA0 | PUSH1_BUTTON |  |  | I2C1:SCL:0;TIM2:CH3:4;USART1:CTS:1 |
+|  | PA1 | VCP_TX |  |  | I2C1:SDA:0;TIM16:BRK:2;TIM2:CH4:4;USART1:TX:1 |
+|  | PA2 |  |  |  | SPI3:I2S3_MCK:3;SWDIO:DEBUG_SWDIO:0;TIM16:CH1:2;TIM2:CH1:4;USART1:CK:1 |
+|  | PA3 |  |  |  | SPI3:I2S3_CK:3;SPI3:SCK:3;SWCLK:DEBUG_SWCLK:0;TIM16:CH1N:2;TIM2:CH2:4;USART1:DE:1;USART1:RTS:1 |
+|  | PA7 | PUSH2_BUTTON |  |  | LPUART1:DE:1;LPUART1:RTS:1;TIM2:CH2:4 |
+|  | PB0 | PUSH3_BUTTON |  |  | ANTENNA:MRSUBG_ANTENNA_SWITCH:4;LPUART1:DE:1;LPUART1:RTS:1;TIM16:CH1:2;USART1:RX:0 |
+|  | PB12 |  |  |  | LPUART1:CTS:1;SYS:RCC_LCO:2;TIM2:CH3:4;USART1:DE:0;USART1:RTS:0 |
+|  | PB13 |  |  |  | TIM2:CH4:4 |
+|  | PB14 | VCP_RX |  |  | I2C1:SMBA:0;MCO:RCC_MCO:3;TIM2:ETR:4;TX_SEQUENCE:MRSUBG_TX_SEQUENCE:2;USART1:RX:1 |
+|  | PB15 | LED2 |  |  | USART1:TX:1 |
+|  | PB2 | LED3 |  |  | RX:MRSUBG_RX_CLOCK:4;SWCLK:DEBUG_SWCLK:1;TIM16:BRK:2;USART1:DE:0;USART1:RTS:0 |
+|  | PB7 | LED1 |  |  | I2C1:SDA:0;LPUART1:RX:1;RF_ACTIVITY:RF_ACTIVITY:2;SPI3:I2S3_SD:3;SPI3:MOSI:3;TIM2:ETR:4 |
 |  | VP_PWR_VS_SECSignals |  |  |  |  |
 |  | VP_SYS_VS_Systick |  |  |  |  |

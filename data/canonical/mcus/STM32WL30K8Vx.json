@@ -21,7 +21,357 @@
       65536
     ]
   },
-  "af": {},
+  "af": {
+    "PA0": [
+      [
+        "TIM2",
+        "CH3",
+        4
+      ],
+      [
+        "USART1",
+        "CTS",
+        1
+      ]
+    ],
+    "PA1": [
+      [
+        "TIM16",
+        "BRK",
+        2
+      ],
+      [
+        "TIM2",
+        "CH4",
+        4
+      ],
+      [
+        "USART1",
+        "TX",
+        1
+      ]
+    ],
+    "PA10": [
+      [
+        "LPUART1",
+        "CTS",
+        1
+      ],
+      [
+        "TX",
+        "MRSUBG_TX_DATA",
+        4
+      ],
+      [
+        "TX",
+        "MRSUBG_TX_SEQUENCE",
+        2
+      ]
+    ],
+    "PA11": [
+      [
+        "MCO",
+        "RCC_MCO",
+        0
+      ],
+      [
+        "RX",
+        "MRSUBG_RX_SEQUENCE",
+        2
+      ],
+      [
+        "SPI3",
+        "MOSI",
+        3
+      ],
+      [
+        "TX",
+        "MRSUBG_TX_CLOCK",
+        4
+      ]
+    ],
+    "PA2": [
+      [
+        "SWDIO",
+        "DEBUG_SWDIO",
+        0
+      ],
+      [
+        "TIM16",
+        "CH1",
+        2
+      ],
+      [
+        "TIM2",
+        "CH1",
+        4
+      ],
+      [
+        "USART1",
+        "CK",
+        1
+      ]
+    ],
+    "PA3": [
+      [
+        "SPI3",
+        "SCK",
+        3
+      ],
+      [
+        "SWCLK",
+        "DEBUG_SWCLK",
+        0
+      ],
+      [
+        "TIM16",
+        "CH1N",
+        2
+      ],
+      [
+        "TIM2",
+        "CH2",
+        4
+      ],
+      [
+        "USART1",
+        "DE",
+        1
+      ],
+      [
+        "USART1",
+        "RTS",
+        1
+      ]
+    ],
+    "PA8": [
+      [
+        "RTC_OUT",
+        "RTC_TAMP1",
+        0
+      ],
+      [
+        "RTC_OUT",
+        "RTC_TS",
+        0
+      ],
+      [
+        "RX",
+        "MRSUBG_RX_SEQUENCE",
+        2
+      ],
+      [
+        "SPI3",
+        "MISO",
+        3
+      ],
+      [
+        "TIM2",
+        "CH3",
+        4
+      ],
+      [
+        "USART1",
+        "RX",
+        1
+      ]
+    ],
+    "PA9": [
+      [
+        "SPI3",
+        "NSS",
+        3
+      ],
+      [
+        "TIM2",
+        "CH4",
+        4
+      ],
+      [
+        "USART1",
+        "TX",
+        1
+      ]
+    ],
+    "PB0": [
+      [
+        "ANTENNA",
+        "MRSUBG_ANTENNA_SWITCH",
+        4
+      ],
+      [
+        "LPUART1",
+        "DE",
+        1
+      ],
+      [
+        "LPUART1",
+        "RTS",
+        1
+      ],
+      [
+        "SPI1",
+        "USART1_RX",
+        0
+      ],
+      [
+        "TIM16",
+        "CH1",
+        2
+      ]
+    ],
+    "PB1": [
+      [
+        "RX",
+        "MRSUBG_RX_DATA",
+        4
+      ],
+      [
+        "SPI1",
+        "USART1_CK",
+        0
+      ],
+      [
+        "SWDIO",
+        "DEBUG_SWDIO",
+        1
+      ],
+      [
+        "TIM16",
+        "CH1N",
+        2
+      ]
+    ],
+    "PB12": [
+      [
+        "LPUART1",
+        "CTS",
+        1
+      ],
+      [
+        "SPI1",
+        "USART1_DE",
+        0
+      ],
+      [
+        "SPI1",
+        "USART1_RTS",
+        0
+      ],
+      [
+        "SYS",
+        "RCC_LCO",
+        2
+      ],
+      [
+        "TIM2",
+        "CH3",
+        4
+      ]
+    ],
+    "PB13": [
+      [
+        "TIM2",
+        "CH4",
+        4
+      ]
+    ],
+    "PB14": [
+      [
+        "SYS",
+        "RCC_MCO",
+        3
+      ],
+      [
+        "TIM2",
+        "ETR",
+        4
+      ],
+      [
+        "TX",
+        "MRSUBG_TX_SEQUENCE",
+        2
+      ],
+      [
+        "USART1",
+        "RX",
+        1
+      ]
+    ],
+    "PB15": [
+      [
+        "USART1",
+        "TX",
+        1
+      ]
+    ],
+    "PB2": [
+      [
+        "RX",
+        "MRSUBG_RX_CLOCK",
+        4
+      ],
+      [
+        "SPI1",
+        "USART1_DE",
+        0
+      ],
+      [
+        "SPI1",
+        "USART1_RTS",
+        0
+      ],
+      [
+        "SWCLK",
+        "DEBUG_SWCLK",
+        1
+      ],
+      [
+        "TIM16",
+        "BRK",
+        2
+      ]
+    ],
+    "PB6": [
+      [
+        "LPUART1",
+        "TX",
+        1
+      ],
+      [
+        "SPI3",
+        "SCK",
+        3
+      ],
+      [
+        "TIM2",
+        "CH3",
+        4
+      ]
+    ],
+    "PB7": [
+      [
+        "LPUART1",
+        "RX",
+        1
+      ],
+      [
+        "RF",
+        "ACTIVITY",
+        2
+      ],
+      [
+        "SPI3",
+        "MOSI",
+        3
+      ],
+      [
+        "TIM2",
+        "ETR",
+        4
+      ]
+    ]
+  },
   "pins": [
     {
       "position": 1,
@@ -35,7 +385,7 @@
         },
         {
           "name": "DEBUG_SWDIO",
-          "af": null
+          "af": 0
         },
         {
           "name": "PWR_WKUP14",
@@ -43,15 +393,15 @@
         },
         {
           "name": "TIM16_CH1",
-          "af": null
+          "af": 2
         },
         {
           "name": "TIM2_CH1",
-          "af": null
+          "af": 4
         },
         {
           "name": "USART1_CK",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -71,7 +421,7 @@
         },
         {
           "name": "DEBUG_SWCLK",
-          "af": null
+          "af": 0
         },
         {
           "name": "PWR_WKUP15",
@@ -79,23 +429,23 @@
         },
         {
           "name": "SPI3_SCK",
-          "af": null
+          "af": 3
         },
         {
           "name": "TIM16_CH1N",
-          "af": null
+          "af": 2
         },
         {
           "name": "TIM2_CH2",
-          "af": null
+          "af": 4
         },
         {
           "name": "USART1_DE",
-          "af": null
+          "af": 1
         },
         {
           "name": "USART1_RTS",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -122,11 +472,11 @@
         },
         {
           "name": "TIM2_CH3",
-          "af": null
+          "af": 4
         },
         {
           "name": "USART1_CTS",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -142,11 +492,11 @@
       "signals": [
         {
           "name": "MRSUBG_RX_SEQUENCE",
-          "af": null
+          "af": 2
         },
         {
           "name": "MRSUBG_TX_CLOCK",
-          "af": null
+          "af": 4
         },
         {
           "name": "PWR_WKUP11",
@@ -154,11 +504,11 @@
         },
         {
           "name": "RCC_MCO",
-          "af": null
+          "af": 0
         },
         {
           "name": "SPI3_MOSI",
-          "af": null
+          "af": 3
         },
         {
           "name": "GPIO",
@@ -174,15 +524,15 @@
       "signals": [
         {
           "name": "LPUART1_CTS",
-          "af": null
+          "af": 1
         },
         {
           "name": "MRSUBG_TX_DATA",
-          "af": null
+          "af": 4
         },
         {
           "name": "MRSUBG_TX_SEQUENCE",
-          "af": null
+          "af": 2
         },
         {
           "name": "PWR_WKUP10",
@@ -210,15 +560,15 @@
         },
         {
           "name": "SPI3_NSS",
-          "af": null
+          "af": 3
         },
         {
           "name": "TIM2_CH4",
-          "af": null
+          "af": 4
         },
         {
           "name": "USART1_TX",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -234,7 +584,7 @@
       "signals": [
         {
           "name": "MRSUBG_RX_SEQUENCE",
-          "af": null
+          "af": 2
         },
         {
           "name": "PWR_WKUP8",
@@ -246,23 +596,23 @@
         },
         {
           "name": "RTC_TAMP1",
-          "af": null
+          "af": 0
         },
         {
           "name": "RTC_TS",
-          "af": null
+          "af": 0
         },
         {
           "name": "SPI3_MISO",
-          "af": null
+          "af": 3
         },
         {
           "name": "TIM2_CH3",
-          "af": null
+          "af": 4
         },
         {
           "name": "USART1_RX",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -278,7 +628,7 @@
       "signals": [
         {
           "name": "LPUART1_TX",
-          "af": null
+          "af": 1
         },
         {
           "name": "PWR_WKUP6",
@@ -286,11 +636,11 @@
         },
         {
           "name": "SPI3_SCK",
-          "af": null
+          "af": 3
         },
         {
           "name": "TIM2_CH3",
-          "af": null
+          "af": 4
         },
         {
           "name": "GPIO",
@@ -306,11 +656,11 @@
       "signals": [
         {
           "name": "LPUART1_CTS",
-          "af": null
+          "af": 1
         },
         {
           "name": "RCC_LCO",
-          "af": null
+          "af": 2
         },
         {
           "name": "RCC_OSC32_OUT",
@@ -318,15 +668,15 @@
         },
         {
           "name": "TIM2_CH3",
-          "af": null
+          "af": 4
         },
         {
           "name": "USART1_DE",
-          "af": null
+          "af": 0
         },
         {
           "name": "USART1_RTS",
-          "af": null
+          "af": 0
         },
         {
           "name": "GPIO",
@@ -346,7 +696,7 @@
         },
         {
           "name": "TIM2_CH4",
-          "af": null
+          "af": 4
         },
         {
           "name": "GPIO",
@@ -362,7 +712,7 @@
       "signals": [
         {
           "name": "MRSUBG_TX_SEQUENCE",
-          "af": null
+          "af": 2
         },
         {
           "name": "PWR_PVD_IN",
@@ -370,15 +720,15 @@
         },
         {
           "name": "RCC_MCO",
-          "af": null
+          "af": 3
         },
         {
           "name": "TIM2_ETR",
-          "af": null
+          "af": 4
         },
         {
           "name": "USART1_RX",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -394,7 +744,7 @@
       "signals": [
         {
           "name": "USART1_TX",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -480,15 +830,15 @@
         },
         {
           "name": "TIM16_BRK",
-          "af": null
+          "af": 2
         },
         {
           "name": "TIM2_CH4",
-          "af": null
+          "af": 4
         },
         {
           "name": "USART1_TX",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -504,7 +854,7 @@
       "signals": [
         {
           "name": "LPUART1_RX",
-          "af": null
+          "af": 1
         },
         {
           "name": "PWR_WKUP7",
@@ -512,15 +862,15 @@
         },
         {
           "name": "RF_ACTIVITY",
-          "af": null
+          "af": 2
         },
         {
           "name": "SPI3_MOSI",
-          "af": null
+          "af": 3
         },
         {
           "name": "TIM2_ETR",
-          "af": null
+          "af": 4
         },
         {
           "name": "GPIO",
@@ -582,15 +932,15 @@
         },
         {
           "name": "LPUART1_DE",
-          "af": null
+          "af": 1
         },
         {
           "name": "LPUART1_RTS",
-          "af": null
+          "af": 1
         },
         {
           "name": "MRSUBG_ANTENNA_SWITCH",
-          "af": null
+          "af": 4
         },
         {
           "name": "PWR_WKUP0",
@@ -598,11 +948,11 @@
         },
         {
           "name": "TIM16_CH1",
-          "af": null
+          "af": 2
         },
         {
           "name": "USART1_RX",
-          "af": null
+          "af": 0
         },
         {
           "name": "GPIO",
@@ -622,11 +972,11 @@
         },
         {
           "name": "DEBUG_SWDIO",
-          "af": null
+          "af": 1
         },
         {
           "name": "MRSUBG_RX_DATA",
-          "af": null
+          "af": 4
         },
         {
           "name": "PWR_WKUP1",
@@ -634,11 +984,11 @@
         },
         {
           "name": "TIM16_CH1N",
-          "af": null
+          "af": 2
         },
         {
           "name": "USART1_CK",
-          "af": null
+          "af": 0
         },
         {
           "name": "GPIO",
@@ -658,11 +1008,11 @@
         },
         {
           "name": "DEBUG_SWCLK",
-          "af": null
+          "af": 1
         },
         {
           "name": "MRSUBG_RX_CLOCK",
-          "af": null
+          "af": 4
         },
         {
           "name": "PWR_WKUP2",
@@ -670,15 +1020,15 @@
         },
         {
           "name": "TIM16_BRK",
-          "af": null
+          "af": 2
         },
         {
           "name": "USART1_DE",
-          "af": null
+          "af": 0
         },
         {
           "name": "USART1_RTS",
-          "af": null
+          "af": 0
         },
         {
           "name": "GPIO",
@@ -704,9 +1054,9 @@
       "license": "BSD-3-Clause"
     },
     "af": {
-      "source": null,
-      "commit": null,
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

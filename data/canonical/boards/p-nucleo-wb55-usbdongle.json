@@ -41,11 +41,6 @@
       "kind": "button",
       "af": [
         [
-          "CRS",
-          "SYNC",
-          10
-        ],
-        [
           "I2C1",
           "SDA",
           4
@@ -79,6 +74,11 @@
           "USART1",
           "RX",
           7
+        ],
+        [
+          "USB",
+          "CRS_SYNC",
+          10
         ]
       ]
     },
@@ -162,9 +162,19 @@
       "kind": "gpio",
       "af": [
         [
+          "IR",
+          "OUT",
+          8
+        ],
+        [
           "SAI1",
           "SD_B",
           13
+        ],
+        [
+          "TRACE",
+          "SYS_JTMS-SWDIO",
+          0
         ],
         [
           "USB",
@@ -197,6 +207,11 @@
           "SAI1",
           "FS_B",
           13
+        ],
+        [
+          "TRACE",
+          "SYS_JTCK-SWCLK",
+          0
         ]
       ]
     },
@@ -236,6 +251,11 @@
           "COMP1",
           "OUT",
           12
+        ],
+        [
+          "RF",
+          "TX_MOD_EXT_PA",
+          6
         ]
       ]
     },
@@ -285,6 +305,11 @@
           "TIM2",
           "CH2",
           1
+        ],
+        [
+          "TRACE",
+          "SYS_JTDO-SWO",
+          0
         ],
         [
           "USART1",
@@ -384,9 +409,9 @@
       "license": null
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

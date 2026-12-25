@@ -136,8 +136,8 @@
               9
             ],
             [
-              "COMP2",
-              "OUT",
+              "GPCOMP2",
+              "COMP2_OUT",
               8
             ],
             [
@@ -274,8 +274,8 @@
           "power": false,
           "af": [
             [
-              "COMP4",
-              "OUT",
+              "GPCOMP4",
+              "COMP4_OUT",
               8
             ],
             [
@@ -334,8 +334,8 @@
           "power": false,
           "af": [
             [
-              "RCC",
               "MCO",
+              "RCC_MCO",
               0
             ],
             [
@@ -460,6 +460,11 @@
               2
             ],
             [
+              "TRACE",
+              "SYS_NJTRST",
+              0
+            ],
+            [
               "TSC",
               "G5_IO2",
               3
@@ -528,8 +533,8 @@
           "power": false,
           "af": [
             [
-              "COMP2",
-              "OUT",
+              "GPCOMP2",
+              "COMP2_OUT",
               8
             ],
             [
@@ -840,6 +845,11 @@
               10
             ],
             [
+              "TRACE",
+              "SYS_JTDO-TRACESWO",
+              0
+            ],
+            [
               "TSC",
               "G5_IO1",
               3
@@ -861,9 +871,19 @@
       "kind": "debug",
       "af": [
         [
+          "IR",
+          "OUT",
+          5
+        ],
+        [
           "TIM16",
           "CH1N",
           1
+        ],
+        [
+          "TRACE",
+          "SYS_JTMS-SWDIO",
+          0
         ],
         [
           "TSC",
@@ -886,6 +906,11 @@
           "TIM1",
           "BKIN",
           6
+        ],
+        [
+          "TRACE",
+          "SYS_JTCK-SWCLK",
+          0
         ],
         [
           "TSC",
@@ -930,6 +955,11 @@
           1
         ],
         [
+          "TRACE",
+          "SYS_JTDI",
+          0
+        ],
+        [
           "TSC",
           "SYNC",
           3
@@ -947,8 +977,8 @@
       "kind": "gpio",
       "af": [
         [
-          "COMP2",
-          "OUT",
+          "GPCOMP2",
+          "COMP2_OUT",
           8
         ],
         [
@@ -1242,9 +1272,9 @@
       "license": "(c) STMicroelectronics, no license stated; factual pin assignments only"
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

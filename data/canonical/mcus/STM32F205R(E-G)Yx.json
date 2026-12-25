@@ -26,6 +26,11 @@
   "af": {
     "PA0": [
       [
+        "RTC_50Hz",
+        "SYS_WKUP",
+        0
+      ],
+      [
         "TIM2",
         "CH1",
         1
@@ -80,6 +85,11 @@
     ],
     "PA10": [
       [
+        "OTG_FS",
+        "USB_OTG_FS_ID",
+        10
+      ],
+      [
         "TIM1",
         "CH3",
         1
@@ -88,11 +98,6 @@
         "USART1",
         "RX",
         7
-      ],
-      [
-        "USB_OTG_FS",
-        "ID",
-        10
       ]
     ],
     "PA11": [
@@ -100,6 +105,11 @@
         "CAN1",
         "RX",
         9
+      ],
+      [
+        "OTG_FS",
+        "USB_OTG_FS_DM",
+        10
       ],
       [
         "TIM1",
@@ -110,11 +120,6 @@
         "USART1",
         "CTS",
         7
-      ],
-      [
-        "USB_OTG_FS",
-        "DM",
-        10
       ]
     ],
     "PA12": [
@@ -122,6 +127,11 @@
         "CAN1",
         "TX",
         9
+      ],
+      [
+        "OTG_FS",
+        "USB_OTG_FS_DP",
+        10
       ],
       [
         "TIM1",
@@ -132,11 +142,20 @@
         "USART1",
         "RTS",
         7
-      ],
+      ]
+    ],
+    "PA13": [
       [
-        "USB_OTG_FS",
-        "DP",
-        10
+        "SWJ",
+        "SYS_JTMS-SWDIO",
+        0
+      ]
+    ],
+    "PA14": [
+      [
+        "SWJ",
+        "SYS_JTCK-SWCLK",
+        0
       ]
     ],
     "PA15": [
@@ -147,13 +166,18 @@
       ],
       [
         "SPI3",
-        "I2S_WS",
+        "I2S3_WS",
         6
       ],
       [
         "SPI3",
         "NSS",
         6
+      ],
+      [
+        "SWJ",
+        "SYS_JTDI",
+        0
       ],
       [
         "TIM2",
@@ -190,6 +214,11 @@
     ],
     "PA3": [
       [
+        "OTG_HS",
+        "USB_OTG_HS_ULPI_D0",
+        10
+      ],
+      [
         "TIM2",
         "CH4",
         1
@@ -208,14 +237,14 @@
         "USART2",
         "RX",
         7
-      ],
-      [
-        "USB_OTG_HS",
-        "ULPI_D0",
-        10
       ]
     ],
     "PA4": [
+      [
+        "OTG_HS_FS",
+        "USB_OTG_HS_SOF",
+        12
+      ],
       [
         "SPI1",
         "NSS",
@@ -223,7 +252,7 @@
       ],
       [
         "SPI3",
-        "I2S_WS",
+        "I2S3_WS",
         6
       ],
       [
@@ -235,14 +264,14 @@
         "USART2",
         "CK",
         7
-      ],
-      [
-        "USB_OTG_HS",
-        "SOF",
-        12
       ]
     ],
     "PA5": [
+      [
+        "OTG_HS",
+        "USB_OTG_HS_ULPI_CK",
+        10
+      ],
       [
         "SPI1",
         "SCK",
@@ -262,11 +291,6 @@
         "TIM8",
         "CH1N",
         3
-      ],
-      [
-        "USB_OTG_HS",
-        "ULPI_CK",
-        10
       ]
     ],
     "PA6": [
@@ -330,9 +354,14 @@
         4
       ],
       [
-        "RCC",
-        "MCO_1",
+        "MCO",
+        "RCC_MCO_1",
         0
+      ],
+      [
+        "OTG_FS",
+        "USB_OTG_FS_SOF",
+        10
       ],
       [
         "TIM1",
@@ -343,11 +372,6 @@
         "USART1",
         "CK",
         7
-      ],
-      [
-        "USB_OTG_FS",
-        "SOF",
-        10
       ]
     ],
     "PA9": [
@@ -369,6 +393,11 @@
     ],
     "PB0": [
       [
+        "OTG_HS",
+        "USB_OTG_HS_ULPI_D1",
+        10
+      ],
+      [
         "TIM1",
         "CH2N",
         1
@@ -382,14 +411,14 @@
         "TIM8",
         "CH2N",
         3
-      ],
-      [
-        "USB_OTG_HS",
-        "ULPI_D1",
-        10
       ]
     ],
     "PB1": [
+      [
+        "OTG_HS",
+        "USB_OTG_HS_ULPI_D2",
+        10
+      ],
       [
         "TIM1",
         "CH3N",
@@ -404,11 +433,6 @@
         "TIM8",
         "CH3N",
         3
-      ],
-      [
-        "USB_OTG_HS",
-        "ULPI_D2",
-        10
       ]
     ],
     "PB10": [
@@ -418,8 +442,13 @@
         4
       ],
       [
+        "OTG_HS",
+        "USB_OTG_HS_ULPI_D3",
+        10
+      ],
+      [
         "SPI2",
-        "I2S_SCK",
+        "I2S2_SCK",
         5
       ],
       [
@@ -436,11 +465,6 @@
         "USART3",
         "TX",
         7
-      ],
-      [
-        "USB_OTG_HS",
-        "ULPI_D3",
-        10
       ]
     ],
     "PB11": [
@@ -448,6 +472,11 @@
         "I2C2",
         "SDA",
         4
+      ],
+      [
+        "OTG_HS",
+        "USB_OTG_HS_ULPI_D4",
+        10
       ],
       [
         "TIM2",
@@ -458,11 +487,6 @@
         "USART3",
         "RX",
         7
-      ],
-      [
-        "USB_OTG_HS",
-        "ULPI_D4",
-        10
       ]
     ],
     "PB12": [
@@ -477,8 +501,18 @@
         4
       ],
       [
+        "OTG_HS",
+        "USB_OTG_HS_ULPI_D5",
+        10
+      ],
+      [
+        "OTG_HS_FS",
+        "USB_OTG_HS_ID",
+        12
+      ],
+      [
         "SPI2",
-        "I2S_WS",
+        "I2S2_WS",
         5
       ],
       [
@@ -495,16 +529,6 @@
         "USART3",
         "CK",
         7
-      ],
-      [
-        "USB_OTG_HS",
-        "ID",
-        12
-      ],
-      [
-        "USB_OTG_HS",
-        "ULPI_D5",
-        10
       ]
     ],
     "PB13": [
@@ -514,8 +538,18 @@
         9
       ],
       [
+        "OTG_HS",
+        "USB_OTG_HS_ULPI_D6",
+        10
+      ],
+      [
+        "OTG_HS_FS",
+        "USB_OTG_HS_VBUS",
+        12
+      ],
+      [
         "SPI2",
-        "I2S_SCK",
+        "I2S2_SCK",
         5
       ],
       [
@@ -532,19 +566,14 @@
         "USART3",
         "CTS",
         7
-      ],
-      [
-        "USB_OTG_HS",
-        "ULPI_D6",
-        10
-      ],
-      [
-        "USB_OTG_HS",
-        "VBUS",
-        12
       ]
     ],
     "PB14": [
+      [
+        "OTG_HS_FS",
+        "USB_OTG_HS_DM",
+        12
+      ],
       [
         "SPI2",
         "MISO",
@@ -569,22 +598,22 @@
         "USART3",
         "RTS",
         7
-      ],
-      [
-        "USB_OTG_HS",
-        "DM",
-        12
       ]
     ],
     "PB15": [
       [
-        "RTC",
-        "REFIN",
+        "OTG_HS_FS",
+        "USB_OTG_HS_DP",
+        12
+      ],
+      [
+        "RTC_50Hz",
+        "RTC_REFIN",
         0
       ],
       [
         "SPI2",
-        "I2S_SD",
+        "I2S2_SD",
         5
       ],
       [
@@ -606,11 +635,6 @@
         "TIM8",
         "CH3N",
         3
-      ],
-      [
-        "USB_OTG_HS",
-        "DP",
-        12
       ]
     ],
     "PB3": [
@@ -621,13 +645,18 @@
       ],
       [
         "SPI3",
-        "I2S_SCK",
+        "I2S3_SCK",
         6
       ],
       [
         "SPI3",
         "SCK",
         6
+      ],
+      [
+        "SWJ",
+        "SYS_JTDO-SWO",
+        0
       ],
       [
         "TIM2",
@@ -647,6 +676,11 @@
         6
       ],
       [
+        "SWJ",
+        "SYS_JTRST",
+        0
+      ],
+      [
         "TIM3",
         "CH1",
         2
@@ -664,13 +698,18 @@
         4
       ],
       [
+        "OTG_HS",
+        "USB_OTG_HS_ULPI_D7",
+        10
+      ],
+      [
         "SPI1",
         "MOSI",
         5
       ],
       [
         "SPI3",
-        "I2S_SD",
+        "I2S3_SD",
         6
       ],
       [
@@ -682,11 +721,6 @@
         "TIM3",
         "CH2",
         2
-      ],
-      [
-        "USB_OTG_HS",
-        "ULPI_D7",
-        10
       ]
     ],
     "PB6": [
@@ -773,7 +807,7 @@
       ],
       [
         "SPI2",
-        "I2S_WS",
+        "I2S2_WS",
         5
       ],
       [
@@ -794,8 +828,8 @@
     ],
     "PC0": [
       [
-        "USB_OTG_HS",
-        "ULPI_STP",
+        "OTG_HS",
+        "USB_OTG_HS_ULPI_STP",
         10
       ]
     ],
@@ -807,7 +841,7 @@
       ],
       [
         "SPI3",
-        "I2S_SCK",
+        "I2S3_SCK",
         6
       ],
       [
@@ -856,7 +890,7 @@
       ],
       [
         "SPI3",
-        "I2S_SD",
+        "I2S3_SD",
         6
       ],
       [
@@ -877,52 +911,52 @@
     ],
     "PC13": [
       [
-        "RTC",
-        "AF1",
+        "RTC_50Hz",
+        "RTC_AF1",
         0
       ]
     ],
     "PC14": [
       [
-        "RCC",
-        "OSC32_IN",
+        "RTC_50Hz",
+        "RCC_OSC32_IN",
         0
       ]
     ],
     "PC15": [
       [
-        "RCC",
-        "OSC32_OUT",
+        "RTC_50Hz",
+        "RCC_OSC32_OUT",
         0
       ]
     ],
     "PC2": [
       [
+        "OTG_HS",
+        "USB_OTG_HS_ULPI_DIR",
+        10
+      ],
+      [
         "SPI2",
         "MISO",
         5
-      ],
-      [
-        "USB_OTG_HS",
-        "ULPI_DIR",
-        10
       ]
     ],
     "PC3": [
       [
+        "OTG_HS",
+        "USB_OTG_HS_ULPI_NXT",
+        10
+      ],
+      [
         "SPI2",
-        "I2S_SD",
+        "I2S2_SD",
         5
       ],
       [
         "SPI2",
         "MOSI",
         5
-      ],
-      [
-        "USB_OTG_HS",
-        "ULPI_NXT",
-        10
       ]
     ],
     "PC6": [
@@ -933,7 +967,7 @@
       ],
       [
         "SPI2",
-        "I2S_MCK",
+        "I2S2_MCK",
         5
       ],
       [
@@ -960,7 +994,7 @@
       ],
       [
         "SPI3",
-        "I2S_MCK",
+        "I2S3_MCK",
         6
       ],
       [
@@ -1008,14 +1042,19 @@
         4
       ],
       [
-        "RCC",
-        "MCO_2",
+        "MCO",
+        "RCC_MCO_2",
         0
       ],
       [
         "SDIO",
         "D1",
         12
+      ],
+      [
+        "SPI1",
+        "I2S_CKIN",
+        5
       ],
       [
         "TIM3",
@@ -1047,15 +1086,15 @@
     ],
     "PH0": [
       [
-        "RCC",
-        "OSC_IN",
+        "RTC_50Hz",
+        "RCC_OSC_IN",
         0
       ]
     ],
     "PH1": [
       [
-        "RCC",
-        "OSC_OUT",
+        "RTC_50Hz",
+        "RCC_OSC_OUT",
         0
       ]
     ]
@@ -1069,7 +1108,7 @@
       "signals": [
         {
           "name": "SYS_JTCK-SWCLK",
-          "af": null
+          "af": 0
         },
         {
           "name": "GPIO",
@@ -1097,27 +1136,27 @@
         },
         {
           "name": "I2S3_WS",
-          "af": null
+          "af": 6
         },
         {
           "name": "SPI1_NSS",
-          "af": null
+          "af": 5
         },
         {
           "name": "SPI3_NSS",
-          "af": null
+          "af": 6
         },
         {
           "name": "SYS_JTDI",
-          "af": null
+          "af": 0
         },
         {
           "name": "TIM2_CH1",
-          "af": null
+          "af": 1
         },
         {
           "name": "TIM2_ETR",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -1133,23 +1172,23 @@
       "signals": [
         {
           "name": "I2S3_SD",
-          "af": null
+          "af": 6
         },
         {
           "name": "SDIO_CK",
-          "af": null
+          "af": 12
         },
         {
           "name": "SPI3_MOSI",
-          "af": null
+          "af": 6
         },
         {
           "name": "UART5_TX",
-          "af": null
+          "af": 8
         },
         {
           "name": "USART3_CK",
-          "af": null
+          "af": 7
         },
         {
           "name": "GPIO",
@@ -1165,23 +1204,23 @@
       "signals": [
         {
           "name": "I2S3_SCK",
-          "af": null
+          "af": 6
         },
         {
           "name": "SPI1_SCK",
-          "af": null
+          "af": 5
         },
         {
           "name": "SPI3_SCK",
-          "af": null
+          "af": 6
         },
         {
           "name": "SYS_JTDO-SWO",
-          "af": null
+          "af": 0
         },
         {
           "name": "TIM2_CH2",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -1197,31 +1236,31 @@
       "signals": [
         {
           "name": "CAN2_RX",
-          "af": null
+          "af": 9
         },
         {
           "name": "I2C1_SMBA",
-          "af": null
+          "af": 4
         },
         {
           "name": "I2S3_SD",
-          "af": null
+          "af": 6
         },
         {
           "name": "SPI1_MOSI",
-          "af": null
+          "af": 5
         },
         {
           "name": "SPI3_MOSI",
-          "af": null
+          "af": 6
         },
         {
           "name": "TIM3_CH2",
-          "af": null
+          "af": 2
         },
         {
           "name": "USB_OTG_HS_ULPI_D7",
-          "af": null
+          "af": 10
         },
         {
           "name": "GPIO",
@@ -1237,15 +1276,15 @@
       "signals": [
         {
           "name": "I2C1_SDA",
-          "af": null
+          "af": 4
         },
         {
           "name": "TIM4_CH2",
-          "af": null
+          "af": 2
         },
         {
           "name": "USART1_RX",
-          "af": null
+          "af": 7
         },
         {
           "name": "GPIO",
@@ -1261,7 +1300,7 @@
       "signals": [
         {
           "name": "CAN1_TX",
-          "af": null
+          "af": 9
         },
         {
           "name": "DAC_EXTI9",
@@ -1269,27 +1308,27 @@
         },
         {
           "name": "I2C1_SDA",
-          "af": null
+          "af": 4
         },
         {
           "name": "I2S2_WS",
-          "af": null
+          "af": 5
         },
         {
           "name": "SDIO_D5",
-          "af": null
+          "af": 12
         },
         {
           "name": "SPI2_NSS",
-          "af": null
+          "af": 5
         },
         {
           "name": "TIM11_CH1",
-          "af": null
+          "af": 3
         },
         {
           "name": "TIM4_CH4",
-          "af": null
+          "af": 2
         },
         {
           "name": "GPIO",
@@ -1326,7 +1365,7 @@
       "signals": [
         {
           "name": "SYS_JTMS-SWDIO",
-          "af": null
+          "af": 0
         },
         {
           "name": "GPIO",
@@ -1342,23 +1381,23 @@
       "signals": [
         {
           "name": "I2S3_SCK",
-          "af": null
+          "af": 6
         },
         {
           "name": "SDIO_D2",
-          "af": null
+          "af": 12
         },
         {
           "name": "SPI3_SCK",
-          "af": null
+          "af": 6
         },
         {
           "name": "UART4_TX",
-          "af": null
+          "af": 8
         },
         {
           "name": "USART3_TX",
-          "af": null
+          "af": 7
         },
         {
           "name": "GPIO",
@@ -1374,19 +1413,19 @@
       "signals": [
         {
           "name": "SPI1_MISO",
-          "af": null
+          "af": 5
         },
         {
           "name": "SPI3_MISO",
-          "af": null
+          "af": 6
         },
         {
           "name": "SYS_JTRST",
-          "af": null
+          "af": 0
         },
         {
           "name": "TIM3_CH1",
-          "af": null
+          "af": 2
         },
         {
           "name": "GPIO",
@@ -1402,19 +1441,19 @@
       "signals": [
         {
           "name": "CAN2_TX",
-          "af": null
+          "af": 9
         },
         {
           "name": "I2C1_SCL",
-          "af": null
+          "af": 4
         },
         {
           "name": "TIM4_CH1",
-          "af": null
+          "af": 2
         },
         {
           "name": "USART1_TX",
-          "af": null
+          "af": 7
         },
         {
           "name": "GPIO",
@@ -1437,23 +1476,23 @@
       "signals": [
         {
           "name": "CAN1_RX",
-          "af": null
+          "af": 9
         },
         {
           "name": "I2C1_SCL",
-          "af": null
+          "af": 4
         },
         {
           "name": "SDIO_D4",
-          "af": null
+          "af": 12
         },
         {
           "name": "TIM10_CH1",
-          "af": null
+          "af": 3
         },
         {
           "name": "TIM4_CH3",
-          "af": null
+          "af": 2
         },
         {
           "name": "GPIO",
@@ -1469,7 +1508,7 @@
       "signals": [
         {
           "name": "RTC_AF1",
-          "af": null
+          "af": 0
         },
         {
           "name": "GPIO",
@@ -1485,7 +1524,7 @@
       "signals": [
         {
           "name": "RCC_OSC32_IN",
-          "af": null
+          "af": 0
         },
         {
           "name": "GPIO",
@@ -1501,19 +1540,19 @@
       "signals": [
         {
           "name": "CAN1_TX",
-          "af": null
+          "af": 9
         },
         {
           "name": "TIM1_ETR",
-          "af": null
+          "af": 1
         },
         {
           "name": "USART1_RTS",
-          "af": null
+          "af": 7
         },
         {
           "name": "USB_OTG_FS_DP",
-          "af": null
+          "af": 10
         },
         {
           "name": "GPIO",
@@ -1548,19 +1587,19 @@
         },
         {
           "name": "SDIO_D3",
-          "af": null
+          "af": 12
         },
         {
           "name": "SPI3_MISO",
-          "af": null
+          "af": 6
         },
         {
           "name": "UART4_RX",
-          "af": null
+          "af": 8
         },
         {
           "name": "USART3_RX",
-          "af": null
+          "af": 7
         },
         {
           "name": "GPIO",
@@ -1576,15 +1615,15 @@
       "signals": [
         {
           "name": "SDIO_CMD",
-          "af": null
+          "af": 12
         },
         {
           "name": "TIM3_ETR",
-          "af": null
+          "af": 2
         },
         {
           "name": "UART5_RX",
-          "af": null
+          "af": 8
         },
         {
           "name": "GPIO",
@@ -1619,7 +1658,7 @@
         },
         {
           "name": "RCC_OSC32_OUT",
-          "af": null
+          "af": 0
         },
         {
           "name": "GPIO",
@@ -1639,27 +1678,27 @@
         },
         {
           "name": "I2C3_SDA",
-          "af": null
+          "af": 4
         },
         {
           "name": "I2S_CKIN",
-          "af": null
+          "af": 5
         },
         {
           "name": "RCC_MCO_2",
-          "af": null
+          "af": 0
         },
         {
           "name": "SDIO_D1",
-          "af": null
+          "af": 12
         },
         {
           "name": "TIM3_CH4",
-          "af": null
+          "af": 2
         },
         {
           "name": "TIM8_CH4",
-          "af": null
+          "af": 3
         },
         {
           "name": "GPIO",
@@ -1687,19 +1726,19 @@
         },
         {
           "name": "CAN1_RX",
-          "af": null
+          "af": 9
         },
         {
           "name": "TIM1_CH4",
-          "af": null
+          "af": 1
         },
         {
           "name": "USART1_CTS",
-          "af": null
+          "af": 7
         },
         {
           "name": "USB_OTG_FS_DM",
-          "af": null
+          "af": 10
         },
         {
           "name": "GPIO",
@@ -1715,15 +1754,15 @@
       "signals": [
         {
           "name": "TIM1_CH3",
-          "af": null
+          "af": 1
         },
         {
           "name": "USART1_RX",
-          "af": null
+          "af": 7
         },
         {
           "name": "USB_OTG_FS_ID",
-          "af": null
+          "af": 10
         },
         {
           "name": "GPIO",
@@ -1751,11 +1790,11 @@
         },
         {
           "name": "SPI2_MISO",
-          "af": null
+          "af": 5
         },
         {
           "name": "USB_OTG_HS_ULPI_DIR",
-          "af": null
+          "af": 10
         },
         {
           "name": "GPIO",
@@ -1792,23 +1831,23 @@
       "signals": [
         {
           "name": "I2C3_SCL",
-          "af": null
+          "af": 4
         },
         {
           "name": "RCC_MCO_1",
-          "af": null
+          "af": 0
         },
         {
           "name": "TIM1_CH1",
-          "af": null
+          "af": 1
         },
         {
           "name": "USART1_CK",
-          "af": null
+          "af": 7
         },
         {
           "name": "USB_OTG_FS_SOF",
-          "af": null
+          "af": 10
         },
         {
           "name": "GPIO",
@@ -1828,15 +1867,15 @@
         },
         {
           "name": "I2C3_SMBA",
-          "af": null
+          "af": 4
         },
         {
           "name": "TIM1_CH2",
-          "af": null
+          "af": 1
         },
         {
           "name": "USART1_TX",
-          "af": null
+          "af": 7
         },
         {
           "name": "USB_OTG_FS_VBUS",
@@ -1868,31 +1907,31 @@
         },
         {
           "name": "SYS_WKUP",
-          "af": null
+          "af": 0
         },
         {
           "name": "TIM2_CH1",
-          "af": null
+          "af": 1
         },
         {
           "name": "TIM2_ETR",
-          "af": null
+          "af": 1
         },
         {
           "name": "TIM5_CH1",
-          "af": null
+          "af": 2
         },
         {
           "name": "TIM8_ETR",
-          "af": null
+          "af": 3
         },
         {
           "name": "UART4_TX",
-          "af": null
+          "af": 8
         },
         {
           "name": "USART2_CTS",
-          "af": null
+          "af": 7
         },
         {
           "name": "GPIO",
@@ -1915,7 +1954,7 @@
       "signals": [
         {
           "name": "RCC_OSC_IN",
-          "af": null
+          "af": 0
         },
         {
           "name": "GPIO",
@@ -1938,23 +1977,23 @@
       "signals": [
         {
           "name": "I2S3_MCK",
-          "af": null
+          "af": 6
         },
         {
           "name": "SDIO_D7",
-          "af": null
+          "af": 12
         },
         {
           "name": "TIM3_CH2",
-          "af": null
+          "af": 2
         },
         {
           "name": "TIM8_CH2",
-          "af": null
+          "af": 3
         },
         {
           "name": "USART6_RX",
-          "af": null
+          "af": 8
         },
         {
           "name": "GPIO",
@@ -1970,19 +2009,19 @@
       "signals": [
         {
           "name": "SDIO_D0",
-          "af": null
+          "af": 12
         },
         {
           "name": "TIM3_CH3",
-          "af": null
+          "af": 2
         },
         {
           "name": "TIM8_CH3",
-          "af": null
+          "af": 3
         },
         {
           "name": "USART6_CK",
-          "af": null
+          "af": 8
         },
         {
           "name": "GPIO",
@@ -2029,7 +2068,7 @@
       "signals": [
         {
           "name": "RCC_OSC_OUT",
-          "af": null
+          "af": 0
         },
         {
           "name": "GPIO",
@@ -2057,31 +2096,31 @@
         },
         {
           "name": "I2S2_SD",
-          "af": null
+          "af": 5
         },
         {
           "name": "RTC_REFIN",
-          "af": null
+          "af": 0
         },
         {
           "name": "SPI2_MOSI",
-          "af": null
+          "af": 5
         },
         {
           "name": "TIM12_CH2",
-          "af": null
+          "af": 9
         },
         {
           "name": "TIM1_CH3N",
-          "af": null
+          "af": 1
         },
         {
           "name": "TIM8_CH3N",
-          "af": null
+          "af": 3
         },
         {
           "name": "USB_OTG_HS_DP",
-          "af": null
+          "af": 12
         },
         {
           "name": "GPIO",
@@ -2097,23 +2136,23 @@
       "signals": [
         {
           "name": "I2S2_MCK",
-          "af": null
+          "af": 5
         },
         {
           "name": "SDIO_D6",
-          "af": null
+          "af": 12
         },
         {
           "name": "TIM3_CH1",
-          "af": null
+          "af": 2
         },
         {
           "name": "TIM8_CH1",
-          "af": null
+          "af": 3
         },
         {
           "name": "USART6_TX",
-          "af": null
+          "af": 8
         },
         {
           "name": "GPIO",
@@ -2161,23 +2200,23 @@
         },
         {
           "name": "TIM2_CH4",
-          "af": null
+          "af": 1
         },
         {
           "name": "TIM5_CH4",
-          "af": null
+          "af": 2
         },
         {
           "name": "TIM9_CH2",
-          "af": null
+          "af": 3
         },
         {
           "name": "USART2_RX",
-          "af": null
+          "af": 7
         },
         {
           "name": "USB_OTG_HS_ULPI_D0",
-          "af": null
+          "af": 10
         },
         {
           "name": "GPIO",
@@ -2205,15 +2244,15 @@
         },
         {
           "name": "I2S2_SD",
-          "af": null
+          "af": 5
         },
         {
           "name": "SPI2_MOSI",
-          "af": null
+          "af": 5
         },
         {
           "name": "USB_OTG_HS_ULPI_NXT",
-          "af": null
+          "af": 10
         },
         {
           "name": "GPIO",
@@ -2241,7 +2280,7 @@
         },
         {
           "name": "USB_OTG_HS_ULPI_STP",
-          "af": null
+          "af": 10
         },
         {
           "name": "GPIO",
@@ -2257,27 +2296,27 @@
       "signals": [
         {
           "name": "SPI2_MISO",
-          "af": null
+          "af": 5
         },
         {
           "name": "TIM12_CH1",
-          "af": null
+          "af": 9
         },
         {
           "name": "TIM1_CH2N",
-          "af": null
+          "af": 1
         },
         {
           "name": "TIM8_CH2N",
-          "af": null
+          "af": 3
         },
         {
           "name": "USART3_RTS",
-          "af": null
+          "af": 7
         },
         {
           "name": "USB_OTG_HS_DM",
-          "af": null
+          "af": 12
         },
         {
           "name": "GPIO",
@@ -2293,31 +2332,31 @@
       "signals": [
         {
           "name": "CAN2_TX",
-          "af": null
+          "af": 9
         },
         {
           "name": "I2S2_SCK",
-          "af": null
+          "af": 5
         },
         {
           "name": "SPI2_SCK",
-          "af": null
+          "af": 5
         },
         {
           "name": "TIM1_CH1N",
-          "af": null
+          "af": 1
         },
         {
           "name": "USART3_CTS",
-          "af": null
+          "af": 7
         },
         {
           "name": "USB_OTG_HS_ULPI_D6",
-          "af": null
+          "af": 10
         },
         {
           "name": "USB_OTG_HS_VBUS",
-          "af": null
+          "af": 12
         },
         {
           "name": "GPIO",
@@ -2333,27 +2372,27 @@
       "signals": [
         {
           "name": "I2C2_SCL",
-          "af": null
+          "af": 4
         },
         {
           "name": "I2S2_SCK",
-          "af": null
+          "af": 5
         },
         {
           "name": "SPI2_SCK",
-          "af": null
+          "af": 5
         },
         {
           "name": "TIM2_CH3",
-          "af": null
+          "af": 1
         },
         {
           "name": "USART3_TX",
-          "af": null
+          "af": 7
         },
         {
           "name": "USB_OTG_HS_ULPI_D3",
-          "af": null
+          "af": 10
         },
         {
           "name": "GPIO",
@@ -2397,23 +2436,23 @@
         },
         {
           "name": "SPI1_MISO",
-          "af": null
+          "af": 5
         },
         {
           "name": "TIM13_CH1",
-          "af": null
+          "af": 9
         },
         {
           "name": "TIM1_BKIN",
-          "af": null
+          "af": 1
         },
         {
           "name": "TIM3_CH1",
-          "af": null
+          "af": 2
         },
         {
           "name": "TIM8_BKIN",
-          "af": null
+          "af": 3
         },
         {
           "name": "GPIO",
@@ -2441,23 +2480,23 @@
         },
         {
           "name": "SPI1_SCK",
-          "af": null
+          "af": 5
         },
         {
           "name": "TIM2_CH1",
-          "af": null
+          "af": 1
         },
         {
           "name": "TIM2_ETR",
-          "af": null
+          "af": 1
         },
         {
           "name": "TIM8_CH1N",
-          "af": null
+          "af": 3
         },
         {
           "name": "USB_OTG_HS_ULPI_CK",
-          "af": null
+          "af": 10
         },
         {
           "name": "GPIO",
@@ -2492,19 +2531,19 @@
         },
         {
           "name": "TIM2_CH2",
-          "af": null
+          "af": 1
         },
         {
           "name": "TIM5_CH2",
-          "af": null
+          "af": 2
         },
         {
           "name": "UART4_RX",
-          "af": null
+          "af": 8
         },
         {
           "name": "USART2_RTS",
-          "af": null
+          "af": 7
         },
         {
           "name": "GPIO",
@@ -2527,35 +2566,35 @@
       "signals": [
         {
           "name": "CAN2_RX",
-          "af": null
+          "af": 9
         },
         {
           "name": "I2C2_SMBA",
-          "af": null
+          "af": 4
         },
         {
           "name": "I2S2_WS",
-          "af": null
+          "af": 5
         },
         {
           "name": "SPI2_NSS",
-          "af": null
+          "af": 5
         },
         {
           "name": "TIM1_BKIN",
-          "af": null
+          "af": 1
         },
         {
           "name": "USART3_CK",
-          "af": null
+          "af": 7
         },
         {
           "name": "USB_OTG_HS_ID",
-          "af": null
+          "af": 12
         },
         {
           "name": "USB_OTG_HS_ULPI_D5",
-          "af": null
+          "af": 10
         },
         {
           "name": "GPIO",
@@ -2583,19 +2622,19 @@
         },
         {
           "name": "I2C2_SDA",
-          "af": null
+          "af": 4
         },
         {
           "name": "TIM2_CH4",
-          "af": null
+          "af": 1
         },
         {
           "name": "USART3_RX",
-          "af": null
+          "af": 7
         },
         {
           "name": "USB_OTG_HS_ULPI_D4",
-          "af": null
+          "af": 10
         },
         {
           "name": "GPIO",
@@ -2638,19 +2677,19 @@
         },
         {
           "name": "TIM1_CH3N",
-          "af": null
+          "af": 1
         },
         {
           "name": "TIM3_CH4",
-          "af": null
+          "af": 2
         },
         {
           "name": "TIM8_CH3N",
-          "af": null
+          "af": 3
         },
         {
           "name": "USB_OTG_HS_ULPI_D2",
-          "af": null
+          "af": 10
         },
         {
           "name": "GPIO",
@@ -2674,19 +2713,19 @@
         },
         {
           "name": "TIM1_CH2N",
-          "af": null
+          "af": 1
         },
         {
           "name": "TIM3_CH3",
-          "af": null
+          "af": 2
         },
         {
           "name": "TIM8_CH2N",
-          "af": null
+          "af": 3
         },
         {
           "name": "USB_OTG_HS_ULPI_D1",
-          "af": null
+          "af": 10
         },
         {
           "name": "GPIO",
@@ -2710,23 +2749,23 @@
         },
         {
           "name": "SPI1_MOSI",
-          "af": null
+          "af": 5
         },
         {
           "name": "TIM14_CH1",
-          "af": null
+          "af": 9
         },
         {
           "name": "TIM1_CH1N",
-          "af": null
+          "af": 1
         },
         {
           "name": "TIM3_CH2",
-          "af": null
+          "af": 2
         },
         {
           "name": "TIM8_CH1N",
-          "af": null
+          "af": 3
         },
         {
           "name": "GPIO",
@@ -2754,23 +2793,23 @@
         },
         {
           "name": "I2S3_WS",
-          "af": null
+          "af": 6
         },
         {
           "name": "SPI1_NSS",
-          "af": null
+          "af": 5
         },
         {
           "name": "SPI3_NSS",
-          "af": null
+          "af": 6
         },
         {
           "name": "USART2_CK",
-          "af": null
+          "af": 7
         },
         {
           "name": "USB_OTG_HS_SOF",
-          "af": null
+          "af": 12
         },
         {
           "name": "GPIO",
@@ -2798,19 +2837,19 @@
         },
         {
           "name": "TIM2_CH3",
-          "af": null
+          "af": 1
         },
         {
           "name": "TIM5_CH3",
-          "af": null
+          "af": 2
         },
         {
           "name": "TIM9_CH1",
-          "af": null
+          "af": 3
         },
         {
           "name": "USART2_TX",
-          "af": null
+          "af": 7
         },
         {
           "name": "GPIO",
@@ -2836,9 +2875,9 @@
       "license": "BSD-3-Clause"
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

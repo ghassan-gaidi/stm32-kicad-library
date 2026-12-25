@@ -50,13 +50,13 @@
         ],
         [
           "TIM8",
-          "BKIN",
-          9
-        ],
-        [
-          "TIM8",
           "ETR",
           10
+        ],
+        [
+          "TIM8_COMP1",
+          "TIM8_BKIN",
+          9
         ],
         [
           "USART2",
@@ -76,8 +76,8 @@
       "kind": "gpio",
       "af": [
         [
-          "RTC",
-          "REFIN",
+          "RTC_50Hz",
+          "RTC_REFIN",
           0
         ],
         [
@@ -116,11 +116,6 @@
           "COMP6",
           "OUT",
           8
-        ],
-        [
-          "CRS",
-          "SYNC",
-          3
         ],
         [
           "HRTIM1",
@@ -163,9 +158,14 @@
           10
         ],
         [
-          "TIM8",
-          "BKIN",
+          "TIM8_COMP1",
+          "TIM8_BKIN",
           11
+        ],
+        [
+          "UCPD1",
+          "CRS_SYNC",
+          3
         ],
         [
           "USART1",
@@ -196,18 +196,13 @@
         ],
         [
           "SPI2",
-          "I2S_SD",
+          "I2S2_SD",
           5
         ],
         [
           "SPI2",
           "MOSI",
           5
-        ],
-        [
-          "TIM1",
-          "BKIN2",
-          12
         ],
         [
           "TIM1",
@@ -218,6 +213,11 @@
           "TIM1",
           "CH4",
           11
+        ],
+        [
+          "TIM1_COMP1",
+          "TIM1_BKIN2",
+          12
         ],
         [
           "TIM4",
@@ -255,6 +255,11 @@
           "HRTIM1",
           "FLT1",
           13
+        ],
+        [
+          "SPI2",
+          "I2S_CKIN",
+          5
         ],
         [
           "TIM1",
@@ -304,6 +309,11 @@
           3
         ],
         [
+          "IR",
+          "OUT",
+          5
+        ],
+        [
           "SAI1",
           "SD_B",
           13
@@ -317,6 +327,11 @@
           "TIM4",
           "CH3",
           10
+        ],
+        [
+          "TRACE",
+          "SYS_JTMS-SWDIO",
+          0
         ],
         [
           "USART3",
@@ -366,6 +381,11 @@
           5
         ],
         [
+          "TRACE",
+          "SYS_JTCK-SWCLK",
+          0
+        ],
+        [
           "USART2",
           "TX",
           7
@@ -399,7 +419,7 @@
         ],
         [
           "SPI3",
-          "I2S_WS",
+          "I2S3_WS",
           6
         ],
         [
@@ -426,6 +446,11 @@
           "TIM8",
           "CH1",
           2
+        ],
+        [
+          "TRACE",
+          "SYS_JTDI",
+          0
         ],
         [
           "UART4",
@@ -460,8 +485,8 @@
           12
         ],
         [
-          "QUADSPI1",
-          "BK1_NCS",
+          "QUADSPI",
+          "QUADSPI1_BK1_NCS",
           10
         ],
         [
@@ -507,8 +532,8 @@
           12
         ],
         [
-          "QUADSPI1",
-          "CLK",
+          "QUADSPI",
+          "QUADSPI1_CLK",
           10
         ],
         [
@@ -554,8 +579,8 @@
           8
         ],
         [
-          "QUADSPI1",
-          "BK1_IO2",
+          "QUADSPI",
+          "QUADSPI1_BK1_IO2",
           10
         ],
         [
@@ -626,8 +651,8 @@
           2
         ],
         [
-          "RCC",
           "MCO",
+          "RCC_MCO",
           0
         ],
         [
@@ -642,7 +667,7 @@
         ],
         [
           "SPI2",
-          "I2S_MCK",
+          "I2S2_MCK",
           5
         ],
         [
@@ -693,8 +718,8 @@
           14
         ],
         [
-          "SPI3",
-          "I2S_MCK",
+          "SPI2",
+          "I2S3_MCK",
           5
         ],
         [
@@ -730,8 +755,8 @@
           13
         ],
         [
-          "QUADSPI1",
-          "BK1_IO1",
+          "QUADSPI",
+          "QUADSPI1_BK1_IO1",
           10
         ],
         [
@@ -787,8 +812,8 @@
           12
         ],
         [
-          "QUADSPI1",
-          "BK1_IO0",
+          "QUADSPI",
+          "QUADSPI1_BK1_IO0",
           10
         ],
         [
@@ -824,8 +849,8 @@
           8
         ],
         [
-          "QUADSPI1",
-          "CLK",
+          "QUADSPI",
+          "QUADSPI1_CLK",
           10
         ],
         [
@@ -834,8 +859,8 @@
           14
         ],
         [
-          "TIM1",
-          "BKIN",
+          "TIM1_COMP1",
+          "TIM1_BKIN",
           12
         ],
         [
@@ -866,8 +891,8 @@
           8
         ],
         [
-          "QUADSPI1",
-          "BK1_NCS",
+          "QUADSPI",
+          "QUADSPI1_BK1_NCS",
           10
         ],
         [
@@ -914,7 +939,7 @@
         ],
         [
           "SPI2",
-          "I2S_WS",
+          "I2S2_WS",
           5
         ],
         [
@@ -961,7 +986,7 @@
         ],
         [
           "SPI2",
-          "I2S_CK",
+          "I2S2_CK",
           5
         ],
         [
@@ -1044,13 +1069,13 @@
           13
         ],
         [
-          "RTC",
-          "REFIN",
+          "RTC_50Hz",
+          "RTC_REFIN",
           0
         ],
         [
           "SPI2",
-          "I2S_SD",
+          "I2S2_SD",
           5
         ],
         [
@@ -1096,13 +1121,13 @@
           1
         ],
         [
-          "QUADSPI1",
-          "BK2_IO1",
+          "QUADSPI",
+          "QUADSPI1_BK2_IO1",
           10
         ],
         [
-          "RTC",
-          "OUT2",
+          "RTC_50Hz",
+          "RTC_OUT2",
           0
         ],
         [
@@ -1122,11 +1147,6 @@
       "label": null,
       "kind": "gpio",
       "af": [
-        [
-          "CRS",
-          "SYNC",
-          3
-        ],
         [
           "FDCAN3",
           "RX",
@@ -1154,7 +1174,7 @@
         ],
         [
           "SPI3",
-          "I2S_CK",
+          "I2S3_CK",
           6
         ],
         [
@@ -1181,6 +1201,16 @@
           "TIM8",
           "CH1N",
           4
+        ],
+        [
+          "TRACE",
+          "SYS_JTDO-SWO",
+          0
+        ],
+        [
+          "UCPD1",
+          "CRS_SYNC",
+          3
         ],
         [
           "USART2",
@@ -1238,6 +1268,11 @@
           "TIM8",
           "CH2N",
           4
+        ],
+        [
+          "TRACE",
+          "SYS_JTRST",
+          0
         ],
         [
           "UART5",
@@ -1298,7 +1333,7 @@
         ],
         [
           "SPI3",
-          "I2S_SD",
+          "I2S3_SD",
           6
         ],
         [
@@ -1479,7 +1514,7 @@
         ],
         [
           "SPI3",
-          "I2S_CK",
+          "I2S3_CK",
           6
         ],
         [
@@ -1553,7 +1588,7 @@
         ],
         [
           "SPI3",
-          "I2S_SD",
+          "I2S3_SD",
           6
         ],
         [
@@ -1643,8 +1678,8 @@
           1
         ],
         [
-          "QUADSPI1",
-          "BK2_IO1",
+          "QUADSPI",
+          "QUADSPI1_BK2_IO1",
           10
         ],
         [
@@ -1670,8 +1705,8 @@
           1
         ],
         [
-          "QUADSPI1",
-          "BK2_IO2",
+          "QUADSPI",
+          "QUADSPI1_BK2_IO2",
           10
         ],
         [
@@ -1707,8 +1742,8 @@
           4
         ],
         [
-          "QUADSPI1",
-          "BK2_IO3",
+          "QUADSPI",
+          "QUADSPI1_BK2_IO3",
           10
         ],
         [
@@ -1782,7 +1817,7 @@
         ],
         [
           "SPI2",
-          "I2S_MCK",
+          "I2S2_MCK",
           6
         ],
         [
@@ -1824,7 +1859,7 @@
         ],
         [
           "SPI3",
-          "I2S_MCK",
+          "I2S3_MCK",
           6
         ],
         [
@@ -2019,9 +2054,9 @@
       "license": null
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

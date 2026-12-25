@@ -27,7 +27,43 @@
       "pin": "PA10",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "CRS",
+          "SYNC",
+          0
+        ],
+        [
+          "LPTIM2",
+          "IN2",
+          2
+        ],
+        [
+          "SAI1",
+          "D1",
+          3
+        ],
+        [
+          "SAI1",
+          "SD_A",
+          13
+        ],
+        [
+          "TIM1",
+          "CH3",
+          1
+        ],
+        [
+          "TIM17",
+          "BKIN",
+          14
+        ],
+        [
+          "USART1",
+          "RX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PA13 (JTMS/SWDIO)",
@@ -45,13 +81,75 @@
       "pin": "PA5",
       "label": "LED_GREEN",
       "kind": "led",
-      "af": []
+      "af": [
+        [
+          "CSLEEP",
+          "PWR_CSLEEP",
+          0
+        ],
+        [
+          "LPTIM2",
+          "ETR",
+          14
+        ],
+        [
+          "SPI1",
+          "SCK",
+          5
+        ],
+        [
+          "TIM2",
+          "CH1",
+          1
+        ],
+        [
+          "TIM2",
+          "ETR",
+          2
+        ],
+        [
+          "TIM8",
+          "CH1N",
+          3
+        ],
+        [
+          "USART3",
+          "RX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PA9",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "SAI1",
+          "FS_A",
+          13
+        ],
+        [
+          "SPI2",
+          "SCK",
+          3
+        ],
+        [
+          "TIM1",
+          "CH2",
+          1
+        ],
+        [
+          "TIM15",
+          "BKIN",
+          14
+        ],
+        [
+          "USART1",
+          "TX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PB3 (JTDO/TRACESWO)",
@@ -81,7 +179,28 @@
       "pin": "PC2",
       "label": null,
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LPTIM1",
+          "IN2",
+          1
+        ],
+        [
+          "MDF1",
+          "CCK1",
+          6
+        ],
+        [
+          "OCTOSPI1",
+          "IO5",
+          10
+        ],
+        [
+          "SPI2",
+          "MISO",
+          5
+        ]
+      ]
     },
     {
       "pin": "VP_GTZC_S_VS_GTZC_Enable",
@@ -187,6 +306,11 @@
       "source": null,
       "commit": null,
       "license": null
+    },
+    "af": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

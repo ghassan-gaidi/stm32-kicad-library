@@ -26,8 +26,13 @@
   "af": {
     "PA0": [
       [
-        "RTC",
-        "TAMP2",
+        "MCO",
+        "RTC_TAMP2",
+        0
+      ],
+      [
+        "MCO",
+        "SYS_WKUP1",
         0
       ],
       [
@@ -85,7 +90,19 @@
         1
       ]
     ],
+    "PA13": [
+      [
+        "IR",
+        "OUT",
+        1
+      ]
+    ],
     "PA14": [
+      [
+        "MCO",
+        "SYS_SWCLK",
+        0
+      ],
       [
         "USART1",
         "TX",
@@ -95,7 +112,7 @@
     "PA15": [
       [
         "SPI1",
-        "I2S_WS",
+        "I2S1_WS",
         0
       ],
       [
@@ -146,7 +163,7 @@
     "PA4": [
       [
         "SPI1",
-        "I2S_WS",
+        "I2S1_WS",
         0
       ],
       [
@@ -168,7 +185,7 @@
     "PA5": [
       [
         "SPI1",
-        "I2S_CK",
+        "I2S1_CK",
         0
       ],
       [
@@ -190,7 +207,7 @@
     "PA6": [
       [
         "SPI1",
-        "I2S_MCK",
+        "I2S1_MCK",
         0
       ],
       [
@@ -217,7 +234,7 @@
     "PA7": [
       [
         "SPI1",
-        "I2S_SD",
+        "I2S1_SD",
         0
       ],
       [
@@ -248,8 +265,8 @@
     ],
     "PA8": [
       [
-        "RCC",
         "MCO",
+        "RCC_MCO",
         0
       ],
       [
@@ -312,7 +329,7 @@
     "PB3": [
       [
         "SPI1",
-        "I2S_CK",
+        "I2S1_CK",
         0
       ],
       [
@@ -329,7 +346,7 @@
     "PB4": [
       [
         "SPI1",
-        "I2S_MCK",
+        "I2S1_MCK",
         0
       ],
       [
@@ -351,7 +368,7 @@
       ],
       [
         "SPI1",
-        "I2S_SD",
+        "I2S1_SD",
         0
       ],
       [
@@ -471,23 +488,23 @@
         },
         {
           "name": "RTC_TAMP2",
-          "af": null
+          "af": 0
         },
         {
           "name": "SYS_WKUP1",
-          "af": null
+          "af": 0
         },
         {
           "name": "TIM2_CH1",
-          "af": null
+          "af": 2
         },
         {
           "name": "TIM2_ETR",
-          "af": null
+          "af": 2
         },
         {
           "name": "USART1_CTS",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -507,15 +524,15 @@
         },
         {
           "name": "TIM2_CH2",
-          "af": null
+          "af": 2
         },
         {
           "name": "USART1_DE",
-          "af": null
+          "af": 1
         },
         {
           "name": "USART1_RTS",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -535,11 +552,11 @@
         },
         {
           "name": "TIM2_CH3",
-          "af": null
+          "af": 2
         },
         {
           "name": "USART1_TX",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -559,11 +576,11 @@
         },
         {
           "name": "TIM2_CH4",
-          "af": null
+          "af": 2
         },
         {
           "name": "USART1_RX",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -583,19 +600,19 @@
         },
         {
           "name": "I2S1_WS",
-          "af": null
+          "af": 0
         },
         {
           "name": "SPI1_NSS",
-          "af": null
+          "af": 0
         },
         {
           "name": "TIM14_CH1",
-          "af": null
+          "af": 4
         },
         {
           "name": "USART1_CK",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -615,19 +632,19 @@
         },
         {
           "name": "I2S1_CK",
-          "af": null
+          "af": 0
         },
         {
           "name": "SPI1_SCK",
-          "af": null
+          "af": 0
         },
         {
           "name": "TIM2_CH1",
-          "af": null
+          "af": 2
         },
         {
           "name": "TIM2_ETR",
-          "af": null
+          "af": 2
         },
         {
           "name": "GPIO",
@@ -647,23 +664,23 @@
         },
         {
           "name": "I2S1_MCK",
-          "af": null
+          "af": 0
         },
         {
           "name": "SPI1_MISO",
-          "af": null
+          "af": 0
         },
         {
           "name": "TIM16_CH1",
-          "af": null
+          "af": 5
         },
         {
           "name": "TIM1_BKIN",
-          "af": null
+          "af": 2
         },
         {
           "name": "TIM3_CH1",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -683,27 +700,27 @@
         },
         {
           "name": "I2S1_SD",
-          "af": null
+          "af": 0
         },
         {
           "name": "SPI1_MOSI",
-          "af": null
+          "af": 0
         },
         {
           "name": "TIM14_CH1",
-          "af": null
+          "af": 4
         },
         {
           "name": "TIM17_CH1",
-          "af": null
+          "af": 5
         },
         {
           "name": "TIM1_CH1N",
-          "af": null
+          "af": 2
         },
         {
           "name": "TIM3_CH2",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -723,11 +740,11 @@
         },
         {
           "name": "TIM1_CH2N",
-          "af": null
+          "af": 2
         },
         {
           "name": "TIM3_CH3",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -747,15 +764,15 @@
         },
         {
           "name": "TIM14_CH1",
-          "af": null
+          "af": 0
         },
         {
           "name": "TIM1_CH3N",
-          "af": null
+          "af": 2
         },
         {
           "name": "TIM3_CH4",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -785,15 +802,15 @@
       "signals": [
         {
           "name": "RCC_MCO",
-          "af": null
+          "af": 0
         },
         {
           "name": "TIM1_CH1",
-          "af": null
+          "af": 2
         },
         {
           "name": "USART1_CK",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -809,15 +826,15 @@
       "signals": [
         {
           "name": "I2C1_SCL",
-          "af": null
+          "af": 4
         },
         {
           "name": "TIM1_CH2",
-          "af": null
+          "af": 2
         },
         {
           "name": "USART1_TX",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -833,19 +850,19 @@
       "signals": [
         {
           "name": "I2C1_SDA",
-          "af": null
+          "af": 4
         },
         {
           "name": "TIM17_BKIN",
-          "af": null
+          "af": 0
         },
         {
           "name": "TIM1_CH3",
-          "af": null
+          "af": 2
         },
         {
           "name": "USART1_RX",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -861,7 +878,7 @@
       "signals": [
         {
           "name": "IR_OUT",
-          "af": null
+          "af": 1
         },
         {
           "name": "SYS_SWDIO",
@@ -881,11 +898,11 @@
       "signals": [
         {
           "name": "SYS_SWCLK",
-          "af": null
+          "af": 0
         },
         {
           "name": "USART1_TX",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -901,23 +918,23 @@
       "signals": [
         {
           "name": "I2S1_WS",
-          "af": null
+          "af": 0
         },
         {
           "name": "SPI1_NSS",
-          "af": null
+          "af": 0
         },
         {
           "name": "TIM2_CH1",
-          "af": null
+          "af": 2
         },
         {
           "name": "TIM2_ETR",
-          "af": null
+          "af": 2
         },
         {
           "name": "USART1_RX",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -933,15 +950,15 @@
       "signals": [
         {
           "name": "I2S1_CK",
-          "af": null
+          "af": 0
         },
         {
           "name": "SPI1_SCK",
-          "af": null
+          "af": 0
         },
         {
           "name": "TIM2_CH2",
-          "af": null
+          "af": 2
         },
         {
           "name": "GPIO",
@@ -957,15 +974,15 @@
       "signals": [
         {
           "name": "I2S1_MCK",
-          "af": null
+          "af": 0
         },
         {
           "name": "SPI1_MISO",
-          "af": null
+          "af": 0
         },
         {
           "name": "TIM3_CH1",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -981,23 +998,23 @@
       "signals": [
         {
           "name": "I2C1_SMBA",
-          "af": null
+          "af": 3
         },
         {
           "name": "I2S1_SD",
-          "af": null
+          "af": 0
         },
         {
           "name": "SPI1_MOSI",
-          "af": null
+          "af": 0
         },
         {
           "name": "TIM16_BKIN",
-          "af": null
+          "af": 2
         },
         {
           "name": "TIM3_CH2",
-          "af": null
+          "af": 1
         },
         {
           "name": "GPIO",
@@ -1013,15 +1030,15 @@
       "signals": [
         {
           "name": "I2C1_SCL",
-          "af": null
+          "af": 1
         },
         {
           "name": "TIM16_CH1N",
-          "af": null
+          "af": 2
         },
         {
           "name": "USART1_TX",
-          "af": null
+          "af": 0
         },
         {
           "name": "GPIO",
@@ -1037,15 +1054,15 @@
       "signals": [
         {
           "name": "I2C1_SDA",
-          "af": null
+          "af": 1
         },
         {
           "name": "TIM17_CH1N",
-          "af": null
+          "af": 2
         },
         {
           "name": "USART1_RX",
-          "af": null
+          "af": 0
         },
         {
           "name": "GPIO",
@@ -1071,9 +1088,9 @@
       "license": "BSD-3-Clause"
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

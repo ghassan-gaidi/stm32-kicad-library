@@ -81,8 +81,8 @@
           4
         ],
         [
-          "OCTOSPIM",
-          "P1_DQS",
+          "OCTOSPIM_P1",
+          "DQS",
           10
         ],
         [
@@ -133,6 +133,11 @@
           5
         ],
         [
+          "OTG_FS",
+          "USB_OTG_FS_ID",
+          10
+        ],
+        [
           "SAI1",
           "D1",
           3
@@ -156,11 +161,6 @@
           "USART1",
           "RX",
           7
-        ],
-        [
-          "USB_OTG_FS",
-          "ID",
-          10
         ]
       ]
     },
@@ -175,19 +175,24 @@
           9
         ],
         [
+          "OTG_FS",
+          "USB_OTG_FS_DM",
+          10
+        ],
+        [
           "SPI1",
           "MISO",
           5
         ],
         [
           "TIM1",
-          "BKIN2",
-          12
-        ],
-        [
-          "TIM1",
           "CH4",
           1
+        ],
+        [
+          "TIM1_COMP1",
+          "TIM1_BKIN2",
+          12
         ],
         [
           "USART1",
@@ -198,11 +203,6 @@
           "USART1",
           "NSS",
           7
-        ],
-        [
-          "USB_OTG_FS",
-          "DM",
-          10
         ]
       ]
     },
@@ -215,6 +215,11 @@
           "CAN1",
           "TX",
           9
+        ],
+        [
+          "OTG_FS",
+          "USB_OTG_FS_DP",
+          10
         ],
         [
           "SPI1",
@@ -235,11 +240,6 @@
           "USART1",
           "RTS",
           7
-        ],
-        [
-          "USB_OTG_FS",
-          "DP",
-          10
         ]
       ]
     },
@@ -272,8 +272,8 @@
           8
         ],
         [
-          "OCTOSPIM",
-          "P1_NCS",
+          "OCTOSPIM_P1",
+          "NCS",
           10
         ],
         [
@@ -314,8 +314,8 @@
           8
         ],
         [
-          "OCTOSPIM",
-          "P1_CLK",
+          "OCTOSPIM_P1",
+          "CLK",
           10
         ],
         [
@@ -366,8 +366,8 @@
           14
         ],
         [
-          "OCTOSPIM",
-          "P1_NCS",
+          "OCTOSPIM_P1",
+          "NCS",
           3
         ],
         [
@@ -440,8 +440,8 @@
           8
         ],
         [
-          "OCTOSPIM",
-          "P1_IO3",
+          "OCTOSPIM_P1",
+          "IO3",
           10
         ],
         [
@@ -450,14 +450,14 @@
           5
         ],
         [
-          "TIM1",
-          "BKIN",
-          12
-        ],
-        [
           "TIM16",
           "CH1",
           14
+        ],
+        [
+          "TIM1_COMP1",
+          "TIM1_BKIN",
+          12
         ],
         [
           "TIM3",
@@ -465,8 +465,8 @@
           2
         ],
         [
-          "TIM8",
-          "BKIN",
+          "TIM8_COMP1",
+          "TIM8_BKIN",
           13
         ],
         [
@@ -492,8 +492,8 @@
           4
         ],
         [
-          "OCTOSPIM",
-          "P1_IO2",
+          "OCTOSPIM_P1",
+          "IO2",
           10
         ],
         [
@@ -534,9 +534,14 @@
           14
         ],
         [
-          "RCC",
           "MCO",
+          "RCC_MCO",
           0
+        ],
+        [
+          "OTG_FS",
+          "USB_OTG_FS_SOF",
+          10
         ],
         [
           "SAI1",
@@ -557,11 +562,6 @@
           "USART1",
           "CK",
           7
-        ],
-        [
-          "USB_OTG_FS",
-          "SOF",
-          10
         ]
       ]
     },
@@ -613,8 +613,8 @@
           12
         ],
         [
-          "OCTOSPIM",
-          "P1_IO1",
+          "OCTOSPIM_P1",
+          "IO1",
           10
         ],
         [
@@ -675,8 +675,8 @@
           8
         ],
         [
-          "OCTOSPIM",
-          "P1_IO0",
+          "OCTOSPIM_P1",
+          "IO0",
           10
         ],
         [
@@ -737,8 +737,8 @@
           8
         ],
         [
-          "OCTOSPIM",
-          "P1_CLK",
+          "OCTOSPIM_P1",
+          "CLK",
           10
         ],
         [
@@ -799,8 +799,8 @@
           8
         ],
         [
-          "OCTOSPIM",
-          "P1_NCS",
+          "OCTOSPIM_P1",
+          "NCS",
           10
         ],
         [
@@ -851,14 +851,14 @@
           5
         ],
         [
-          "TIM1",
-          "BKIN",
-          3
-        ],
-        [
           "TIM15",
           "BKIN",
           14
+        ],
+        [
+          "TIM1_COMP1",
+          "TIM1_BKIN",
+          3
         ],
         [
           "TSC",
@@ -997,8 +997,8 @@
           6
         ],
         [
-          "RTC",
-          "REFIN",
+          "RTC_50Hz",
+          "RTC_REFIN",
           0
         ],
         [
@@ -1054,18 +1054,18 @@
           1
         ],
         [
-          "OCTOSPIM",
-          "P1_DQS",
+          "OCTOSPIM_P1",
+          "DQS",
           10
         ],
         [
-          "RTC",
-          "OUT_ALARM",
+          "RTC_50Hz",
+          "RTC_OUT_ALARM",
           0
         ],
         [
-          "RTC",
-          "OUT_CALIB",
+          "RTC_50Hz",
+          "RTC_OUT_CALIB",
           0
         ]
       ]
@@ -1195,8 +1195,8 @@
           2
         ],
         [
-          "TIM8",
-          "BKIN2",
+          "TIM8_COMP2",
+          "TIM8_BKIN2",
           12
         ],
         [
@@ -1257,8 +1257,8 @@
           2
         ],
         [
-          "TIM8",
-          "BKIN",
+          "TIM8_COMP1",
+          "TIM8_BKIN",
           13
         ],
         [
@@ -1366,6 +1366,11 @@
           4
         ],
         [
+          "IR",
+          "OUT",
+          1
+        ],
+        [
           "SAI1",
           "D2",
           3
@@ -1465,8 +1470,8 @@
           8
         ],
         [
-          "OCTOSPIM",
-          "P1_IO4",
+          "OCTOSPIM_P1",
+          "IO4",
           10
         ],
         [
@@ -1478,6 +1483,11 @@
           "SPI2",
           "MOSI",
           3
+        ],
+        [
+          "TRACE",
+          "SYS_TRACED0",
+          0
         ]
       ]
     },
@@ -1505,6 +1515,11 @@
           "SPI3",
           "SCK",
           6
+        ],
+        [
+          "TRACE",
+          "SYS_TRACED1",
+          0
         ],
         [
           "TSC",
@@ -1539,8 +1554,8 @@
           10
         ],
         [
-          "OCTOSPIM",
-          "P1_NCS",
+          "OCTOSPIM_P1",
+          "NCS",
           5
         ],
         [
@@ -1601,6 +1616,11 @@
           6
         ],
         [
+          "TRACE",
+          "SYS_TRACED3",
+          0
+        ],
+        [
           "TSC",
           "G3_IO4",
           9
@@ -1651,8 +1671,8 @@
           1
         ],
         [
-          "OCTOSPIM",
-          "P1_IO5",
+          "OCTOSPIM_P1",
+          "IO5",
           10
         ],
         [
@@ -1678,8 +1698,8 @@
           14
         ],
         [
-          "OCTOSPIM",
-          "P1_IO6",
+          "OCTOSPIM_P1",
+          "IO6",
           10
         ],
         [
@@ -1705,8 +1725,8 @@
       "kind": "gpio",
       "af": [
         [
-          "OCTOSPIM",
-          "P1_IO7",
+          "OCTOSPIM_P1",
+          "IO7",
           10
         ],
         [
@@ -1875,6 +1895,11 @@
           6
         ],
         [
+          "OTG_FS",
+          "USB_OTG_FS_NOE",
+          10
+        ],
+        [
           "SAI2",
           "EXTCLK",
           13
@@ -1891,23 +1916,23 @@
         ],
         [
           "TIM8",
-          "BKIN2",
+          "CH4",
+          3
+        ],
+        [
+          "TIM8_COMP1",
+          "TIM8_BKIN2",
           14
         ],
         [
-          "TIM8",
-          "CH4",
-          3
+          "TRACE",
+          "SYS_TRACED0",
+          0
         ],
         [
           "TSC",
           "G4_IO4",
           9
-        ],
-        [
-          "USB_OTG_FS",
-          "NOE",
-          10
         ]
       ]
     },
@@ -2193,6 +2218,11 @@
           2
         ],
         [
+          "TRACE",
+          "SYS_TRACED2",
+          0
+        ],
+        [
           "TSC",
           "SYNC",
           9
@@ -2235,8 +2265,8 @@
           12
         ],
         [
-          "OCTOSPIM",
-          "P2_NCS",
+          "OCTOSPIM_P2",
+          "NCS",
           10
         ],
         [
@@ -2277,8 +2307,8 @@
           12
         ],
         [
-          "OCTOSPIM",
-          "P1_IO4",
+          "OCTOSPIM_P1",
+          "IO4",
           10
         ],
         [
@@ -2309,8 +2339,8 @@
           12
         ],
         [
-          "OCTOSPIM",
-          "P1_IO5",
+          "OCTOSPIM_P1",
+          "IO5",
           10
         ],
         [
@@ -2341,8 +2371,8 @@
           12
         ],
         [
-          "OCTOSPIM",
-          "P1_IO6",
+          "OCTOSPIM_P1",
+          "IO6",
           10
         ],
         [
@@ -2388,8 +2418,8 @@
           12
         ],
         [
-          "OCTOSPIM",
-          "P1_IO7",
+          "OCTOSPIM_P1",
+          "IO7",
           10
         ],
         [
@@ -2528,8 +2558,8 @@
           12
         ],
         [
-          "OCTOSPIM",
-          "P1_CLK",
+          "OCTOSPIM_P1",
+          "CLK",
           10
         ],
         [
@@ -2570,8 +2600,8 @@
           12
         ],
         [
-          "OCTOSPIM",
-          "P1_NCS",
+          "OCTOSPIM_P1",
+          "NCS",
           10
         ],
         [
@@ -2607,8 +2637,8 @@
           12
         ],
         [
-          "OCTOSPIM",
-          "P1_IO0",
+          "OCTOSPIM_P1",
+          "IO0",
           10
         ],
         [
@@ -2649,8 +2679,8 @@
           12
         ],
         [
-          "OCTOSPIM",
-          "P1_IO1",
+          "OCTOSPIM_P1",
+          "IO1",
           10
         ],
         [
@@ -2686,8 +2716,8 @@
           12
         ],
         [
-          "OCTOSPIM",
-          "P1_IO2",
+          "OCTOSPIM_P1",
+          "IO2",
           10
         ],
         [
@@ -2697,13 +2727,13 @@
         ],
         [
           "TIM1",
-          "BKIN2",
-          3
-        ],
-        [
-          "TIM1",
           "CH4",
           1
+        ],
+        [
+          "TIM1_COMP1",
+          "TIM1_BKIN2",
+          3
         ]
       ]
     },
@@ -2723,8 +2753,8 @@
           12
         ],
         [
-          "OCTOSPIM",
-          "P1_IO3",
+          "OCTOSPIM_P1",
+          "IO3",
           10
         ],
         [
@@ -2733,8 +2763,8 @@
           5
         ],
         [
-          "TIM1",
-          "BKIN",
+          "TIM1_COMP1",
+          "TIM1_BKIN",
           3
         ]
       ]
@@ -2765,6 +2795,11 @@
           2
         ],
         [
+          "TRACE",
+          "SYS_TRACECLK",
+          0
+        ],
+        [
           "TSC",
           "G7_IO1",
           9
@@ -2782,8 +2817,8 @@
           12
         ],
         [
-          "OCTOSPIM",
-          "P1_DQS",
+          "OCTOSPIM_P1",
+          "DQS",
           3
         ],
         [
@@ -2795,6 +2830,11 @@
           "TIM3",
           "CH1",
           2
+        ],
+        [
+          "TRACE",
+          "SYS_TRACED0",
+          0
         ],
         [
           "TSC",
@@ -2839,6 +2879,11 @@
           2
         ],
         [
+          "TRACE",
+          "SYS_TRACED1",
+          0
+        ],
+        [
           "TSC",
           "G7_IO3",
           9
@@ -2881,6 +2926,11 @@
           2
         ],
         [
+          "TRACE",
+          "SYS_TRACED2",
+          0
+        ],
+        [
           "TSC",
           "G7_IO4",
           9
@@ -2916,6 +2966,11 @@
           "TIM3",
           "CH4",
           2
+        ],
+        [
+          "TRACE",
+          "SYS_TRACED3",
+          0
         ]
       ]
     },
@@ -3107,9 +3162,9 @@
       "license": null
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

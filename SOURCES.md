@@ -2,14 +2,14 @@
 
 All rebuild inputs are pinned by commit. `sources.json` is the machine-readable
 copy used by `scripts/fetch.sh` and by provenance recorded in canonical output.
-Research clones live outside the repository (default
-`~/stm32-kicad-research/resources`); they are symlinked into `data/raw/`.
-`resources/` and `data/raw/` are never committed.
+Research checkouts default to `~/stm32-kicad-research/resources`;
+`scripts/fetch.sh` symlinks them into `data/raw/` or clones there if absent.
+`resources/` and `data/raw/` are gitignored and never committed.
 
 | Repo | URL | Commit | License |
 |---|---|---|---|
 | STM32_open_pin_data | https://github.com/STMicroelectronics/STM32_open_pin_data | 45c04599e2e0a788c5ed9b6218dc5a28a36041f7 | BSD-3-Clause |
-| stm32-data-generated | https://github.com/embassy-rs/stm32-data-generated | 02d8160e81533c4f627497fcd02e616aa637b59d | none stated (inherits stm32-data) |
+| modm-devices | https://github.com/modm-io/modm-devices | 738aae292ec529205f63b7047fd464efdfa310fb | MPL-2.0 |
 | platform-ststm32 | https://github.com/platformio/platform-ststm32 | c419cfe0d69d7a7bbd43ccdfbc94beaf92d0270f | Apache-2.0 |
 | Arduino_Core_STM32 | https://github.com/stm32duino/Arduino_Core_STM32 | 0bac153da08281138042177087090a120abcc971 | BSD-3-Clause (per-file) |
 | Kicad-STM32 (piit79) | https://github.com/piit79/Kicad-STM32 | a6735f09fd0b003810c872f5f54c5c9e6135c137 | none stated |
@@ -23,13 +23,14 @@ drawings are copied.
 
 ## Vendor sources (curated tier)
 
-Header pin tables and geometry for some Batch 1 third-party cards and for the
-MB1136 Nucleo-64, MB1137 and MB1364 Nucleo-144 and MB1180 Nucleo-32 boards come from the vendor's own hardware repository or user manual. They are extracted manually with
-`scripts/vendor/` (poppler's `pdftotext` is needed for the WeAct scripts) into
-`data/curated/<slug>.json`, which is committed and is the only input
-`scripts/merge.py` reads for this tier. KiCad-derived geometry takes precedence;
-curated data applies only when a board has no headers from a higher tier. The
-vendor checkouts are not fetched by `scripts/fetch.sh`.
+Header pin tables for Nucleo boards and some third-party cards come from cited
+ST user manuals or the vendor's own hardware repository. Manual transcriptions
+live in `scripts/vendor/` and write `data/curated/<slug>.json`, which is
+committed and is the only input `scripts/merge.py` reads for this tier (only
+the WeAct extraction scripts need poppler). Curated data applies only when a
+board has no headers from a higher tier; geometry is only recorded where
+explicitly measured. The vendor checkouts are not fetched by
+`scripts/fetch.sh`.
 
 | Repo | Commit | License | Boards |
 |---|---|---|---|

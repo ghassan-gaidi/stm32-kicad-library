@@ -88,8 +88,8 @@
       "kind": "gpio",
       "af": [
         [
-          "COMP6",
-          "OUT",
+          "GPCOMP6",
+          "COMP6_OUT",
           8
         ],
         [
@@ -167,9 +167,19 @@
       "kind": "debug",
       "af": [
         [
+          "IR",
+          "OUT",
+          5
+        ],
+        [
           "TIM16",
           "CH1N",
           1
+        ],
+        [
+          "TRACE",
+          "SYS_JTMS-SWDIO",
+          0
         ],
         [
           "TSC",
@@ -197,6 +207,11 @@
           "TIM1",
           "BKIN",
           6
+        ],
+        [
+          "TRACE",
+          "SYS_JTCK-SWCLK",
+          0
         ],
         [
           "TSC",
@@ -248,8 +263,8 @@
           13
         ],
         [
-          "RCC",
           "MCO",
+          "RCC_MCO",
           0
         ],
         [
@@ -514,8 +529,8 @@
           9
         ],
         [
-          "COMP2",
-          "OUT",
+          "GPCOMP2",
+          "COMP2_OUT",
           8
         ],
         [
@@ -527,6 +542,11 @@
           "I2C1",
           "SDA",
           4
+        ],
+        [
+          "IR",
+          "OUT",
+          6
         ],
         [
           "TIM17",
@@ -635,9 +655,9 @@
       "license": null
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

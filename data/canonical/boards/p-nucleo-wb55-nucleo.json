@@ -39,61 +39,361 @@
       "pin": "PA11",
       "label": "USB_DM",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "SPI1",
+          "MISO",
+          5
+        ],
+        [
+          "TIM1",
+          "BKIN2",
+          12
+        ],
+        [
+          "TIM1",
+          "CH4",
+          1
+        ],
+        [
+          "USART1",
+          "CTS",
+          7
+        ],
+        [
+          "USART1",
+          "NSS",
+          7
+        ],
+        [
+          "USB",
+          "DM",
+          10
+        ]
+      ]
     },
     {
       "pin": "PA12",
       "label": "USB_DP",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LPUART1",
+          "RX",
+          8
+        ],
+        [
+          "SPI1",
+          "MOSI",
+          5
+        ],
+        [
+          "TIM1",
+          "ETR",
+          1
+        ],
+        [
+          "USART1",
+          "DE",
+          7
+        ],
+        [
+          "USART1",
+          "RTS",
+          7
+        ],
+        [
+          "USB",
+          "DP",
+          10
+        ]
+      ]
     },
     {
       "pin": "PA13",
       "label": "JTMS",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "IR",
+          "OUT",
+          8
+        ],
+        [
+          "SAI1",
+          "SD_B",
+          13
+        ],
+        [
+          "TRACE",
+          "SYS_JTMS-SWDIO",
+          0
+        ],
+        [
+          "USB",
+          "NOE",
+          10
+        ]
+      ]
     },
     {
       "pin": "PA14",
       "label": "JTCK",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "I2C1",
+          "SMBA",
+          4
+        ],
+        [
+          "LCD",
+          "SEG5",
+          11
+        ],
+        [
+          "LPTIM1",
+          "OUT",
+          1
+        ],
+        [
+          "SAI1",
+          "FS_B",
+          13
+        ],
+        [
+          "TRACE",
+          "SYS_JTCK-SWCLK",
+          0
+        ]
+      ]
     },
     {
       "pin": "PB0",
       "label": "LD2 [Green Led]",
       "kind": "led",
-      "af": []
+      "af": [
+        [
+          "COMP1",
+          "OUT",
+          12
+        ],
+        [
+          "RF",
+          "TX_MOD_EXT_PA",
+          6
+        ]
+      ]
     },
     {
       "pin": "PB1",
       "label": "LD3 [Red Led]",
       "kind": "led",
-      "af": []
+      "af": [
+        [
+          "LPTIM2",
+          "IN1",
+          14
+        ],
+        [
+          "LPUART1",
+          "DE",
+          8
+        ],
+        [
+          "LPUART1",
+          "RTS",
+          8
+        ]
+      ]
     },
     {
       "pin": "PB3",
       "label": "JTDO",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LCD",
+          "SEG7",
+          11
+        ],
+        [
+          "SAI1",
+          "SCK_B",
+          13
+        ],
+        [
+          "SPI1",
+          "SCK",
+          5
+        ],
+        [
+          "TIM2",
+          "CH2",
+          1
+        ],
+        [
+          "TRACE",
+          "SYS_JTDO-SWO",
+          0
+        ],
+        [
+          "USART1",
+          "DE",
+          7
+        ],
+        [
+          "USART1",
+          "RTS",
+          7
+        ]
+      ]
     },
     {
       "pin": "PB5",
       "label": "LD1 [Blue Led]",
       "kind": "led",
-      "af": []
+      "af": [
+        [
+          "COMP2",
+          "OUT",
+          12
+        ],
+        [
+          "I2C1",
+          "SMBA",
+          4
+        ],
+        [
+          "LCD",
+          "SEG9",
+          11
+        ],
+        [
+          "LPTIM1",
+          "IN1",
+          1
+        ],
+        [
+          "LPUART1",
+          "TX",
+          8
+        ],
+        [
+          "SAI1",
+          "SD_B",
+          13
+        ],
+        [
+          "SPI1",
+          "MOSI",
+          5
+        ],
+        [
+          "TIM16",
+          "BKIN",
+          14
+        ],
+        [
+          "TSC",
+          "G2_IO2",
+          9
+        ],
+        [
+          "USART1",
+          "CK",
+          7
+        ]
+      ]
     },
     {
       "pin": "PB6",
       "label": "STLINK_RX",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "I2C1",
+          "SCL",
+          4
+        ],
+        [
+          "LCD",
+          "SEG6",
+          11
+        ],
+        [
+          "LPTIM1",
+          "ETR",
+          1
+        ],
+        [
+          "MCO",
+          "RCC_MCO",
+          0
+        ],
+        [
+          "SAI1",
+          "FS_B",
+          13
+        ],
+        [
+          "TIM16",
+          "CH1N",
+          14
+        ],
+        [
+          "TSC",
+          "G2_IO3",
+          9
+        ],
+        [
+          "USART1",
+          "TX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PB7",
       "label": "STLINK_TX",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "I2C1",
+          "SDA",
+          4
+        ],
+        [
+          "LCD",
+          "SEG21",
+          11
+        ],
+        [
+          "LPTIM1",
+          "IN2",
+          1
+        ],
+        [
+          "TIM1",
+          "BKIN",
+          3
+        ],
+        [
+          "TIM17",
+          "CH1N",
+          14
+        ],
+        [
+          "TSC",
+          "G2_IO4",
+          9
+        ],
+        [
+          "USART1",
+          "RX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PC13",
@@ -117,19 +417,37 @@
       "pin": "PC4",
       "label": "B1 [Push Button]",
       "kind": "button",
-      "af": []
+      "af": [
+        [
+          "LCD",
+          "SEG22",
+          11
+        ]
+      ]
     },
     {
       "pin": "PD0",
       "label": "B2 [Push Button]",
       "kind": "button",
-      "af": []
+      "af": [
+        [
+          "SPI2",
+          "NSS",
+          5
+        ]
+      ]
     },
     {
       "pin": "PD1",
       "label": "B3 [Push Button]",
       "kind": "button",
-      "af": []
+      "af": [
+        [
+          "SPI2",
+          "SCK",
+          5
+        ]
+      ]
     },
     {
       "pin": "VP_SYS_VS_Systick",
@@ -213,6 +531,11 @@
       "source": null,
       "commit": null,
       "license": null
+    },
+    "af": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

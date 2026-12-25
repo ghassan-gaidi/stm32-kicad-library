@@ -251,8 +251,8 @@
               6
             ],
             [
-              "RCC",
               "MCO",
+              "RCC_MCO",
               0
             ]
           ]
@@ -627,8 +627,8 @@
           "power": false,
           "af": [
             [
-              "RCC",
               "MCO",
+              "RCC_MCO",
               0
             ]
           ]
@@ -788,6 +788,11 @@
               "LPUART1",
               "RX",
               6
+            ],
+            [
+              "SWDIO",
+              "SYS_SWDIO",
+              0
             ]
           ]
         },
@@ -814,6 +819,11 @@
               "LPUART1",
               "TX",
               6
+            ],
+            [
+              "SWCLK",
+              "SYS_SWCLK",
+              0
             ],
             [
               "USART2",
@@ -1502,8 +1512,8 @@
               6
             ],
             [
-              "RCC",
               "MCO",
+              "RCC_MCO",
               0
             ]
           ]
@@ -1534,8 +1544,8 @@
           "power": false,
           "af": [
             [
-              "RCC",
               "MCO",
+              "RCC_MCO",
               0
             ]
           ]
@@ -1706,8 +1716,8 @@
               4
             ],
             [
-              "RCC",
               "MCO",
+              "RCC_MCO",
               2
             ],
             [
@@ -1871,6 +1881,11 @@
           "LPUART1",
           "RX",
           6
+        ],
+        [
+          "SWDIO",
+          "SYS_SWDIO",
+          0
         ]
       ]
     },
@@ -1883,6 +1898,11 @@
           "LPUART1",
           "TX",
           6
+        ],
+        [
+          "SWCLK",
+          "SYS_SWCLK",
+          0
         ],
         [
           "USART2",
@@ -2049,9 +2069,9 @@
       "license": "(c) STMicroelectronics, no license stated; factual pin assignments only"
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

@@ -165,7 +165,7 @@
           "af": [
             [
               "SPI1",
-              "I2S_WS",
+              "I2S1_WS",
               5
             ],
             [
@@ -192,7 +192,7 @@
           "af": [
             [
               "SPI5",
-              "I2S_CK",
+              "I2S5_CK",
               6
             ],
             [
@@ -275,12 +275,12 @@
             ],
             [
               "SPI1",
-              "I2S_MCK",
+              "I2S1_MCK",
               6
             ],
             [
               "SPI2",
-              "I2S_CK",
+              "I2S2_CK",
               5
             ],
             [
@@ -334,7 +334,7 @@
           "af": [
             [
               "SPI1",
-              "I2S_SD",
+              "I2S1_SD",
               5
             ],
             [
@@ -366,7 +366,7 @@
             ],
             [
               "SPI2",
-              "I2S_MCK",
+              "I2S2_MCK",
               6
             ],
             [
@@ -388,7 +388,7 @@
           "af": [
             [
               "SPI1",
-              "I2S_CK",
+              "I2S1_CK",
               5
             ],
             [
@@ -441,7 +441,7 @@
             ],
             [
               "SPI2",
-              "I2S_WS",
+              "I2S2_WS",
               5
             ],
             [
@@ -478,7 +478,7 @@
             ],
             [
               "SPI5",
-              "I2S_SD",
+              "I2S5_SD",
               6
             ],
             [
@@ -505,7 +505,7 @@
           "af": [
             [
               "SPI2",
-              "I2S_MCK",
+              "I2S2_MCK",
               5
             ],
             [
@@ -536,6 +536,11 @@
           "power": false,
           "af": [
             [
+              "SPI1",
+              "I2S_CKIN",
+              5
+            ],
+            [
               "TIM5",
               "CH3",
               2
@@ -564,7 +569,7 @@
           "af": [
             [
               "SPI5",
-              "I2S_SD",
+              "I2S5_SD",
               6
             ],
             [
@@ -606,13 +611,18 @@
             ],
             [
               "SPI1",
-              "I2S_CK",
+              "I2S1_CK",
               5
             ],
             [
               "SPI1",
               "SCK",
               5
+            ],
+            [
+              "TRACE",
+              "SYS_JTDO-SWO",
+              0
             ],
             [
               "USART1",
@@ -643,7 +653,7 @@
             ],
             [
               "SPI1",
-              "I2S_SD",
+              "I2S1_SD",
               5
             ],
             [
@@ -667,6 +677,11 @@
               "SPI1",
               "MISO",
               5
+            ],
+            [
+              "TRACE",
+              "SYS_JTRST",
+              0
             ]
           ]
         },
@@ -692,12 +707,12 @@
             ],
             [
               "SPI1",
-              "I2S_MCK",
+              "I2S1_MCK",
               6
             ],
             [
               "SPI2",
-              "I2S_CK",
+              "I2S2_CK",
               5
             ],
             [
@@ -723,8 +738,8 @@
               4
             ],
             [
-              "RCC",
-              "MCO_1",
+              "MCO",
+              "RCC_MCO_1",
               0
             ],
             [
@@ -757,6 +772,11 @@
               "TIM5",
               "CH2",
               2
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED0",
+              0
             ]
           ]
         },
@@ -773,6 +793,11 @@
               "TIM5",
               "CH3",
               2
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED1",
+              0
             ]
           ]
         },
@@ -789,6 +814,11 @@
               "TIM11",
               "CH1",
               3
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED2",
+              0
             ]
           ]
         },
@@ -807,9 +837,19 @@
               4
             ],
             [
+              "SPI1",
+              "I2S_CKIN",
+              5
+            ],
+            [
               "TIM5",
               "CH4",
               2
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED3",
+              0
             ]
           ]
         },
@@ -895,7 +935,13 @@
             "PA13"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "TRACE",
+              "SYS_JTMS-SWDIO",
+              0
+            ]
+          ]
         },
         {
           "position": 14,
@@ -915,7 +961,13 @@
             "PA14"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "TRACE",
+              "SYS_JTCK-SWCLK",
+              0
+            ]
+          ]
         },
         {
           "position": 16,
@@ -938,13 +990,18 @@
           "af": [
             [
               "SPI1",
-              "I2S_WS",
+              "I2S1_WS",
               5
             ],
             [
               "SPI1",
               "NSS",
               5
+            ],
+            [
+              "TRACE",
+              "SYS_JTDI",
+              0
             ],
             [
               "USART1",
@@ -1140,7 +1197,7 @@
           "af": [
             [
               "SPI1",
-              "I2S_WS",
+              "I2S1_WS",
               5
             ],
             [
@@ -1176,7 +1233,7 @@
           "af": [
             [
               "SPI5",
-              "I2S_CK",
+              "I2S5_CK",
               6
             ],
             [
@@ -1240,7 +1297,7 @@
             ],
             [
               "SPI2",
-              "I2S_SD",
+              "I2S2_SD",
               5
             ],
             [
@@ -1282,9 +1339,14 @@
               4
             ],
             [
-              "RCC",
-              "MCO_2",
+              "MCO",
+              "RCC_MCO_2",
               0
+            ],
+            [
+              "SPI1",
+              "I2S_CKIN",
+              5
             ]
           ]
         },
@@ -1325,7 +1387,7 @@
             ],
             [
               "SPI5",
-              "I2S_SD",
+              "I2S5_SD",
               6
             ],
             [
@@ -1351,8 +1413,13 @@
             ],
             [
               "SPI2",
-              "I2S_MCK",
+              "I2S2_MCK",
               5
+            ],
+            [
+              "TRACE",
+              "SYS_TRACECLK",
+              0
             ],
             [
               "USART6",
@@ -1382,7 +1449,7 @@
             ],
             [
               "SPI2",
-              "I2S_WS",
+              "I2S2_WS",
               5
             ],
             [
@@ -1465,7 +1532,7 @@
           "af": [
             [
               "SPI1",
-              "I2S_CK",
+              "I2S1_CK",
               5
             ],
             [
@@ -1522,7 +1589,7 @@
             ],
             [
               "SPI2",
-              "I2S_MCK",
+              "I2S2_MCK",
               6
             ],
             [
@@ -1569,7 +1636,7 @@
           "af": [
             [
               "SPI1",
-              "I2S_SD",
+              "I2S1_SD",
               5
             ],
             [
@@ -1600,7 +1667,7 @@
             ],
             [
               "SPI2",
-              "I2S_WS",
+              "I2S2_WS",
               5
             ],
             [
@@ -1670,12 +1737,12 @@
             ],
             [
               "SPI1",
-              "I2S_MCK",
+              "I2S1_MCK",
               6
             ],
             [
               "SPI2",
-              "I2S_CK",
+              "I2S2_CK",
               5
             ],
             [
@@ -1752,8 +1819,8 @@
               4
             ],
             [
-              "RCC",
-              "MCO_1",
+              "MCO",
+              "RCC_MCO_1",
               0
             ],
             [
@@ -1779,7 +1846,7 @@
           "af": [
             [
               "SPI5",
-              "I2S_WS",
+              "I2S5_WS",
               6
             ],
             [
@@ -1815,12 +1882,12 @@
             ],
             [
               "SPI1",
-              "I2S_MCK",
+              "I2S1_MCK",
               6
             ],
             [
               "SPI2",
-              "I2S_CK",
+              "I2S2_CK",
               5
             ],
             [
@@ -1845,13 +1912,13 @@
               4
             ],
             [
-              "RTC",
-              "REFIN",
+              "RTC_50Hz",
+              "RTC_REFIN",
               0
             ],
             [
               "SPI2",
-              "I2S_SD",
+              "I2S2_SD",
               5
             ],
             [
@@ -1879,6 +1946,11 @@
               "SPI1",
               "MISO",
               5
+            ],
+            [
+              "TRACE",
+              "SYS_JTRST",
+              0
             ]
           ]
         },
@@ -1929,7 +2001,7 @@
             ],
             [
               "SPI1",
-              "I2S_SD",
+              "I2S1_SD",
               5
             ],
             [
@@ -1955,7 +2027,7 @@
             ],
             [
               "SPI2",
-              "I2S_CK",
+              "I2S2_CK",
               5
             ],
             [
@@ -1991,13 +2063,18 @@
             ],
             [
               "SPI1",
-              "I2S_CK",
+              "I2S1_CK",
               5
             ],
             [
               "SPI1",
               "SCK",
               5
+            ],
+            [
+              "TRACE",
+              "SYS_JTDO-SWO",
+              0
             ],
             [
               "USART1",
@@ -2027,7 +2104,7 @@
           "af": [
             [
               "SPI5",
-              "I2S_SD",
+              "I2S5_SD",
               6
             ],
             [
@@ -2073,6 +2150,11 @@
           "power": false,
           "af": [
             [
+              "SPI1",
+              "I2S_CKIN",
+              5
+            ],
+            [
               "TIM5",
               "CH3",
               2
@@ -2108,7 +2190,7 @@
           "af": [
             [
               "SPI2",
-              "I2S_MCK",
+              "I2S2_MCK",
               5
             ],
             [
@@ -2144,19 +2226,36 @@
       "pin": "PA13",
       "label": "TMS",
       "kind": "debug",
-      "af": []
+      "af": [
+        [
+          "TRACE",
+          "SYS_JTMS-SWDIO",
+          0
+        ]
+      ]
     },
     {
       "pin": "PA14",
       "label": "TCK",
       "kind": "debug",
-      "af": []
+      "af": [
+        [
+          "TRACE",
+          "SYS_JTCK-SWCLK",
+          0
+        ]
+      ]
     },
     {
       "pin": "PA2",
       "label": "USART_TX",
       "kind": "uart",
       "af": [
+        [
+          "SPI1",
+          "I2S_CKIN",
+          5
+        ],
         [
           "TIM5",
           "CH3",
@@ -2181,7 +2280,7 @@
       "af": [
         [
           "SPI2",
-          "I2S_MCK",
+          "I2S2_MCK",
           5
         ],
         [
@@ -2208,7 +2307,7 @@
       "af": [
         [
           "SPI1",
-          "I2S_CK",
+          "I2S1_CK",
           5
         ],
         [
@@ -2235,13 +2334,18 @@
         ],
         [
           "SPI1",
-          "I2S_CK",
+          "I2S1_CK",
           5
         ],
         [
           "SPI1",
           "SCK",
           5
+        ],
+        [
+          "TRACE",
+          "SYS_JTDO-SWO",
+          0
         ],
         [
           "USART1",
@@ -2344,9 +2448,9 @@
       "license": "(c) STMicroelectronics, no license stated; factual pin assignments only"
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

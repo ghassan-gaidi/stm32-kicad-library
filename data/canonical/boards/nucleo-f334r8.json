@@ -520,8 +520,8 @@
               9
             ],
             [
-              "COMP2",
-              "OUT",
+              "GPCOMP2",
+              "COMP2_OUT",
               8
             ],
             [
@@ -533,6 +533,11 @@
               "I2C1",
               "SDA",
               4
+            ],
+            [
+              "IR",
+              "OUT",
+              6
             ],
             [
               "TIM17",
@@ -641,8 +646,8 @@
           "power": false,
           "af": [
             [
-              "COMP2",
-              "OUT",
+              "GPCOMP2",
+              "COMP2_OUT",
               8
             ],
             [
@@ -678,8 +683,8 @@
           "power": false,
           "af": [
             [
-              "COMP6",
-              "OUT",
+              "GPCOMP6",
+              "COMP6_OUT",
               8
             ],
             [
@@ -748,6 +753,11 @@
               "TIM3",
               "ETR",
               10
+            ],
+            [
+              "TRACE",
+              "SYS_JTDO-TRACESWO",
+              0
             ],
             [
               "TSC",
@@ -844,6 +854,11 @@
               2
             ],
             [
+              "TRACE",
+              "SYS_NJTRST",
+              0
+            ],
+            [
               "TSC",
               "G5_IO2",
               3
@@ -903,8 +918,8 @@
               13
             ],
             [
-              "RCC",
               "MCO",
+              "RCC_MCO",
               0
             ],
             [
@@ -1082,9 +1097,19 @@
           "power": false,
           "af": [
             [
+              "IR",
+              "OUT",
+              5
+            ],
+            [
               "TIM16",
               "CH1N",
               1
+            ],
+            [
+              "TRACE",
+              "SYS_JTMS-SWDIO",
+              0
             ],
             [
               "TSC",
@@ -1126,6 +1151,11 @@
               "TIM1",
               "BKIN",
               6
+            ],
+            [
+              "TRACE",
+              "SYS_JTCK-SWCLK",
+              0
             ],
             [
               "TSC",
@@ -1187,6 +1217,11 @@
               "TIM2",
               "ETR",
               1
+            ],
+            [
+              "TRACE",
+              "SYS_JTDI",
+              0
             ],
             [
               "TSC",
@@ -1659,8 +1694,8 @@
           "power": false,
           "af": [
             [
-              "COMP6",
-              "OUT",
+              "GPCOMP6",
+              "COMP6_OUT",
               7
             ],
             [
@@ -1690,8 +1725,8 @@
               9
             ],
             [
-              "COMP2",
-              "OUT",
+              "GPCOMP2",
+              "COMP2_OUT",
               8
             ],
             [
@@ -1703,6 +1738,11 @@
               "I2C1",
               "SDA",
               4
+            ],
+            [
+              "IR",
+              "OUT",
+              6
             ],
             [
               "TIM17",
@@ -1824,8 +1864,8 @@
               9
             ],
             [
-              "COMP2",
-              "OUT",
+              "GPCOMP2",
+              "COMP2_OUT",
               8
             ],
             [
@@ -2189,8 +2229,8 @@
               13
             ],
             [
-              "RCC",
               "MCO",
+              "RCC_MCO",
               0
             ],
             [
@@ -2215,8 +2255,8 @@
           "power": false,
           "af": [
             [
-              "COMP4",
-              "OUT",
+              "GPCOMP4",
+              "COMP4_OUT",
               8
             ],
             [
@@ -2336,6 +2376,11 @@
               "TIM3",
               "CH1",
               2
+            ],
+            [
+              "TRACE",
+              "SYS_NJTRST",
+              0
             ],
             [
               "TSC",
@@ -2502,6 +2547,11 @@
               10
             ],
             [
+              "TRACE",
+              "SYS_JTDO-TRACESWO",
+              0
+            ],
+            [
               "TSC",
               "G5_IO1",
               3
@@ -2533,8 +2583,8 @@
           "power": false,
           "af": [
             [
-              "COMP6",
-              "OUT",
+              "GPCOMP6",
+              "COMP6_OUT",
               8
             ],
             [
@@ -2600,8 +2650,8 @@
           "power": false,
           "af": [
             [
-              "COMP2",
-              "OUT",
+              "GPCOMP2",
+              "COMP2_OUT",
               8
             ],
             [
@@ -2683,9 +2733,19 @@
       "kind": "debug",
       "af": [
         [
+          "IR",
+          "OUT",
+          5
+        ],
+        [
           "TIM16",
           "CH1N",
           1
+        ],
+        [
+          "TRACE",
+          "SYS_JTMS-SWDIO",
+          0
         ],
         [
           "TSC",
@@ -2715,6 +2775,11 @@
           6
         ],
         [
+          "TRACE",
+          "SYS_JTCK-SWCLK",
+          0
+        ],
+        [
           "TSC",
           "G4_IO4",
           3
@@ -2732,8 +2797,8 @@
       "kind": "uart",
       "af": [
         [
-          "COMP2",
-          "OUT",
+          "GPCOMP2",
+          "COMP2_OUT",
           8
         ],
         [
@@ -2841,6 +2906,11 @@
           "TIM3",
           "ETR",
           10
+        ],
+        [
+          "TRACE",
+          "SYS_JTDO-TRACESWO",
+          0
         ],
         [
           "TSC",
@@ -2954,9 +3024,9 @@
       "license": "(c) STMicroelectronics, no license stated; factual pin assignments only"
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

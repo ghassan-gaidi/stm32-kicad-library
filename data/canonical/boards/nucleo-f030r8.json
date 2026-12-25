@@ -120,8 +120,13 @@
           "power": false,
           "af": [
             [
-              "RTC",
-              "TAMP2",
+              "MCO",
+              "RTC_TAMP2",
+              0
+            ],
+            [
+              "MCO",
+              "SYS_WKUP1",
               0
             ],
             [
@@ -269,8 +274,8 @@
           "power": false,
           "af": [
             [
-              "TIM3",
-              "CH2",
+              "MCO",
+              "TIM3_CH2",
               0
             ]
           ]
@@ -423,6 +428,11 @@
               "I2C1",
               "SDA",
               1
+            ],
+            [
+              "IR",
+              "OUT",
+              0
             ],
             [
               "TIM17",
@@ -628,8 +638,8 @@
           "power": false,
           "af": [
             [
-              "RCC",
               "MCO",
+              "RCC_MCO",
               0
             ],
             [
@@ -689,8 +699,8 @@
           "power": false,
           "af": [
             [
-              "TIM3",
-              "ETR",
+              "MCO",
+              "TIM3_ETR",
               0
             ]
           ]
@@ -781,7 +791,13 @@
             "PA13"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "IR",
+              "OUT",
+              1
+            ]
+          ]
         },
         {
           "position": 14,
@@ -802,6 +818,11 @@
           ],
           "power": false,
           "af": [
+            [
+              "MCO",
+              "SYS_SWCLK",
+              0
+            ],
             [
               "USART2",
               "TX",
@@ -964,8 +985,13 @@
           "power": false,
           "af": [
             [
-              "RTC",
-              "TAMP2",
+              "MCO",
+              "RTC_TAMP2",
+              0
+            ],
+            [
+              "MCO",
+              "SYS_WKUP1",
               0
             ],
             [
@@ -1132,8 +1158,8 @@
           "power": false,
           "af": [
             [
-              "TIM3",
-              "CH4",
+              "MCO",
+              "TIM3_CH4",
               0
             ]
           ]
@@ -1185,8 +1211,8 @@
           "power": false,
           "af": [
             [
-              "TIM3",
-              "CH1",
+              "MCO",
+              "TIM3_CH1",
               0
             ]
           ]
@@ -1204,6 +1230,11 @@
               "I2C1",
               "SDA",
               1
+            ],
+            [
+              "IR",
+              "OUT",
+              0
             ],
             [
               "TIM17",
@@ -1461,8 +1492,8 @@
           "power": false,
           "af": [
             [
-              "TIM3",
-              "CH2",
+              "MCO",
+              "TIM3_CH2",
               0
             ]
           ]
@@ -1523,8 +1554,8 @@
           "power": false,
           "af": [
             [
-              "RCC",
               "MCO",
+              "RCC_MCO",
               0
             ],
             [
@@ -1591,8 +1622,8 @@
           "power": false,
           "af": [
             [
-              "RTC",
-              "REFIN",
+              "MCO",
+              "RTC_REFIN",
               0
             ],
             [
@@ -1848,13 +1879,24 @@
       "pin": "PA13",
       "label": "TMS",
       "kind": "debug",
-      "af": []
+      "af": [
+        [
+          "IR",
+          "OUT",
+          1
+        ]
+      ]
     },
     {
       "pin": "PA14",
       "label": "TCK",
       "kind": "debug",
       "af": [
+        [
+          "MCO",
+          "SYS_SWCLK",
+          0
+        ],
         [
           "USART2",
           "TX",
@@ -1996,9 +2038,9 @@
       "license": "(c) STMicroelectronics, no license stated; factual pin assignments only"
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

@@ -8,27 +8,27 @@
 
 | Position | Pin | Silkscreen | Arduino | Power | AF |
 |---|---|---|---|---|---|
-|  | PA0 | STTS22H_INT |  |  |  |
-|  | PA1 | STMOD+_RESET |  |  |  |
-|  | PA10 | STMOD+_UART1_RX |  |  |  |
-|  | PA11 | STMOD+_UART1_CTS |  |  |  |
-|  | PA12 | STMOD+_UART1_RTS |  |  |  |
-|  | PA13 |  |  |  |  |
-|  | PA14 |  |  |  |  |
-|  | PA2 | STMOD+_GPIO4 |  |  |  |
-|  | PA3 | STMOD+_ADC |  |  |  |
-|  | PA4 | STMOD+_SPI1_NSS |  |  |  |
-|  | PA5 | STMOD+_SPI1_SCK |  |  |  |
-|  | PA6 | STMOD+_SPI1_MISOP |  |  |  |
-|  | PA7 | STMOD+_SPI1_MOSIP |  |  |  |
-|  | PA8 | ISM330DLC_INT1 |  |  |  |
-|  | PA9 | STMOD+_UART1_TX |  |  |  |
-|  | PB0 | USER_LED |  |  |  |
-|  | PB1 | BUTTON_USER1 |  |  |  |
-|  | PB2 | STMOD+_GPIO1 |  |  |  |
-|  | PB4 | STMOD+_GPIO3 |  |  |  |
-|  | PB5 | STMOD+_GPIO2 |  |  |  |
-|  | PB6 |  |  |  |  |
-|  | PB7 |  |  |  |  |
-|  | PB8 | STMOD+_INT |  |  |  |
+|  | PA0 | STTS22H_INT |  |  | COMP1:OUT:12;TIM2:CH1:1;TIM2:ETR:14 |
+|  | PA1 | STMOD+_RESET |  |  | I2C1:SMBA:4;SPI1:SCK:5;TIM2:CH2:1 |
+|  | PA10 | STMOD+_UART1_RX |  |  | I2C1:SDA:4;TIM1:CH3:1;TSC:G7_IO2:9;USART1:RX:7 |
+|  | PA11 | STMOD+_UART1_CTS |  |  | SPI1:MISO:5;TIM1:BKIN2:2;TIM1:CH4:1;USART1:CTS:7;USART1:NSS:7 |
+|  | PA12 | STMOD+_UART1_RTS |  |  | LPUART1:RX:8;SPI1:MOSI:5;TIM1:ETR:1;USART1:DE:7;USART1:RTS:7 |
+|  | PA13 |  |  |  | SPI1:MOSI:5;TRACE:SYS_JTMS-SWDIO:0;TSC:G7_IO1:9 |
+|  | PA14 |  |  |  | I2C1:SMBA:4;LPTIM1:OUT:1;SPI1:NSS:5;TRACE:SYS_JTCK-SWCLK:0 |
+|  | PA2 | STMOD+_GPIO4 |  |  | LPUART1:TX:8;LSCO:RCC_LSCO:0;TIM2:CH3:1 |
+|  | PA3 | STMOD+_ADC |  |  | LPUART1:RX:8;TIM2:CH4:1 |
+|  | PA4 | STMOD+_SPI1_NSS |  |  | LPTIM2:OUT:14;SPI1:NSS:5 |
+|  | PA5 | STMOD+_SPI1_SCK |  |  | LPTIM2:ETR:14;SPI1:MOSI:4;SPI1:SCK:5;TIM2:CH1:1;TIM2:ETR:2 |
+|  | PA6 | STMOD+_SPI1_MISOP |  |  | LPUART1:CTS:8;SPI1:MISO:5;TIM1:BKIN:1 |
+|  | PA7 | STMOD+_SPI1_MOSIP |  |  | SPI1:MOSI:5;TIM1:CH1N:1 |
+|  | PA8 | ISM330DLC_INT1 |  |  | LPTIM2:OUT:14;MCO:RCC_MCO:0;TIM1:CH1:1;USART1:CK:7 |
+|  | PA9 | STMOD+_UART1_TX |  |  | I2C1:SCL:4;TIM1:CH2:1;USART1:TX:7 |
+|  | PB0 | USER_LED |  |  | COMP1:OUT:12;RF:TX_MOD_EXT_PA:6 |
+|  | PB1 | BUTTON_USER1 |  |  | LPTIM2:IN1:14;LPUART1:DE:8;LPUART1:RTS:8 |
+|  | PB2 | STMOD+_GPIO1 |  |  | LPTIM1:OUT:1;RTC_OUT:RTC_OUT:0;SPI1:NSS:5 |
+|  | PB4 | STMOD+_GPIO3 |  |  | SPI1:MISO:5;TRACE:SYS_JTRST:0;TSC:G2_IO1:9;USART1:CTS:7;USART1:NSS:7 |
+|  | PB5 | STMOD+_GPIO2 |  |  | I2C1:SMBA:4;LPTIM1:IN1:1;LPUART1:TX:8;SPI1:MOSI:5;TSC:G2_IO2:9;USART1:CK:7 |
+|  | PB6 |  |  |  | I2C1:SCL:4;LPTIM1:ETR:1;MCO:RCC_MCO:0;SPI1:NSS:5;TSC:G2_IO3:9;USART1:TX:7 |
+|  | PB7 |  |  |  | I2C1:SDA:4;LPTIM1:IN2:1;TIM1:BKIN:3;TIM1:CH3:12;TSC:G2_IO4:9;USART1:RX:7 |
+|  | PB8 | STMOD+_INT |  |  | I2C1:SCL:4;TIM1:CH2N:1;TSC:G7_IO3:9 |
 |  | VP_SYS_VS_Systick |  |  |  |  |

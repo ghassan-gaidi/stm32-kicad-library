@@ -362,8 +362,8 @@
               11
             ],
             [
-              "RCC",
               "MCO",
+              "RCC_MCO",
               0
             ],
             [
@@ -700,6 +700,11 @@
               3
             ],
             [
+              "IR",
+              "OUT",
+              1
+            ],
+            [
               "LCD",
               "COM3",
               11
@@ -888,8 +893,8 @@
               11
             ],
             [
-              "RCC",
-              "MCO_2",
+              "MCO2",
+              "RCC_MCO2",
               3
             ],
             [
@@ -1188,13 +1193,13 @@
               14
             ],
             [
-              "RCC",
               "MCO",
+              "RCC_MCO",
               0
             ],
             [
-              "RCC",
-              "MCO_2",
+              "MCO2",
+              "RCC_MCO2",
               3
             ],
             [
@@ -1497,9 +1502,19 @@
           "power": false,
           "af": [
             [
+              "IR",
+              "OUT",
+              1
+            ],
+            [
               "LCD",
               "SEG40",
               11
+            ],
+            [
+              "MCO2",
+              "DEBUG_JTMS-SWDIO",
+              0
             ],
             [
               "TSC",
@@ -1541,6 +1556,11 @@
               "LPTIM1",
               "CH1",
               1
+            ],
+            [
+              "MCO2",
+              "DEBUG_JTCK-SWCLK",
+              0
             ],
             [
               "TSC",
@@ -1795,13 +1815,13 @@
           "power": false,
           "af": [
             [
-              "RCC",
-              "OSC32_EN",
+              "MCO2",
+              "RCC_OSC32_EN",
               0
             ],
             [
-              "RCC",
-              "OSC_EN",
+              "OSC",
+              "RCC_OSC_EN",
               1
             ]
           ]
@@ -2056,8 +2076,8 @@
               1
             ],
             [
-              "RCC",
-              "MCO_2",
+              "MCO2",
+              "RCC_MCO2",
               0
             ],
             [
@@ -2299,6 +2319,11 @@
               "I2C2",
               "SDA",
               3
+            ],
+            [
+              "IR",
+              "OUT",
+              1
             ],
             [
               "LCD",
@@ -2880,8 +2905,8 @@
               11
             ],
             [
-              "RCC",
               "MCO",
+              "RCC_MCO",
               0
             ],
             [
@@ -2952,13 +2977,13 @@
               14
             ],
             [
-              "RCC",
               "MCO",
+              "RCC_MCO",
               0
             ],
             [
-              "RCC",
-              "MCO_2",
+              "MCO2",
+              "RCC_MCO2",
               3
             ],
             [
@@ -3491,8 +3516,8 @@
               11
             ],
             [
-              "RCC",
-              "MCO_2",
+              "MCO2",
+              "RCC_MCO2",
               3
             ],
             [
@@ -3821,6 +3846,11 @@
           3
         ],
         [
+          "IR",
+          "OUT",
+          1
+        ],
+        [
           "LCD",
           "COM3",
           11
@@ -3876,13 +3906,13 @@
       "kind": "gpio",
       "af": [
         [
-          "RCC",
-          "OSC32_EN",
+          "MCO2",
+          "RCC_OSC32_EN",
           0
         ],
         [
-          "RCC",
-          "OSC_EN",
+          "OSC",
+          "RCC_OSC_EN",
           1
         ]
       ]
@@ -3975,9 +4005,9 @@
       "license": "(c) STMicroelectronics, no license stated; factual pin assignments only"
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

@@ -140,6 +140,11 @@
           14
         ],
         [
+          "RF",
+          "ANTSW1",
+          11
+        ],
+        [
           "TIM1",
           "CH1",
           1
@@ -160,6 +165,16 @@
           "COMP2",
           "OUT",
           12
+        ],
+        [
+          "PTA",
+          "STATUS",
+          10
+        ],
+        [
+          "RF",
+          "ANTSW0",
+          11
         ],
         [
           "SPI1",
@@ -201,14 +216,19 @@
       "kind": "gpio",
       "af": [
         [
+          "CSLEEP",
+          "PWR_CSLEEP",
+          0
+        ],
+        [
           "LPTIM2",
           "ETR",
           14
         ],
         [
-          "PWR",
-          "CSLEEP",
-          0
+          "SAI1",
+          "AUDIOCLK",
+          13
         ],
         [
           "SAI1",
@@ -248,14 +268,14 @@
       "kind": "gpio",
       "af": [
         [
+          "CSTOP",
+          "PWR_CSTOP",
+          0
+        ],
+        [
           "I2C3",
           "SCL",
           4
-        ],
-        [
-          "PWR",
-          "CSTOP",
-          0
         ],
         [
           "SAI1",
@@ -342,8 +362,8 @@
           2
         ],
         [
-          "RCC",
           "MCO",
+          "RCC_MCO",
           0
         ],
         [
@@ -475,8 +495,8 @@
       "kind": "gpio",
       "af": [
         [
-          "RTC",
-          "REFIN",
+          "RTC_50Hz",
+          "RTC_REFIN",
           0
         ],
         [
@@ -522,6 +542,16 @@
           8
         ],
         [
+          "PTA",
+          "GRANT",
+          10
+        ],
+        [
+          "RF",
+          "EXTPABYP",
+          11
+        ],
+        [
           "TIM1",
           "BKIN2",
           1
@@ -552,6 +582,11 @@
           "I2C3",
           "SCL",
           6
+        ],
+        [
+          "RF",
+          "ANTSW2",
+          11
         ],
         [
           "TIM1",
@@ -715,7 +750,18 @@
       "pin": "PH3-BOOT0",
       "label": "CS_DISP",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "PTA",
+          "GRANT",
+          10
+        ],
+        [
+          "RF",
+          "EXTPABYP",
+          11
+        ]
+      ]
     },
     {
       "pin": "VP_CORTEX_M33_NS_VS_Hclk",
@@ -805,9 +851,9 @@
       "license": null
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

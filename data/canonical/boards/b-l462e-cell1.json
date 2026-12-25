@@ -108,11 +108,6 @@
       "kind": "gpio",
       "af": [
         [
-          "CRS",
-          "SYNC",
-          10
-        ],
-        [
           "I2C1",
           "SDA",
           4
@@ -131,6 +126,11 @@
           "USART1",
           "RX",
           7
+        ],
+        [
+          "USB_FS",
+          "CRS_SYNC",
+          10
         ]
       ]
     },
@@ -150,6 +150,11 @@
           6
         ],
         [
+          "COMP1",
+          "TIM1_BKIN2_COMP1",
+          12
+        ],
+        [
           "SPI1",
           "MISO",
           5
@@ -158,11 +163,6 @@
           "TIM1",
           "BKIN2",
           2
-        ],
-        [
-          "TIM1",
-          "BKIN2_COMP1",
-          12
         ],
         [
           "TIM1",
@@ -175,8 +175,8 @@
           7
         ],
         [
-          "USB",
-          "DM",
+          "USB_FS",
+          "USB_DM",
           10
         ]
       ]
@@ -212,8 +212,8 @@
           7
         ],
         [
-          "USB",
-          "DP",
+          "USB_FS",
+          "USB_DP",
           10
         ]
       ]
@@ -385,6 +385,11 @@
           6
         ],
         [
+          "COMP2",
+          "TIM1_BKIN_COMP2",
+          12
+        ],
+        [
           "LPUART1",
           "CTS",
           8
@@ -403,11 +408,6 @@
           "TIM1",
           "BKIN",
           1
-        ],
-        [
-          "TIM1",
-          "BKIN_COMP2",
-          12
         ],
         [
           "TIM16",
@@ -484,8 +484,8 @@
           14
         ],
         [
-          "RCC",
           "MCO",
+          "RCC_MCO",
           0
         ],
         [
@@ -786,14 +786,14 @@
           1
         ],
         [
-          "TIM1",
-          "BKIN_COMP2",
-          3
-        ],
-        [
           "TIM15",
           "BKIN",
           14
+        ],
+        [
+          "TIM1_COMP2",
+          "TIM1_BKIN_COMP2",
+          3
         ],
         [
           "TSC",
@@ -927,8 +927,8 @@
           6
         ],
         [
-          "RTC",
-          "REFIN",
+          "RTC_50Hz",
+          "RTC_REFIN",
           0
         ],
         [
@@ -979,13 +979,13 @@
           1
         ],
         [
-          "RTC",
-          "OUT_ALARM",
+          "RTC_50Hz",
+          "RTC_OUT_ALARM",
           0
         ],
         [
-          "RTC",
-          "OUT_CALIB",
+          "RTC_50Hz",
+          "RTC_OUT_CALIB",
           0
         ]
       ]
@@ -1196,6 +1196,11 @@
           4
         ],
         [
+          "IR",
+          "OUT",
+          1
+        ],
+        [
           "SAI1",
           "FS_A",
           13
@@ -1268,6 +1273,11 @@
           "LPUART1",
           "TX",
           8
+        ],
+        [
+          "TRACE",
+          "SYS_TRACED0",
+          0
         ]
       ]
     },
@@ -1285,6 +1295,11 @@
           "SPI3",
           "SCK",
           6
+        ],
+        [
+          "TRACE",
+          "SYS_TRACED1",
+          0
         ],
         [
           "TSC",
@@ -1349,6 +1364,11 @@
           "SPI3",
           "MOSI",
           6
+        ],
+        [
+          "TRACE",
+          "SYS_TRACED3",
+          0
         ],
         [
           "TSC",
@@ -1523,8 +1543,8 @@
           9
         ],
         [
-          "USB",
-          "NOE",
+          "USB_FS",
+          "USB_NOE",
           10
         ]
       ]
@@ -1543,6 +1563,11 @@
           "TIM3",
           "ETR",
           2
+        ],
+        [
+          "TRACE",
+          "SYS_TRACED2",
+          0
         ],
         [
           "TSC",
@@ -1665,9 +1690,9 @@
       "license": null
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

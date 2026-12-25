@@ -52,7 +52,7 @@
             ],
             [
               "SPI2",
-              "I2S_MCK",
+              "I2S2_MCK",
               5
             ],
             [
@@ -135,13 +135,18 @@
           "power": false,
           "af": [
             [
-              "RTC",
-              "REFIN",
+              "OTG_HS_FS",
+              "USB_OTG_HS_DP",
+              12
+            ],
+            [
+              "RTC_50Hz",
+              "RTC_REFIN",
               0
             ],
             [
               "SPI2",
-              "I2S_SD",
+              "I2S2_SD",
               5
             ],
             [
@@ -163,11 +168,6 @@
               "TIM8",
               "CH3N",
               3
-            ],
-            [
-              "USB_OTG_HS",
-              "DP",
-              12
             ]
           ]
         },
@@ -208,7 +208,7 @@
             ],
             [
               "SPI2",
-              "I2S_WS",
+              "I2S2_WS",
               5
             ],
             [
@@ -249,8 +249,13 @@
               9
             ],
             [
+              "OTG_HS",
+              "USB_OTG_HS_ULPI_D6",
+              10
+            ],
+            [
               "SPI2",
-              "I2S_CK",
+              "I2S2_CK",
               5
             ],
             [
@@ -267,11 +272,6 @@
               "USART3",
               "CTS",
               7
-            ],
-            [
-              "USB_OTG_HS",
-              "ULPI_D6",
-              10
             ]
           ]
         },
@@ -306,13 +306,23 @@
               4
             ],
             [
+              "OTG_HS",
+              "USB_OTG_HS_ULPI_D5",
+              10
+            ],
+            [
+              "OTG_HS_FS",
+              "USB_OTG_HS_ID",
+              12
+            ],
+            [
               "SAI1",
               "SCK_B",
               6
             ],
             [
               "SPI2",
-              "I2S_WS",
+              "I2S2_WS",
               5
             ],
             [
@@ -329,16 +339,6 @@
               "USART3",
               "CK",
               7
-            ],
-            [
-              "USB_OTG_HS",
-              "ID",
-              12
-            ],
-            [
-              "USB_OTG_HS",
-              "ULPI_D5",
-              10
             ]
           ]
         },
@@ -369,7 +369,7 @@
             ],
             [
               "SPI1",
-              "I2S_WS",
+              "I2S1_WS",
               5
             ],
             [
@@ -379,7 +379,7 @@
             ],
             [
               "SPI3",
-              "I2S_WS",
+              "I2S3_WS",
               6
             ],
             [
@@ -396,6 +396,11 @@
               "TIM2",
               "ETR",
               1
+            ],
+            [
+              "TRACE",
+              "SYS_JTDI",
+              0
             ],
             [
               "UART4",
@@ -415,8 +420,13 @@
           "power": false,
           "af": [
             [
+              "OTG_HS",
+              "USB_OTG_HS_ULPI_CK",
+              10
+            ],
+            [
               "SPI1",
-              "I2S_CK",
+              "I2S1_CK",
               5
             ],
             [
@@ -438,11 +448,6 @@
               "TIM8",
               "CH1N",
               3
-            ],
-            [
-              "USB_OTG_HS",
-              "ULPI_CK",
-              10
             ]
           ]
         },
@@ -472,13 +477,13 @@
               12
             ],
             [
-              "SPDIFRX1",
+              "SPDIFRX",
               "IN1",
               7
             ],
             [
               "SPI2",
-              "I2S_CK",
+              "I2S2_CK",
               5
             ],
             [
@@ -488,7 +493,7 @@
             ],
             [
               "SPI3",
-              "I2S_MCK",
+              "I2S3_MCK",
               6
             ],
             [
@@ -530,7 +535,7 @@
             ],
             [
               "SPI2",
-              "I2S_MCK",
+              "I2S2_MCK",
               6
             ],
             [
@@ -586,8 +591,13 @@
               4
             ],
             [
+              "OTG_HS",
+              "USB_OTG_HS_ULPI_D7",
+              10
+            ],
+            [
               "SPI1",
-              "I2S_SD",
+              "I2S1_SD",
               5
             ],
             [
@@ -597,7 +607,7 @@
             ],
             [
               "SPI3",
-              "I2S_SD",
+              "I2S3_SD",
               6
             ],
             [
@@ -609,11 +619,6 @@
               "TIM3",
               "CH2",
               2
-            ],
-            [
-              "USB_OTG_HS",
-              "ULPI_D7",
-              10
             ]
           ]
         },
@@ -646,7 +651,7 @@
             ],
             [
               "SPI1",
-              "I2S_CK",
+              "I2S1_CK",
               5
             ],
             [
@@ -656,7 +661,7 @@
             ],
             [
               "SPI3",
-              "I2S_CK",
+              "I2S3_CK",
               6
             ],
             [
@@ -668,6 +673,11 @@
               "TIM2",
               "CH2",
               1
+            ],
+            [
+              "TRACE",
+              "SYS_JTDO-SWO",
+              0
             ]
           ]
         },
@@ -724,8 +734,13 @@
               13
             ],
             [
+              "OTG_HS_FS",
+              "USB_OTG_HS_SOF",
+              12
+            ],
+            [
               "SPI1",
-              "I2S_WS",
+              "I2S1_WS",
               5
             ],
             [
@@ -735,7 +750,7 @@
             ],
             [
               "SPI3",
-              "I2S_WS",
+              "I2S3_WS",
               6
             ],
             [
@@ -747,11 +762,6 @@
               "USART2",
               "CK",
               7
-            ],
-            [
-              "USB_OTG_HS",
-              "SOF",
-              12
             ]
           ]
         },
@@ -809,7 +819,7 @@
             ],
             [
               "SPI2",
-              "I2S_WS",
+              "I2S2_WS",
               7
             ],
             [
@@ -826,6 +836,11 @@
               "TIM3",
               "CH1",
               2
+            ],
+            [
+              "TRACE",
+              "SYS_JTRST",
+              0
             ]
           ]
         },
@@ -890,6 +905,11 @@
               3
             ],
             [
+              "TRACE",
+              "SYS_TRACED0",
+              0
+            ],
+            [
               "UART5",
               "RTS",
               7
@@ -932,19 +952,24 @@
               4
             ],
             [
-              "QUADSPI",
-              "BK1_IO0",
-              9
+              "MCO",
+              "RCC_MCO_2",
+              0
             ],
             [
-              "RCC",
-              "MCO_2",
-              0
+              "QSPI",
+              "QUADSPI_BK1_IO0",
+              9
             ],
             [
               "SDIO",
               "D1",
               12
+            ],
+            [
+              "SPI1",
+              "I2S_CKIN",
+              5
             ],
             [
               "TIM3",
@@ -989,8 +1014,8 @@
               13
             ],
             [
-              "QUADSPI",
-              "BK1_IO1",
+              "QSPI",
+              "QUADSPI_BK1_IO1",
               9
             ],
             [
@@ -1000,7 +1025,7 @@
             ],
             [
               "SPI3",
-              "I2S_CK",
+              "I2S3_CK",
               6
             ],
             [
@@ -1046,8 +1071,8 @@
               13
             ],
             [
-              "QUADSPI",
-              "BK2_NCS",
+              "QSPI",
+              "QUADSPI_BK2_NCS",
               9
             ],
             [
@@ -1109,7 +1134,7 @@
             ],
             [
               "SPI3",
-              "I2S_SD",
+              "I2S3_SD",
               6
             ],
             [
@@ -1241,6 +1266,11 @@
           "power": false,
           "af": [
             [
+              "OTG_HS",
+              "USB_OTG_HS_ULPI_D0",
+              10
+            ],
+            [
               "SAI1",
               "FS_A",
               6
@@ -1264,11 +1294,6 @@
               "USART2",
               "RX",
               7
-            ],
-            [
-              "USB_OTG_HS",
-              "ULPI_D0",
-              10
             ]
           ]
         },
@@ -1288,7 +1313,7 @@
               12
             ],
             [
-              "SPDIFRX1",
+              "SPDIFRX",
               "IN0",
               8
             ],
@@ -1315,14 +1340,14 @@
               12
             ],
             [
+              "OTG_HS",
+              "USB_OTG_HS_ULPI_STP",
+              10
+            ],
+            [
               "SAI1",
               "MCLK_B",
               6
-            ],
-            [
-              "USB_OTG_HS",
-              "ULPI_STP",
-              10
             ]
           ]
         },
@@ -1353,7 +1378,7 @@
             ],
             [
               "SPI3",
-              "I2S_SD",
+              "I2S3_SD",
               5
             ],
             [
@@ -1384,19 +1409,19 @@
               12
             ],
             [
+              "OTG_HS",
+              "USB_OTG_HS_ULPI_NXT",
+              10
+            ],
+            [
               "SPI2",
-              "I2S_SD",
+              "I2S2_SD",
               5
             ],
             [
               "SPI2",
               "MOSI",
               5
-            ],
-            [
-              "USB_OTG_HS",
-              "ULPI_NXT",
-              10
             ]
           ]
         },
@@ -1494,19 +1519,24 @@
               12
             ],
             [
-              "QUADSPI",
-              "CLK",
+              "QSPI",
+              "QUADSPI_CLK",
               9
             ],
             [
               "SPI2",
-              "I2S_CK",
+              "I2S2_CK",
               5
             ],
             [
               "SPI2",
               "SCK",
               5
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED1",
+              0
             ],
             [
               "USART2",
@@ -1564,8 +1594,8 @@
               12
             ],
             [
-              "QUADSPI",
-              "BK1_IO2",
+              "QSPI",
+              "QUADSPI_BK1_IO2",
               9
             ],
             [
@@ -1577,6 +1607,11 @@
               "SPI4",
               "SCK",
               5
+            ],
+            [
+              "TRACE",
+              "SYS_TRACECLK",
+              0
             ]
           ]
         },
@@ -1620,6 +1655,11 @@
               "SPI4",
               "NSS",
               5
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED1",
+              0
             ]
           ]
         },
@@ -1679,6 +1719,11 @@
               "TIM9",
               "CH1",
               3
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED2",
+              0
             ]
           ]
         },
@@ -1738,6 +1783,11 @@
               "TIM9",
               "CH2",
               3
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED3",
+              0
             ]
           ]
         },
@@ -1782,6 +1832,11 @@
               "SAI1",
               "SD_B",
               6
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED0",
+              0
             ]
           ]
         },
@@ -1806,8 +1861,8 @@
           "power": false,
           "af": [
             [
-              "QUADSPI",
-              "BK1_IO0",
+              "QSPI",
+              "QUADSPI_BK1_IO0",
               10
             ],
             [
@@ -1849,7 +1904,7 @@
             ],
             [
               "SPI3",
-              "I2S_SD",
+              "I2S3_SD",
               6
             ],
             [
@@ -1875,8 +1930,8 @@
           "power": false,
           "af": [
             [
-              "QUADSPI",
-              "BK1_IO2",
+              "QSPI",
+              "QUADSPI_BK1_IO2",
               9
             ],
             [
@@ -1918,7 +1973,7 @@
             ],
             [
               "SPI2",
-              "I2S_WS",
+              "I2S2_WS",
               7
             ],
             [
@@ -1939,8 +1994,8 @@
           "power": false,
           "af": [
             [
-              "QUADSPI",
-              "BK1_IO1",
+              "QSPI",
+              "QUADSPI_BK1_IO1",
               10
             ],
             [
@@ -2057,8 +2112,8 @@
               12
             ],
             [
-              "QUADSPI",
-              "BK2_IO2",
+              "QSPI",
+              "QUADSPI_BK2_IO2",
               10
             ],
             [
@@ -2126,6 +2181,11 @@
           "power": false,
           "af": [
             [
+              "OTG_HS",
+              "USB_OTG_HS_ULPI_D2",
+              10
+            ],
+            [
               "SDIO",
               "D2",
               12
@@ -2144,11 +2204,6 @@
               "TIM8",
               "CH3N",
               3
-            ],
-            [
-              "USB_OTG_HS",
-              "ULPI_D2",
-              10
             ]
           ]
         },
@@ -2190,14 +2245,14 @@
               12
             ],
             [
+              "OTG_HS",
+              "USB_OTG_HS_ULPI_DIR",
+              10
+            ],
+            [
               "SPI2",
               "MISO",
               5
-            ],
-            [
-              "USB_OTG_HS",
-              "ULPI_DIR",
-              10
             ]
           ]
         },
@@ -2313,8 +2368,8 @@
               4
             ],
             [
-              "QUADSPI",
-              "BK1_NCS",
+              "QSPI",
+              "QUADSPI_BK1_NCS",
               10
             ],
             [
@@ -2345,14 +2400,19 @@
               12
             ],
             [
-              "QUADSPI",
-              "BK2_IO3",
+              "QSPI",
+              "QUADSPI_BK2_IO3",
               9
             ],
             [
               "SPI4",
               "NSS",
               6
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED3",
+              0
             ],
             [
               "USART6",
@@ -2372,8 +2432,13 @@
           "power": false,
           "af": [
             [
-              "QUADSPI",
-              "CLK",
+              "OTG_HS",
+              "USB_OTG_HS_ULPI_D4",
+              10
+            ],
+            [
+              "QSPI",
+              "QUADSPI_CLK",
               9
             ],
             [
@@ -2388,7 +2453,7 @@
             ],
             [
               "SPI3",
-              "I2S_SD",
+              "I2S3_SD",
               7
             ],
             [
@@ -2400,11 +2465,6 @@
               "TIM2",
               "CH4",
               1
-            ],
-            [
-              "USB_OTG_HS",
-              "ULPI_D4",
-              10
             ]
           ]
         },
@@ -2434,8 +2494,8 @@
               12
             ],
             [
-              "QUADSPI",
-              "BK2_IO2",
+              "QSPI",
+              "QUADSPI_BK2_IO2",
               9
             ],
             [
@@ -2444,7 +2504,7 @@
               10
             ],
             [
-              "SPDIFRX1",
+              "SPDIFRX",
               "IN3",
               7
             ],
@@ -2486,8 +2546,8 @@
               12
             ],
             [
-              "QUADSPI",
-              "BK2_IO1",
+              "QSPI",
+              "QUADSPI_BK2_IO1",
               10
             ],
             [
@@ -2523,8 +2583,8 @@
               4
             ],
             [
-              "QUADSPI",
-              "BK1_IO3",
+              "QSPI",
+              "QUADSPI_BK1_IO3",
               9
             ],
             [
@@ -2560,8 +2620,8 @@
               12
             ],
             [
-              "QUADSPI",
-              "BK2_IO0",
+              "QSPI",
+              "QUADSPI_BK2_IO0",
               10
             ],
             [
@@ -2597,8 +2657,8 @@
               4
             ],
             [
-              "QUADSPI",
-              "BK1_IO1",
+              "QSPI",
+              "QUADSPI_BK1_IO1",
               9
             ],
             [
@@ -2649,8 +2709,8 @@
               4
             ],
             [
-              "QUADSPI",
-              "BK1_IO0",
+              "QSPI",
+              "QUADSPI_BK1_IO0",
               9
             ],
             [
@@ -2686,8 +2746,8 @@
               12
             ],
             [
-              "QUADSPI",
-              "BK2_IO3",
+              "QSPI",
+              "QUADSPI_BK2_IO3",
               10
             ],
             [
@@ -2713,8 +2773,8 @@
               12
             ],
             [
-              "QUADSPI",
-              "BK1_IO2",
+              "QSPI",
+              "QUADSPI_BK1_IO2",
               9
             ],
             [
@@ -2726,6 +2786,11 @@
               "SPI4",
               "SCK",
               5
+            ],
+            [
+              "TRACE",
+              "SYS_TRACECLK",
+              0
             ]
           ]
         },
@@ -2893,13 +2958,18 @@
           "power": false,
           "af": [
             [
+              "OTG_HS",
+              "USB_OTG_HS_ULPI_D1",
+              10
+            ],
+            [
               "SDIO",
               "D1",
               12
             ],
             [
               "SPI3",
-              "I2S_SD",
+              "I2S3_SD",
               7
             ],
             [
@@ -2926,11 +2996,6 @@
               "UART4",
               "CTS",
               8
-            ],
-            [
-              "USB_OTG_HS",
-              "ULPI_D1",
-              10
             ]
           ]
         },
@@ -2950,13 +3015,18 @@
               4
             ],
             [
+              "OTG_HS",
+              "USB_OTG_HS_ULPI_D3",
+              10
+            ],
+            [
               "SAI1",
               "SCK_A",
               6
             ],
             [
               "SPI2",
-              "I2S_CK",
+              "I2S2_CK",
               5
             ],
             [
@@ -2973,11 +3043,6 @@
               "USART3",
               "TX",
               7
-            ],
-            [
-              "USB_OTG_HS",
-              "ULPI_D3",
-              10
             ]
           ]
         },
@@ -3065,8 +3130,8 @@
               13
             ],
             [
-              "QUADSPI",
-              "BK1_IO1",
+              "QSPI",
+              "QUADSPI_BK1_IO1",
               9
             ],
             [
@@ -3076,7 +3141,7 @@
             ],
             [
               "SPI3",
-              "I2S_CK",
+              "I2S3_CK",
               6
             ],
             [
@@ -3111,8 +3176,8 @@
               13
             ],
             [
-              "QUADSPI",
-              "BK2_NCS",
+              "QSPI",
+              "QUADSPI_BK2_NCS",
               9
             ],
             [
@@ -3163,7 +3228,7 @@
             ],
             [
               "SPI3",
-              "I2S_SD",
+              "I2S3_SD",
               6
             ],
             [
@@ -3264,8 +3329,8 @@
           "power": false,
           "af": [
             [
-              "QUADSPI",
-              "BK1_IO3",
+              "QSPI",
+              "QUADSPI_BK1_IO3",
               9
             ],
             [
@@ -3298,8 +3363,8 @@
           "power": false,
           "af": [
             [
-              "QUADSPI",
-              "BK1_IO2",
+              "QSPI",
+              "QUADSPI_BK1_IO2",
               9
             ],
             [
@@ -3332,7 +3397,13 @@
             "PA13"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "TRACE",
+              "SYS_JTMS-SWDIO",
+              0
+            ]
+          ]
         },
         {
           "position": 14,
@@ -3352,7 +3423,13 @@
             "PA14"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "TRACE",
+              "SYS_JTCK-SWCLK",
+              0
+            ]
+          ]
         },
         {
           "position": 16,
@@ -3380,7 +3457,7 @@
             ],
             [
               "SPI1",
-              "I2S_WS",
+              "I2S1_WS",
               5
             ],
             [
@@ -3390,7 +3467,7 @@
             ],
             [
               "SPI3",
-              "I2S_WS",
+              "I2S3_WS",
               6
             ],
             [
@@ -3407,6 +3484,11 @@
               "TIM2",
               "ETR",
               1
+            ],
+            [
+              "TRACE",
+              "SYS_JTDI",
+              0
             ],
             [
               "UART4",
@@ -3470,7 +3552,7 @@
               4
             ],
             [
-              "SPDIFRX1",
+              "SPDIFRX",
               "IN0",
               8
             ],
@@ -3605,8 +3687,8 @@
           "power": false,
           "af": [
             [
-              "QUADSPI",
-              "BK1_IO3",
+              "QSPI",
+              "QUADSPI_BK1_IO3",
               9
             ],
             [
@@ -3661,8 +3743,13 @@
               13
             ],
             [
+              "OTG_HS_FS",
+              "USB_OTG_HS_SOF",
+              12
+            ],
+            [
               "SPI1",
-              "I2S_WS",
+              "I2S1_WS",
               5
             ],
             [
@@ -3672,7 +3759,7 @@
             ],
             [
               "SPI3",
-              "I2S_WS",
+              "I2S3_WS",
               6
             ],
             [
@@ -3684,11 +3771,6 @@
               "USART2",
               "CK",
               7
-            ],
-            [
-              "USB_OTG_HS",
-              "SOF",
-              12
             ]
           ]
         },
@@ -3712,13 +3794,18 @@
           "power": false,
           "af": [
             [
+              "OTG_HS",
+              "USB_OTG_HS_ULPI_D1",
+              10
+            ],
+            [
               "SDIO",
               "D1",
               12
             ],
             [
               "SPI3",
-              "I2S_SD",
+              "I2S3_SD",
               7
             ],
             [
@@ -3745,11 +3832,6 @@
               "UART4",
               "CTS",
               8
-            ],
-            [
-              "USB_OTG_HS",
-              "ULPI_D1",
-              10
             ]
           ]
         },
@@ -3768,14 +3850,14 @@
               12
             ],
             [
+              "OTG_HS",
+              "USB_OTG_HS_ULPI_DIR",
+              10
+            ],
+            [
               "SPI2",
               "MISO",
               5
-            ],
-            [
-              "USB_OTG_HS",
-              "ULPI_DIR",
-              10
             ]
           ]
         },
@@ -3795,7 +3877,7 @@
             ],
             [
               "SPI2",
-              "I2S_SD",
+              "I2S2_SD",
               7
             ],
             [
@@ -3805,7 +3887,7 @@
             ],
             [
               "SPI3",
-              "I2S_SD",
+              "I2S3_SD",
               5
             ],
             [
@@ -3830,19 +3912,19 @@
               12
             ],
             [
+              "OTG_HS",
+              "USB_OTG_HS_ULPI_NXT",
+              10
+            ],
+            [
               "SPI2",
-              "I2S_SD",
+              "I2S2_SD",
               5
             ],
             [
               "SPI2",
               "MOSI",
               5
-            ],
-            [
-              "USB_OTG_HS",
-              "ULPI_NXT",
-              10
             ]
           ]
         },
@@ -3861,14 +3943,14 @@
               12
             ],
             [
+              "OTG_HS",
+              "USB_OTG_HS_ULPI_STP",
+              10
+            ],
+            [
               "SAI1",
               "MCLK_B",
               6
-            ],
-            [
-              "USB_OTG_HS",
-              "ULPI_STP",
-              10
             ]
           ]
         },
@@ -3913,19 +3995,24 @@
               12
             ],
             [
-              "QUADSPI",
-              "CLK",
+              "QSPI",
+              "QUADSPI_CLK",
               9
             ],
             [
               "SPI2",
-              "I2S_CK",
+              "I2S2_CK",
               5
             ],
             [
               "SPI2",
               "SCK",
               5
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED1",
+              0
             ],
             [
               "USART2",
@@ -3997,7 +4084,7 @@
             ],
             [
               "SPI3",
-              "I2S_SD",
+              "I2S3_SD",
               5
             ],
             [
@@ -4043,7 +4130,7 @@
               12
             ],
             [
-              "SPDIFRX1",
+              "SPDIFRX",
               "IN0",
               8
             ],
@@ -4069,8 +4156,8 @@
               12
             ],
             [
-              "QUADSPI",
-              "BK1_IO2",
+              "QSPI",
+              "QUADSPI_BK1_IO2",
               9
             ],
             [
@@ -4082,6 +4169,11 @@
               "SPI4",
               "SCK",
               5
+            ],
+            [
+              "TRACE",
+              "SYS_TRACECLK",
+              0
             ]
           ]
         },
@@ -4103,6 +4195,11 @@
               "SAI1",
               "SD_B",
               6
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED0",
+              0
             ]
           ]
         },
@@ -4134,6 +4231,11 @@
               "SPI4",
               "NSS",
               5
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED1",
+              0
             ]
           ]
         },
@@ -4180,6 +4282,11 @@
               "TIM9",
               "CH1",
               3
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED2",
+              0
             ]
           ]
         },
@@ -4256,8 +4363,8 @@
           "power": false,
           "af": [
             [
-              "QUADSPI",
-              "BK1_IO0",
+              "QSPI",
+              "QUADSPI_BK1_IO0",
               10
             ],
             [
@@ -4298,7 +4405,7 @@
             ],
             [
               "SPI2",
-              "I2S_WS",
+              "I2S2_WS",
               7
             ],
             [
@@ -4318,8 +4425,8 @@
           "power": false,
           "af": [
             [
-              "QUADSPI",
-              "BK1_IO1",
+              "QSPI",
+              "QUADSPI_BK1_IO1",
               10
             ],
             [
@@ -4360,7 +4467,7 @@
             ],
             [
               "SPI3",
-              "I2S_SD",
+              "I2S3_SD",
               6
             ],
             [
@@ -4471,6 +4578,11 @@
               "TIM9",
               "CH2",
               3
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED3",
+              0
             ]
           ]
         },
@@ -4499,8 +4611,8 @@
               12
             ],
             [
-              "QUADSPI",
-              "BK2_IO2",
+              "QSPI",
+              "QUADSPI_BK2_IO2",
               9
             ],
             [
@@ -4509,7 +4621,7 @@
               10
             ],
             [
-              "SPDIFRX1",
+              "SPDIFRX",
               "IN3",
               7
             ],
@@ -4561,7 +4673,7 @@
               12
             ],
             [
-              "SPDIFRX1",
+              "SPDIFRX",
               "IN1",
               7
             ],
@@ -4631,6 +4743,11 @@
               6
             ],
             [
+              "TRACE",
+              "SYS_TRACED2",
+              0
+            ],
+            [
               "USART6",
               "CTS",
               8
@@ -4678,7 +4795,7 @@
               13
             ],
             [
-              "SPDIFRX1",
+              "SPDIFRX",
               "IN0",
               7
             ],
@@ -4714,19 +4831,24 @@
               4
             ],
             [
-              "QUADSPI",
-              "BK1_IO0",
-              9
+              "MCO",
+              "RCC_MCO_2",
+              0
             ],
             [
-              "RCC",
-              "MCO_2",
-              0
+              "QSPI",
+              "QUADSPI_BK1_IO0",
+              9
             ],
             [
               "SDIO",
               "D1",
               12
+            ],
+            [
+              "SPI1",
+              "I2S_CKIN",
+              5
             ],
             [
               "TIM3",
@@ -4773,6 +4895,11 @@
               "TIM8",
               "CH3",
               3
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED0",
+              0
             ],
             [
               "UART5",
@@ -4863,7 +4990,7 @@
             ],
             [
               "SPI2",
-              "I2S_MCK",
+              "I2S2_MCK",
               5
             ],
             [
@@ -4919,7 +5046,7 @@
             ],
             [
               "SPI2",
-              "I2S_WS",
+              "I2S2_WS",
               5
             ],
             [
@@ -4959,7 +5086,7 @@
               12
             ],
             [
-              "SPDIFRX1",
+              "SPDIFRX",
               "IN3",
               8
             ],
@@ -5020,7 +5147,7 @@
               12
             ],
             [
-              "SPDIFRX1",
+              "SPDIFRX",
               "IN1",
               8
             ],
@@ -5041,8 +5168,13 @@
           "power": false,
           "af": [
             [
+              "OTG_HS",
+              "USB_OTG_HS_ULPI_CK",
+              10
+            ],
+            [
               "SPI1",
-              "I2S_CK",
+              "I2S1_CK",
               5
             ],
             [
@@ -5064,11 +5196,6 @@
               "TIM8",
               "CH1N",
               3
-            ],
-            [
-              "USB_OTG_HS",
-              "ULPI_CK",
-              10
             ]
           ]
         },
@@ -5087,6 +5214,11 @@
               9
             ],
             [
+              "OTG_FS",
+              "USB_OTG_FS_DP",
+              10
+            ],
+            [
               "SAI2",
               "FS_B",
               8
@@ -5100,11 +5232,6 @@
               "USART1",
               "RTS",
               7
-            ],
-            [
-              "USB_OTG_FS",
-              "DP",
-              10
             ]
           ]
         },
@@ -5129,7 +5256,7 @@
             ],
             [
               "SPI2",
-              "I2S_MCK",
+              "I2S2_MCK",
               6
             ],
             [
@@ -5169,6 +5296,11 @@
               9
             ],
             [
+              "OTG_FS",
+              "USB_OTG_FS_DM",
+              10
+            ],
+            [
               "TIM1",
               "CH4",
               1
@@ -5177,11 +5309,6 @@
               "USART1",
               "CTS",
               7
-            ],
-            [
-              "USB_OTG_FS",
-              "DM",
-              10
             ]
           ]
         },
@@ -5201,7 +5328,7 @@
             ],
             [
               "SPI1",
-              "I2S_SD",
+              "I2S1_SD",
               5
             ],
             [
@@ -5251,13 +5378,23 @@
               4
             ],
             [
+              "OTG_HS",
+              "USB_OTG_HS_ULPI_D5",
+              10
+            ],
+            [
+              "OTG_HS_FS",
+              "USB_OTG_HS_ID",
+              12
+            ],
+            [
               "SAI1",
               "SCK_B",
               6
             ],
             [
               "SPI2",
-              "I2S_WS",
+              "I2S2_WS",
               5
             ],
             [
@@ -5274,16 +5411,6 @@
               "USART3",
               "CK",
               7
-            ],
-            [
-              "USB_OTG_HS",
-              "ID",
-              12
-            ],
-            [
-              "USB_OTG_HS",
-              "ULPI_D5",
-              10
             ]
           ]
         },
@@ -5322,8 +5449,8 @@
               4
             ],
             [
-              "QUADSPI",
-              "BK1_NCS",
+              "QSPI",
+              "QUADSPI_BK1_NCS",
               10
             ],
             [
@@ -5394,13 +5521,13 @@
               12
             ],
             [
-              "SPDIFRX1",
+              "SPDIFRX",
               "IN1",
               7
             ],
             [
               "SPI2",
-              "I2S_CK",
+              "I2S2_CK",
               5
             ],
             [
@@ -5410,7 +5537,7 @@
             ],
             [
               "SPI3",
-              "I2S_MCK",
+              "I2S3_MCK",
               6
             ],
             [
@@ -5466,7 +5593,7 @@
             ],
             [
               "SPI2",
-              "I2S_CK",
+              "I2S2_CK",
               5
             ],
             [
@@ -5496,8 +5623,13 @@
           "power": false,
           "af": [
             [
-              "QUADSPI",
-              "CLK",
+              "OTG_HS",
+              "USB_OTG_HS_ULPI_D4",
+              10
+            ],
+            [
+              "QSPI",
+              "QUADSPI_CLK",
               9
             ],
             [
@@ -5512,7 +5644,7 @@
             ],
             [
               "SPI3",
-              "I2S_SD",
+              "I2S3_SD",
               7
             ],
             [
@@ -5524,11 +5656,6 @@
               "TIM2",
               "CH4",
               1
-            ],
-            [
-              "USB_OTG_HS",
-              "ULPI_D4",
-              10
             ]
           ]
         },
@@ -5547,9 +5674,14 @@
               4
             ],
             [
-              "RCC",
-              "MCO_1",
+              "MCO",
+              "RCC_MCO_1",
               0
+            ],
+            [
+              "OTG_FS",
+              "USB_OTG_FS_SOF",
+              10
             ],
             [
               "TIM1",
@@ -5560,11 +5692,6 @@
               "USART1",
               "CK",
               7
-            ],
-            [
-              "USB_OTG_FS",
-              "SOF",
-              10
             ]
           ]
         },
@@ -5577,6 +5704,11 @@
           ],
           "power": false,
           "af": [
+            [
+              "OTG_HS",
+              "USB_OTG_HS_ULPI_D2",
+              10
+            ],
             [
               "SDIO",
               "D2",
@@ -5596,11 +5728,6 @@
               "TIM8",
               "CH3N",
               3
-            ],
-            [
-              "USB_OTG_HS",
-              "ULPI_D2",
-              10
             ]
           ]
         },
@@ -5619,13 +5746,18 @@
               4
             ],
             [
+              "OTG_HS",
+              "USB_OTG_HS_ULPI_D3",
+              10
+            ],
+            [
               "SAI1",
               "SCK_A",
               6
             ],
             [
               "SPI2",
-              "I2S_CK",
+              "I2S2_CK",
               5
             ],
             [
@@ -5642,11 +5774,6 @@
               "USART3",
               "TX",
               7
-            ],
-            [
-              "USB_OTG_HS",
-              "ULPI_D3",
-              10
             ]
           ]
         },
@@ -5660,13 +5787,18 @@
           "power": false,
           "af": [
             [
-              "RTC",
-              "REFIN",
+              "OTG_HS_FS",
+              "USB_OTG_HS_DP",
+              12
+            ],
+            [
+              "RTC_50Hz",
+              "RTC_REFIN",
               0
             ],
             [
               "SPI2",
-              "I2S_SD",
+              "I2S2_SD",
               5
             ],
             [
@@ -5688,11 +5820,6 @@
               "TIM8",
               "CH3N",
               3
-            ],
-            [
-              "USB_OTG_HS",
-              "DP",
-              12
             ]
           ]
         },
@@ -5717,7 +5844,7 @@
             ],
             [
               "SPI2",
-              "I2S_WS",
+              "I2S2_WS",
               7
             ],
             [
@@ -5734,6 +5861,11 @@
               "TIM3",
               "CH1",
               2
+            ],
+            [
+              "TRACE",
+              "SYS_JTRST",
+              0
             ]
           ]
         },
@@ -5746,6 +5878,11 @@
           ],
           "power": false,
           "af": [
+            [
+              "OTG_HS_FS",
+              "USB_OTG_HS_DM",
+              12
+            ],
             [
               "SPI2",
               "MISO",
@@ -5770,11 +5907,6 @@
               "USART3",
               "RTS",
               7
-            ],
-            [
-              "USB_OTG_HS",
-              "DM",
-              12
             ]
           ]
         },
@@ -5808,8 +5940,13 @@
               4
             ],
             [
+              "OTG_HS",
+              "USB_OTG_HS_ULPI_D7",
+              10
+            ],
+            [
               "SPI1",
-              "I2S_SD",
+              "I2S1_SD",
               5
             ],
             [
@@ -5819,7 +5956,7 @@
             ],
             [
               "SPI3",
-              "I2S_SD",
+              "I2S3_SD",
               6
             ],
             [
@@ -5831,11 +5968,6 @@
               "TIM3",
               "CH2",
               2
-            ],
-            [
-              "USB_OTG_HS",
-              "ULPI_D7",
-              10
             ]
           ]
         },
@@ -5854,8 +5986,13 @@
               9
             ],
             [
+              "OTG_HS",
+              "USB_OTG_HS_ULPI_D6",
+              10
+            ],
+            [
               "SPI2",
-              "I2S_CK",
+              "I2S2_CK",
               5
             ],
             [
@@ -5872,11 +6009,6 @@
               "USART3",
               "CTS",
               7
-            ],
-            [
-              "USB_OTG_HS",
-              "ULPI_D6",
-              10
             ]
           ]
         },
@@ -5896,7 +6028,7 @@
             ],
             [
               "SPI1",
-              "I2S_CK",
+              "I2S1_CK",
               5
             ],
             [
@@ -5906,7 +6038,7 @@
             ],
             [
               "SPI3",
-              "I2S_CK",
+              "I2S3_CK",
               6
             ],
             [
@@ -5918,6 +6050,11 @@
               "TIM2",
               "CH2",
               1
+            ],
+            [
+              "TRACE",
+              "SYS_JTDO-SWO",
+              0
             ]
           ]
         },
@@ -5946,6 +6083,11 @@
               13
             ],
             [
+              "OTG_FS",
+              "USB_OTG_FS_ID",
+              10
+            ],
+            [
               "TIM1",
               "CH3",
               1
@@ -5954,11 +6096,6 @@
               "USART1",
               "RX",
               7
-            ],
-            [
-              "USB_OTG_FS",
-              "ID",
-              10
             ]
           ]
         },
@@ -5977,13 +6114,13 @@
               12
             ],
             [
-              "SPDIFRX1",
+              "SPDIFRX",
               "IN2",
               8
             ],
             [
               "SPI1",
-              "I2S_MCK",
+              "I2S1_MCK",
               5
             ]
           ]
@@ -6050,6 +6187,11 @@
           "power": false,
           "af": [
             [
+              "OTG_HS",
+              "USB_OTG_HS_ULPI_D0",
+              10
+            ],
+            [
               "SAI1",
               "FS_A",
               6
@@ -6073,11 +6215,6 @@
               "USART2",
               "RX",
               7
-            ],
-            [
-              "USB_OTG_HS",
-              "ULPI_D0",
-              10
             ]
           ]
         },
@@ -6127,8 +6264,8 @@
               12
             ],
             [
-              "QUADSPI",
-              "BK2_IO1",
+              "QSPI",
+              "QUADSPI_BK2_IO1",
               10
             ],
             [
@@ -6163,8 +6300,8 @@
               4
             ],
             [
-              "QUADSPI",
-              "BK1_IO3",
+              "QSPI",
+              "QUADSPI_BK1_IO3",
               9
             ],
             [
@@ -6215,8 +6352,8 @@
               4
             ],
             [
-              "QUADSPI",
-              "BK1_IO1",
+              "QSPI",
+              "QUADSPI_BK1_IO1",
               9
             ],
             [
@@ -6256,8 +6393,8 @@
               12
             ],
             [
-              "QUADSPI",
-              "BK2_IO0",
+              "QSPI",
+              "QUADSPI_BK2_IO0",
               10
             ],
             [
@@ -6292,8 +6429,8 @@
               4
             ],
             [
-              "QUADSPI",
-              "BK1_IO0",
+              "QSPI",
+              "QUADSPI_BK1_IO0",
               9
             ],
             [
@@ -6364,8 +6501,8 @@
               12
             ],
             [
-              "QUADSPI",
-              "BK2_IO3",
+              "QSPI",
+              "QUADSPI_BK2_IO3",
               10
             ],
             [
@@ -6519,8 +6656,8 @@
               12
             ],
             [
-              "QUADSPI",
-              "BK2_IO2",
+              "QSPI",
+              "QUADSPI_BK2_IO2",
               10
             ],
             [
@@ -6727,14 +6864,19 @@
               12
             ],
             [
-              "QUADSPI",
-              "BK2_IO3",
+              "QSPI",
+              "QUADSPI_BK2_IO3",
               9
             ],
             [
               "SPI4",
               "NSS",
               6
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED3",
+              0
             ],
             [
               "USART6",
@@ -6851,7 +6993,7 @@
               12
             ],
             [
-              "SPDIFRX1",
+              "SPDIFRX",
               "IN2",
               7
             ],
@@ -6945,8 +7087,8 @@
               13
             ],
             [
-              "QUADSPI",
-              "BK1_NCS",
+              "QSPI",
+              "QUADSPI_BK1_NCS",
               10
             ]
           ]
@@ -6966,6 +7108,11 @@
           13
         ],
         [
+          "OTG_FS",
+          "USB_OTG_FS_ID",
+          10
+        ],
+        [
           "TIM1",
           "CH3",
           1
@@ -6974,11 +7121,6 @@
           "USART1",
           "RX",
           7
-        ],
-        [
-          "USB_OTG_FS",
-          "ID",
-          10
         ]
       ]
     },
@@ -6993,6 +7135,11 @@
           9
         ],
         [
+          "OTG_FS",
+          "USB_OTG_FS_DM",
+          10
+        ],
+        [
           "TIM1",
           "CH4",
           1
@@ -7001,11 +7148,6 @@
           "USART1",
           "CTS",
           7
-        ],
-        [
-          "USB_OTG_FS",
-          "DM",
-          10
         ]
       ]
     },
@@ -7018,6 +7160,11 @@
           "CAN1",
           "TX",
           9
+        ],
+        [
+          "OTG_FS",
+          "USB_OTG_FS_DP",
+          10
         ],
         [
           "SAI2",
@@ -7033,11 +7180,6 @@
           "USART1",
           "RTS",
           7
-        ],
-        [
-          "USB_OTG_FS",
-          "DP",
-          10
         ]
       ]
     },
@@ -7045,13 +7187,25 @@
       "pin": "PA13",
       "label": "TMS",
       "kind": "debug",
-      "af": []
+      "af": [
+        [
+          "TRACE",
+          "SYS_JTMS-SWDIO",
+          0
+        ]
+      ]
     },
     {
       "pin": "PA14",
       "label": "TCK",
       "kind": "debug",
-      "af": []
+      "af": [
+        [
+          "TRACE",
+          "SYS_JTCK-SWCLK",
+          0
+        ]
+      ]
     },
     {
       "pin": "PA8",
@@ -7064,9 +7218,14 @@
           4
         ],
         [
-          "RCC",
-          "MCO_1",
+          "MCO",
+          "RCC_MCO_1",
           0
+        ],
+        [
+          "OTG_FS",
+          "USB_OTG_FS_SOF",
+          10
         ],
         [
           "TIM1",
@@ -7077,11 +7236,6 @@
           "USART1",
           "CK",
           7
-        ],
-        [
-          "USB_OTG_FS",
-          "SOF",
-          10
         ]
       ]
     },
@@ -7107,7 +7261,7 @@
         ],
         [
           "SPI2",
-          "I2S_CK",
+          "I2S2_CK",
           5
         ],
         [
@@ -7133,13 +7287,18 @@
       "kind": "gpio",
       "af": [
         [
+          "OTG_HS",
+          "USB_OTG_HS_ULPI_D1",
+          10
+        ],
+        [
           "SDIO",
           "D1",
           12
         ],
         [
           "SPI3",
-          "I2S_SD",
+          "I2S3_SD",
           7
         ],
         [
@@ -7166,11 +7325,6 @@
           "UART4",
           "CTS",
           8
-        ],
-        [
-          "USB_OTG_HS",
-          "ULPI_D1",
-          10
         ]
       ]
     },
@@ -7179,6 +7333,11 @@
       "label": "LD3 [Red]",
       "kind": "gpio",
       "af": [
+        [
+          "OTG_HS_FS",
+          "USB_OTG_HS_DM",
+          12
+        ],
         [
           "SPI2",
           "MISO",
@@ -7203,11 +7362,6 @@
           "USART3",
           "RTS",
           7
-        ],
-        [
-          "USB_OTG_HS",
-          "DM",
-          12
         ]
       ]
     },
@@ -7232,7 +7386,7 @@
           4
         ],
         [
-          "SPDIFRX1",
+          "SPDIFRX",
           "IN0",
           8
         ],
@@ -7282,7 +7436,7 @@
           12
         ],
         [
-          "SPDIFRX1",
+          "SPDIFRX",
           "IN1",
           8
         ],
@@ -7326,8 +7480,8 @@
           13
         ],
         [
-          "QUADSPI",
-          "BK1_NCS",
+          "QSPI",
+          "QUADSPI_BK1_NCS",
           10
         ]
       ]
@@ -9128,9 +9282,9 @@
       "license": "(c) STMicroelectronics, no license stated; factual pin assignments only"
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

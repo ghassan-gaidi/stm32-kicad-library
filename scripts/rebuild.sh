@@ -25,8 +25,8 @@ normalize_sources() {
   rm -f data/canonical/boards/*.json data/canonical/mcus/*.json
 
   "$PY" scripts/parse_st_xml.py
+  "$PY" scripts/parse_modm.py
   "$PY" scripts/parse_st_ioc.py
-  "$PY" scripts/parse_embassy.py
   "$PY" scripts/parse_platformio.py
   "$PY" scripts/parse_arduino.py
   "$PY" scripts/parse_kicad.py

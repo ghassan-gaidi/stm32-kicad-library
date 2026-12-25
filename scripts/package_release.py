@@ -41,9 +41,9 @@ board footprints (`footprints/STM32_Boards.pretty/`).
 
 ## Symbol libraries
 
-All 29 `.kicad_sym` files live in `symbols/`:
+All 31 `.kicad_sym` files live in `symbols/`:
 
-- `STM32_MCU_<family>.kicad_sym` (28 family libraries, e.g. `STM32_MCU_F1`)
+- `STM32_MCU_<family>.kicad_sym` (30 family libraries, e.g. `STM32_MCU_F1`)
 - `STM32_Boards.kicad_sym` (243 board symbols)
 
 ### Add to KiCad (global)
@@ -96,8 +96,8 @@ When installed with Flatpak, prefix with
 ## Layout
 
 ```
-symbols/                    29 KiCad 10 symbol libraries
-footprints/STM32_Boards.pretty/   31 measured board footprints (24 with outline)
+symbols/                    31 KiCad 10 symbol libraries
+footprints/STM32_Boards.pretty/   31 measured board footprints (24 with outline, 7 pads-only)
 tables/sym-lib-table        example global/project symbol table (uses ${STLIB})
 tables/fp-lib-table         example footprint table (uses ${STLIB})
 previews/                   representative SVG symbol previews
@@ -120,12 +120,12 @@ provenance in the source repository before redistributing.
 ## Data sources
 
 - **STM32_open_pin_data** (STMicroelectronics) — https://github.com/STMicroelectronics/STM32_open_pin_data
-  Pin definitions, pin types, alternate signals, MCU package/memory metadata and
-  ST board `.ioc` used-pin lists. License: BSD-3-Clause (STMicroelectronics).
-- **stm32-data-generated** (embassy-rs) — https://github.com/embassy-rs/stm32-data-generated
-  Alternate-function indices used in the source repository's pinout tables. No
-  license stated upstream; treated as reference data only and not embedded in
-  KiCad symbol properties beyond ST signal names.
+  Pin definitions, pin types, alternate signals, GPIO alternate-function
+  numbers, MCU package/memory metadata and ST board `.ioc` used-pin lists.
+  License: BSD-3-Clause (STMicroelectronics).
+- **modm-devices** (modm-io) — https://github.com/modm-io/modm-devices
+  Pin, package, memory, core, max-frequency and GPIO alternate-function data
+  for STM32C5, STM32G5 and STM32H7P4/P5. License: MPL-2.0.
 - **platform-ststm32** (PlatformIO) — https://github.com/platformio/platform-ststm32
   Board metadata. License: Apache-2.0.
 - **Arduino_Core_STM32** (stm32duino) — https://github.com/stm32duino/Arduino_Core_STM32
@@ -149,17 +149,19 @@ provenance in the source repository before redistributing.
 - **WeActStudio/WeActStudio.STM32G474CoreBoard** — no license stated
 - **STMicroelectronics user manuals** (UM1724, UM1974, UM1956, UM2407, UM2324,
   UM2819, UM3353, UM3256, UM2592, UM2408, UM2179, UM2861, UM3115, UM3651,
-  UM3601, UM3599, UM3276, UM3417) — (c) STMicroelectronics, no license stated;
-  header pin tables transcribed manually from the cited manuals.
+  UM3601, UM3599, UM3276, UM3417, UM2206, UM2505) — (c) STMicroelectronics,
+  no license stated; header pin tables transcribed manually from the cited
+  manuals.
 - **KiCad MR 2045 / ST_Morpho_and_Zio_Connectors_144_STLink** — CC-BY-SA-4.0
   with KiCad libraries exception (MB1137 Nucleo-144 pad coordinates/outline).
 - **barafael/nucleo32-kicad** — MIT (MB1180 Nucleo-32 pad coordinates).
 
 ## Generated artifacts
 
-- `symbols/STM32_MCU_*.kicad_sym` — generated from ST pin data; `Footprint` and
-  `Datasheet` property values reused from stock KiCad STM32 symbols where the
-  concrete part matches; alternate pin names from ST signal names.
+- `symbols/STM32_MCU_*.kicad_sym` — generated from ST pin/GPIO data and
+  modm-devices (C5/G5/H7P); `Footprint` and `Datasheet` property values reused
+  from stock KiCad STM32 symbols where the concrete part matches; alternate pin
+  names and AF numbers from ST signal/GPIO data.
 - `symbols/STM32_Boards.kicad_sym` — generated from curated header tables and
   ST `.ioc` used-pin lists.
 - `footprints/STM32_Boards.pretty/` — generated from measured geometry in the

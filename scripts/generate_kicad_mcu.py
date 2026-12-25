@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate the STM32 MCU KiCad symbol libraries from canonical MCU documents.
 
-Every concrete STM32 part name (2,940 in the current canonical data) gets a
+Every concrete STM32 part name in the canonical data gets a
 symbol in its family library (`STM32_MCU_<family>.kicad_sym`).  Package
 families sharing one pinout are emitted as a parent symbol with drawing/pins
 plus `extends` leaves carrying each part's properties.

@@ -335,8 +335,8 @@
               4
             ],
             [
-              "RCC",
               "MCO",
+              "RCC_MCO",
               0
             ],
             [
@@ -405,7 +405,7 @@
             ],
             [
               "SPI1",
-              "I2S_SD",
+              "I2S1_SD",
               0
             ],
             [
@@ -437,7 +437,7 @@
           "af": [
             [
               "SPI1",
-              "I2S_MCK",
+              "I2S1_MCK",
               0
             ],
             [
@@ -547,7 +547,7 @@
           "af": [
             [
               "SPI1",
-              "I2S_SD",
+              "I2S1_SD",
               0
             ],
             [
@@ -594,7 +594,7 @@
           "af": [
             [
               "SPI1",
-              "I2S_MCK",
+              "I2S1_MCK",
               0
             ],
             [
@@ -641,7 +641,7 @@
             ],
             [
               "SPI1",
-              "I2S_CK",
+              "I2S1_CK",
               0
             ],
             [
@@ -678,7 +678,7 @@
           "af": [
             [
               "SPI1",
-              "I2S_WS",
+              "I2S1_WS",
               0
             ],
             [
@@ -832,7 +832,7 @@
           "af": [
             [
               "SPI1",
-              "I2S_CK",
+              "I2S1_CK",
               0
             ],
             [
@@ -862,6 +862,16 @@
       "kind": "debug",
       "af": [
         [
+          "IR",
+          "OUT",
+          1
+        ],
+        [
+          "MCO",
+          "SYS_SWDIO",
+          0
+        ],
+        [
           "USB",
           "NOE",
           2
@@ -873,6 +883,11 @@
       "label": "SWCLK",
       "kind": "gpio",
       "af": [
+        [
+          "MCO",
+          "SYS_SWCLK",
+          0
+        ],
         [
           "USART2",
           "TX",
@@ -887,7 +902,7 @@
       "af": [
         [
           "SPI1",
-          "I2S_WS",
+          "I2S1_WS",
           0
         ],
         [
@@ -1219,9 +1234,9 @@
       "license": "(c) STMicroelectronics, no license stated; factual pin assignments only"
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

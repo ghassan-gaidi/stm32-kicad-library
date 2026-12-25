@@ -155,8 +155,8 @@
               11
             ],
             [
-              "RTC",
-              "REFIN",
+              "RTC_50Hz",
+              "RTC_REFIN",
               0
             ],
             [
@@ -225,6 +225,11 @@
               "I2C1",
               "SDA",
               4
+            ],
+            [
+              "IR",
+              "OUT",
+              1
             ],
             [
               "LCD",
@@ -401,14 +406,14 @@
               1
             ],
             [
-              "TIM1",
-              "BKIN_COMP2",
-              3
-            ],
-            [
               "TIM15",
               "BKIN",
               14
+            ],
+            [
+              "TIM1_COMP2",
+              "TIM1_BKIN_COMP2",
+              3
             ],
             [
               "TSC",
@@ -562,6 +567,11 @@
               2
             ],
             [
+              "TRACE",
+              "SYS_JTRST",
+              0
+            ],
+            [
               "TSC",
               "G2_IO1",
               9
@@ -594,6 +604,11 @@
           "power": false,
           "af": [
             [
+              "COMP2",
+              "TIM1_BKIN_COMP2",
+              12
+            ],
+            [
               "DCMI",
               "PIXCLK",
               4
@@ -624,11 +639,6 @@
               1
             ],
             [
-              "TIM1",
-              "BKIN_COMP2",
-              12
-            ],
-            [
               "TIM16",
               "CH1",
               14
@@ -644,8 +654,8 @@
               3
             ],
             [
-              "TIM8",
-              "BKIN_COMP2",
+              "TIM8_COMP2",
+              "TIM8_BKIN_COMP2",
               13
             ],
             [
@@ -800,14 +810,14 @@
           "power": false,
           "af": [
             [
-              "CRS",
-              "SYNC",
-              10
-            ],
-            [
               "LCD",
               "SEG7",
               11
+            ],
+            [
+              "OTG_FS",
+              "CRS_SYNC",
+              10
             ],
             [
               "SAI1",
@@ -828,6 +838,11 @@
               "TIM2",
               "CH2",
               1
+            ],
+            [
+              "TRACE",
+              "SYS_JTDO-SWO",
+              0
             ],
             [
               "USART1",
@@ -998,6 +1013,11 @@
               2
             ],
             [
+              "TRACE",
+              "SYS_JTRST",
+              0
+            ],
+            [
               "TSC",
               "G2_IO1",
               9
@@ -1127,6 +1147,11 @@
               11
             ],
             [
+              "OTG_FS",
+              "USB_OTG_FS_NOE",
+              10
+            ],
+            [
               "SAI2",
               "EXTCLK",
               13
@@ -1148,23 +1173,18 @@
             ],
             [
               "TIM8",
-              "BKIN2_COMP1",
-              14
-            ],
-            [
-              "TIM8",
               "CH4",
               3
+            ],
+            [
+              "TIM8_COMP1",
+              "TIM8_BKIN2_COMP1",
+              14
             ],
             [
               "TSC",
               "G4_IO4",
               9
-            ],
-            [
-              "USB_OTG_FS",
-              "NOE",
-              10
             ]
           ]
         },
@@ -1222,6 +1242,11 @@
               "SPI3",
               "SCK",
               6
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED1",
+              0
             ],
             [
               "TSC",
@@ -1373,6 +1398,11 @@
               6
             ],
             [
+              "TRACE",
+              "SYS_TRACED3",
+              0
+            ],
+            [
               "TSC",
               "G3_IO4",
               9
@@ -1438,6 +1468,11 @@
               "TIM3",
               "ETR",
               2
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED2",
+              0
             ],
             [
               "TSC",
@@ -1821,6 +1856,11 @@
               "SPI2",
               "MOSI",
               3
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED0",
+              0
             ]
           ]
         },
@@ -2003,13 +2043,13 @@
               1
             ],
             [
-              "RTC",
-              "OUT_ALARM",
+              "RTC_50Hz",
+              "RTC_OUT_ALARM",
               0
             ],
             [
-              "RTC",
-              "OUT_CALIB",
+              "RTC_50Hz",
+              "RTC_OUT_CALIB",
               0
             ]
           ]
@@ -2045,6 +2085,11 @@
               2
             ],
             [
+              "TRACE",
+              "SYS_TRACECLK",
+              0
+            ],
+            [
               "TSC",
               "G7_IO1",
               9
@@ -2065,6 +2110,11 @@
               "CAN2",
               "TX",
               8
+            ],
+            [
+              "COMP2",
+              "TIM8_BKIN2_COMP2",
+              12
             ],
             [
               "DCMI",
@@ -2112,11 +2162,6 @@
               3
             ],
             [
-              "TIM8",
-              "BKIN2_COMP2",
-              12
-            ],
-            [
               "TSC",
               "G2_IO3",
               9
@@ -2162,6 +2207,11 @@
               "TIM3",
               "CH2",
               2
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED1",
+              0
             ],
             [
               "TSC",
@@ -2228,6 +2278,11 @@
               2
             ],
             [
+              "TRACE",
+              "SYS_TRACED2",
+              0
+            ],
+            [
               "TSC",
               "G7_IO4",
               9
@@ -2285,6 +2340,11 @@
               "TIM3",
               "CH4",
               2
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED3",
+              0
             ]
           ]
         },
@@ -2339,6 +2399,11 @@
               "TIM3",
               "CH1",
               2
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED0",
+              0
             ],
             [
               "TSC",
@@ -3255,8 +3320,8 @@
               1
             ],
             [
-              "TIM1",
-              "BKIN_COMP1",
+              "TIM1_COMP1",
+              "TIM1_BKIN_COMP1",
               3
             ]
           ]
@@ -3496,13 +3561,13 @@
             ],
             [
               "TIM1",
-              "BKIN2_COMP2",
-              3
-            ],
-            [
-              "TIM1",
               "CH4",
               1
+            ],
+            [
+              "TIM1_COMP2",
+              "TIM1_BKIN2_COMP2",
+              3
             ]
           ]
         },
@@ -3600,13 +3665,13 @@
             ],
             [
               "TIM1",
-              "BKIN2_COMP2",
-              3
-            ],
-            [
-              "TIM1",
               "CH4",
               1
+            ],
+            [
+              "TIM1_COMP2",
+              "TIM1_BKIN2_COMP2",
+              3
             ]
           ]
         },
@@ -3693,8 +3758,8 @@
               1
             ],
             [
-              "TIM1",
-              "BKIN_COMP1",
+              "TIM1_COMP1",
+              "TIM1_BKIN_COMP1",
               3
             ]
           ]
@@ -3972,6 +4037,11 @@
               6
             ],
             [
+              "TRACE",
+              "SYS_TRACED1",
+              0
+            ],
+            [
               "TSC",
               "G3_IO2",
               9
@@ -4099,6 +4169,11 @@
               6
             ],
             [
+              "TRACE",
+              "SYS_TRACED3",
+              0
+            ],
+            [
               "TSC",
               "G3_IO4",
               9
@@ -4153,6 +4228,11 @@
               "TIM3",
               "ETR",
               2
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED2",
+              0
             ],
             [
               "TSC",
@@ -4302,6 +4382,16 @@
           "power": false,
           "af": [
             [
+              "IR",
+              "OUT",
+              1
+            ],
+            [
+              "OTG_FS",
+              "USB_OTG_FS_NOE",
+              10
+            ],
+            [
               "SAI1",
               "SD_B",
               13
@@ -4312,9 +4402,9 @@
               12
             ],
             [
-              "USB_OTG_FS",
-              "NOE",
-              10
+              "TRACE",
+              "SYS_JTMS-SWDIO",
+              0
             ]
           ]
         },
@@ -4353,6 +4443,11 @@
               1
             ],
             [
+              "OTG_FS",
+              "USB_OTG_FS_SOF",
+              10
+            ],
+            [
               "SAI1",
               "FS_B",
               13
@@ -4363,9 +4458,9 @@
               12
             ],
             [
-              "USB_OTG_FS",
-              "SOF",
-              10
+              "TRACE",
+              "SYS_JTCK-SWCLK",
+              0
             ]
           ]
         },
@@ -4422,6 +4517,11 @@
               "TIM2",
               "ETR",
               2
+            ],
+            [
+              "TRACE",
+              "SYS_JTDI",
+              0
             ],
             [
               "TSC",
@@ -4545,8 +4645,8 @@
               3
             ],
             [
-              "TIM8",
-              "BKIN_COMP1",
+              "TIM8_COMP1",
+              "TIM8_BKIN_COMP1",
               13
             ],
             [
@@ -4942,6 +5042,11 @@
               "SPI2",
               "MOSI",
               3
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED0",
+              0
             ]
           ]
         },
@@ -5304,6 +5409,11 @@
               2
             ],
             [
+              "TRACE",
+              "SYS_TRACECLK",
+              0
+            ],
+            [
               "TSC",
               "G7_IO1",
               9
@@ -5338,6 +5448,11 @@
               "TIM3",
               "CH1",
               2
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED0",
+              0
             ],
             [
               "TSC",
@@ -5379,6 +5494,11 @@
               "TIM3",
               "CH2",
               2
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED1",
+              0
             ],
             [
               "TSC",
@@ -5430,6 +5550,11 @@
               "TIM3",
               "CH3",
               2
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED2",
+              0
             ],
             [
               "TSC",
@@ -5741,6 +5866,11 @@
               "TIM3",
               "CH4",
               2
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED3",
+              0
             ]
           ]
         },
@@ -6034,6 +6164,11 @@
               11
             ],
             [
+              "OTG_FS",
+              "USB_OTG_FS_NOE",
+              10
+            ],
+            [
               "SAI2",
               "EXTCLK",
               13
@@ -6055,23 +6190,18 @@
             ],
             [
               "TIM8",
-              "BKIN2_COMP1",
-              14
-            ],
-            [
-              "TIM8",
               "CH4",
               3
+            ],
+            [
+              "TIM8_COMP1",
+              "TIM8_BKIN2_COMP1",
+              14
             ],
             [
               "TSC",
               "G4_IO4",
               9
-            ],
-            [
-              "USB_OTG_FS",
-              "NOE",
-              10
             ]
           ]
         },
@@ -6253,6 +6383,11 @@
               4
             ],
             [
+              "IR",
+              "OUT",
+              1
+            ],
+            [
               "LCD",
               "COM3",
               11
@@ -6422,6 +6557,11 @@
               9
             ],
             [
+              "OTG_FS",
+              "USB_OTG_FS_DP",
+              10
+            ],
+            [
               "SPI1",
               "MOSI",
               5
@@ -6440,11 +6580,6 @@
               "USART1",
               "RTS",
               7
-            ],
-            [
-              "USB_OTG_FS",
-              "DP",
-              10
             ]
           ]
         },
@@ -6457,6 +6592,11 @@
           ],
           "power": false,
           "af": [
+            [
+              "COMP2",
+              "TIM1_BKIN_COMP2",
+              12
+            ],
             [
               "DCMI",
               "PIXCLK",
@@ -6488,11 +6628,6 @@
               1
             ],
             [
-              "TIM1",
-              "BKIN_COMP2",
-              12
-            ],
-            [
               "TIM16",
               "CH1",
               14
@@ -6508,8 +6643,8 @@
               3
             ],
             [
-              "TIM8",
-              "BKIN_COMP2",
+              "TIM8_COMP2",
+              "TIM8_BKIN_COMP2",
               13
             ],
             [
@@ -6534,6 +6669,16 @@
               9
             ],
             [
+              "COMP1",
+              "TIM1_BKIN2_COMP1",
+              12
+            ],
+            [
+              "OTG_FS",
+              "USB_OTG_FS_DM",
+              10
+            ],
+            [
               "SPI1",
               "MISO",
               5
@@ -6545,11 +6690,6 @@
             ],
             [
               "TIM1",
-              "BKIN2_COMP1",
-              12
-            ],
-            [
-              "TIM1",
               "CH4",
               1
             ],
@@ -6557,11 +6697,6 @@
               "USART1",
               "CTS",
               7
-            ],
-            [
-              "USB_OTG_FS",
-              "DM",
-              10
             ]
           ]
         },
@@ -6676,14 +6811,14 @@
               1
             ],
             [
-              "TIM1",
-              "BKIN_COMP2",
-              3
-            ],
-            [
               "TIM15",
               "BKIN",
               14
+            ],
+            [
+              "TIM1_COMP2",
+              "TIM1_BKIN_COMP2",
+              3
             ],
             [
               "TSC",
@@ -6710,6 +6845,11 @@
               "CAN2",
               "TX",
               8
+            ],
+            [
+              "COMP2",
+              "TIM8_BKIN2_COMP2",
+              12
             ],
             [
               "DCMI",
@@ -6755,11 +6895,6 @@
               "TIM8",
               "BKIN2",
               3
-            ],
-            [
-              "TIM8",
-              "BKIN2_COMP2",
-              12
             ],
             [
               "TSC",
@@ -6966,13 +7101,13 @@
               1
             ],
             [
-              "RTC",
-              "OUT_ALARM",
+              "RTC_50Hz",
+              "RTC_OUT_ALARM",
               0
             ],
             [
-              "RTC",
-              "OUT_CALIB",
+              "RTC_50Hz",
+              "RTC_OUT_CALIB",
               0
             ]
           ]
@@ -6997,9 +7132,14 @@
               14
             ],
             [
-              "RCC",
               "MCO",
+              "RCC_MCO",
               0
+            ],
+            [
+              "OTG_FS",
+              "USB_OTG_FS_SOF",
+              10
             ],
             [
               "SAI1",
@@ -7020,11 +7160,6 @@
               "USART1",
               "CK",
               7
-            ],
-            [
-              "USB_OTG_FS",
-              "SOF",
-              10
             ]
           ]
         },
@@ -7185,8 +7320,8 @@
               11
             ],
             [
-              "RTC",
-              "REFIN",
+              "RTC_50Hz",
+              "RTC_REFIN",
               0
             ],
             [
@@ -7274,6 +7409,11 @@
               "TIM3",
               "CH1",
               2
+            ],
+            [
+              "TRACE",
+              "SYS_JTRST",
+              0
             ],
             [
               "TSC",
@@ -7530,14 +7670,14 @@
           "power": false,
           "af": [
             [
-              "CRS",
-              "SYNC",
-              10
-            ],
-            [
               "LCD",
               "SEG7",
               11
+            ],
+            [
+              "OTG_FS",
+              "CRS_SYNC",
+              10
             ],
             [
               "SAI1",
@@ -7558,6 +7698,11 @@
               "TIM2",
               "CH2",
               1
+            ],
+            [
+              "TRACE",
+              "SYS_JTDO-SWO",
+              0
             ],
             [
               "USART1",
@@ -7601,6 +7746,11 @@
               11
             ],
             [
+              "OTG_FS",
+              "USB_OTG_FS_ID",
+              10
+            ],
+            [
               "SAI1",
               "SD_A",
               13
@@ -7619,11 +7769,6 @@
               "USART1",
               "RX",
               7
-            ],
-            [
-              "USB_OTG_FS",
-              "ID",
-              10
             ]
           ]
         },
@@ -8259,13 +8404,13 @@
             ],
             [
               "TIM1",
-              "BKIN2_COMP2",
-              3
-            ],
-            [
-              "TIM1",
               "CH4",
               1
+            ],
+            [
+              "TIM1_COMP2",
+              "TIM1_BKIN2_COMP2",
+              3
             ]
           ]
         },
@@ -8340,8 +8485,8 @@
               1
             ],
             [
-              "TIM1",
-              "BKIN_COMP1",
+              "TIM1_COMP1",
+              "TIM1_BKIN_COMP1",
               3
             ]
           ]
@@ -8806,6 +8951,11 @@
           11
         ],
         [
+          "OTG_FS",
+          "USB_OTG_FS_ID",
+          10
+        ],
+        [
           "SAI1",
           "SD_A",
           13
@@ -8824,11 +8974,6 @@
           "USART1",
           "RX",
           7
-        ],
-        [
-          "USB_OTG_FS",
-          "ID",
-          10
         ]
       ]
     },
@@ -8843,6 +8988,16 @@
           9
         ],
         [
+          "COMP1",
+          "TIM1_BKIN2_COMP1",
+          12
+        ],
+        [
+          "OTG_FS",
+          "USB_OTG_FS_DM",
+          10
+        ],
+        [
           "SPI1",
           "MISO",
           5
@@ -8854,11 +9009,6 @@
         ],
         [
           "TIM1",
-          "BKIN2_COMP1",
-          12
-        ],
-        [
-          "TIM1",
           "CH4",
           1
         ],
@@ -8866,11 +9016,6 @@
           "USART1",
           "CTS",
           7
-        ],
-        [
-          "USB_OTG_FS",
-          "DM",
-          10
         ]
       ]
     },
@@ -8883,6 +9028,11 @@
           "CAN1",
           "TX",
           9
+        ],
+        [
+          "OTG_FS",
+          "USB_OTG_FS_DP",
+          10
         ],
         [
           "SPI1",
@@ -8903,11 +9053,6 @@
           "USART1",
           "RTS",
           7
-        ],
-        [
-          "USB_OTG_FS",
-          "DP",
-          10
         ]
       ]
     },
@@ -8939,9 +9084,14 @@
           14
         ],
         [
-          "RCC",
           "MCO",
+          "RCC_MCO",
           0
+        ],
+        [
+          "OTG_FS",
+          "USB_OTG_FS_SOF",
+          10
         ],
         [
           "SAI1",
@@ -8962,11 +9112,6 @@
           "USART1",
           "CK",
           7
-        ],
-        [
-          "USB_OTG_FS",
-          "SOF",
-          10
         ]
       ]
     },
@@ -9141,8 +9286,8 @@
           3
         ],
         [
-          "TIM8",
-          "BKIN_COMP1",
+          "TIM8_COMP1",
+          "TIM8_BKIN_COMP1",
           13
         ],
         [
@@ -9331,9 +9476,9 @@
       "license": "(c) STMicroelectronics, no license stated; factual pin assignments only"
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

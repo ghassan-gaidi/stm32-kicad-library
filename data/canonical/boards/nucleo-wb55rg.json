@@ -119,7 +119,33 @@
             "mcu:PC0"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C3",
+              "SCL",
+              4
+            ],
+            [
+              "LCD",
+              "SEG18",
+              11
+            ],
+            [
+              "LPTIM1",
+              "IN1",
+              1
+            ],
+            [
+              "LPTIM2",
+              "IN1",
+              14
+            ],
+            [
+              "LPUART1",
+              "RX",
+              8
+            ]
+          ]
         },
         {
           "position": 2,
@@ -130,7 +156,33 @@
             "mcu:PC1"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C3",
+              "SDA",
+              4
+            ],
+            [
+              "LCD",
+              "SEG19",
+              11
+            ],
+            [
+              "LPTIM1",
+              "OUT",
+              1
+            ],
+            [
+              "LPUART1",
+              "TX",
+              8
+            ],
+            [
+              "SPI2",
+              "MOSI",
+              3
+            ]
+          ]
         },
         {
           "position": 3,
@@ -141,7 +193,28 @@
             "mcu:PA1"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C1",
+              "SMBA",
+              4
+            ],
+            [
+              "LCD",
+              "SEG0",
+              11
+            ],
+            [
+              "SPI1",
+              "SCK",
+              5
+            ],
+            [
+              "TIM2",
+              "CH2",
+              1
+            ]
+          ]
         },
         {
           "position": 4,
@@ -152,7 +225,28 @@
             "mcu:PA0"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "COMP1",
+              "OUT",
+              12
+            ],
+            [
+              "SAI1",
+              "EXTCLK",
+              13
+            ],
+            [
+              "TIM2",
+              "CH1",
+              1
+            ],
+            [
+              "TIM2",
+              "ETR",
+              14
+            ]
+          ]
         },
         {
           "position": 5,
@@ -163,7 +257,38 @@
             "mcu:PC3"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LCD",
+              "VLCD",
+              11
+            ],
+            [
+              "LPTIM1",
+              "ETR",
+              1
+            ],
+            [
+              "LPTIM2",
+              "ETR",
+              14
+            ],
+            [
+              "SAI1",
+              "D1",
+              3
+            ],
+            [
+              "SAI1",
+              "SD_A",
+              13
+            ],
+            [
+              "SPI2",
+              "MOSI",
+              5
+            ]
+          ]
         },
         {
           "position": 6,
@@ -174,7 +299,23 @@
             "mcu:PC2"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LCD",
+              "SEG20",
+              11
+            ],
+            [
+              "LPTIM1",
+              "IN2",
+              1
+            ],
+            [
+              "SPI2",
+              "MISO",
+              5
+            ]
+          ]
         }
       ]
     },
@@ -190,7 +331,38 @@
             "mcu:PA3"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LCD",
+              "SEG2",
+              11
+            ],
+            [
+              "LPUART1",
+              "RX",
+              8
+            ],
+            [
+              "QUADSPI",
+              "CLK",
+              10
+            ],
+            [
+              "SAI1",
+              "CK1",
+              3
+            ],
+            [
+              "SAI1",
+              "MCLK_A",
+              13
+            ],
+            [
+              "TIM2",
+              "CH4",
+              1
+            ]
+          ]
         },
         {
           "position": 2,
@@ -201,7 +373,38 @@
             "mcu:PA2"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "COMP2",
+              "OUT",
+              12
+            ],
+            [
+              "LCD",
+              "SEG1",
+              11
+            ],
+            [
+              "LPUART1",
+              "TX",
+              8
+            ],
+            [
+              "LSCO",
+              "RCC_LSCO",
+              0
+            ],
+            [
+              "QUADSPI",
+              "BK1_NCS",
+              10
+            ],
+            [
+              "TIM2",
+              "CH3",
+              1
+            ]
+          ]
         },
         {
           "position": 3,
@@ -212,7 +415,13 @@
             "mcu:PC6"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LCD",
+              "SEG24",
+              11
+            ]
+          ]
         },
         {
           "position": 4,
@@ -223,7 +432,48 @@
             "mcu:PA10"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C1",
+              "SDA",
+              4
+            ],
+            [
+              "LCD",
+              "COM2",
+              11
+            ],
+            [
+              "SAI1",
+              "D1",
+              3
+            ],
+            [
+              "SAI1",
+              "SD_A",
+              13
+            ],
+            [
+              "TIM1",
+              "CH3",
+              1
+            ],
+            [
+              "TIM17",
+              "BKIN",
+              14
+            ],
+            [
+              "USART1",
+              "RX",
+              7
+            ],
+            [
+              "USB",
+              "CRS_SYNC",
+              10
+            ]
+          ]
         },
         {
           "position": 5,
@@ -234,7 +484,33 @@
             "mcu:PC10"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LCD",
+              "COM4",
+              11
+            ],
+            [
+              "LCD",
+              "SEG28",
+              11
+            ],
+            [
+              "LCD",
+              "SEG40",
+              11
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED1",
+              0
+            ],
+            [
+              "TSC",
+              "G3_IO2",
+              9
+            ]
+          ]
         },
         {
           "position": 6,
@@ -245,7 +521,43 @@
             "mcu:PA15"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LCD",
+              "SEG17",
+              11
+            ],
+            [
+              "MCO",
+              "RCC_MCO",
+              6
+            ],
+            [
+              "SPI1",
+              "NSS",
+              5
+            ],
+            [
+              "TIM2",
+              "CH1",
+              1
+            ],
+            [
+              "TIM2",
+              "ETR",
+              2
+            ],
+            [
+              "TRACE",
+              "SYS_JTDI",
+              0
+            ],
+            [
+              "TSC",
+              "G3_IO1",
+              9
+            ]
+          ]
         },
         {
           "position": 7,
@@ -256,7 +568,43 @@
             "mcu:PA8"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LCD",
+              "COM0",
+              11
+            ],
+            [
+              "LPTIM2",
+              "OUT",
+              14
+            ],
+            [
+              "MCO",
+              "RCC_MCO",
+              0
+            ],
+            [
+              "SAI1",
+              "CK2",
+              3
+            ],
+            [
+              "SAI1",
+              "SCK_A",
+              13
+            ],
+            [
+              "TIM1",
+              "CH1",
+              1
+            ],
+            [
+              "USART1",
+              "CK",
+              7
+            ]
+          ]
         },
         {
           "position": 8,
@@ -284,7 +632,38 @@
             "mcu:PC12"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LCD",
+              "COM6",
+              11
+            ],
+            [
+              "LCD",
+              "SEG30",
+              11
+            ],
+            [
+              "LCD",
+              "SEG42",
+              11
+            ],
+            [
+              "LSCO",
+              "RCC_LSCO",
+              6
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED3",
+              0
+            ],
+            [
+              "TSC",
+              "G3_IO4",
+              9
+            ]
+          ]
         },
         {
           "position": 2,
@@ -295,7 +674,43 @@
             "mcu:PA9"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C1",
+              "SCL",
+              4
+            ],
+            [
+              "LCD",
+              "COM1",
+              11
+            ],
+            [
+              "SAI1",
+              "D2",
+              3
+            ],
+            [
+              "SAI1",
+              "FS_A",
+              13
+            ],
+            [
+              "SPI2",
+              "SCK",
+              5
+            ],
+            [
+              "TIM1",
+              "CH2",
+              1
+            ],
+            [
+              "USART1",
+              "TX",
+              7
+            ]
+          ]
         },
         {
           "position": 3,
@@ -318,7 +733,43 @@
             "mcu:PA7"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "COMP2",
+              "OUT",
+              12
+            ],
+            [
+              "I2C3",
+              "SCL",
+              4
+            ],
+            [
+              "LCD",
+              "SEG4",
+              11
+            ],
+            [
+              "QUADSPI",
+              "BK1_IO2",
+              10
+            ],
+            [
+              "SPI1",
+              "MOSI",
+              5
+            ],
+            [
+              "TIM1",
+              "CH1N",
+              1
+            ],
+            [
+              "TIM17",
+              "CH1",
+              14
+            ]
+          ]
         },
         {
           "position": 5,
@@ -329,7 +780,38 @@
             "mcu:PA6"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LCD",
+              "SEG3",
+              11
+            ],
+            [
+              "LPUART1",
+              "CTS",
+              8
+            ],
+            [
+              "QUADSPI",
+              "BK1_IO3",
+              10
+            ],
+            [
+              "SPI1",
+              "MISO",
+              5
+            ],
+            [
+              "TIM1",
+              "BKIN",
+              12
+            ],
+            [
+              "TIM16",
+              "CH1",
+              14
+            ]
+          ]
         },
         {
           "position": 6,
@@ -340,7 +822,33 @@
             "mcu:PA5"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM2",
+              "ETR",
+              14
+            ],
+            [
+              "SAI1",
+              "SD_B",
+              13
+            ],
+            [
+              "SPI1",
+              "SCK",
+              5
+            ],
+            [
+              "TIM2",
+              "CH1",
+              1
+            ],
+            [
+              "TIM2",
+              "ETR",
+              2
+            ]
+          ]
         },
         {
           "position": 7,
@@ -372,7 +880,53 @@
             "mcu:PB9"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C1",
+              "SDA",
+              4
+            ],
+            [
+              "IR",
+              "OUT",
+              8
+            ],
+            [
+              "LCD",
+              "COM3",
+              11
+            ],
+            [
+              "QUADSPI",
+              "BK1_IO0",
+              10
+            ],
+            [
+              "SAI1",
+              "D2",
+              3
+            ],
+            [
+              "SAI1",
+              "FS_A",
+              13
+            ],
+            [
+              "SPI2",
+              "NSS",
+              5
+            ],
+            [
+              "TIM1",
+              "CH3N",
+              1
+            ],
+            [
+              "TIM17",
+              "CH1",
+              14
+            ]
+          ]
         },
         {
           "position": 10,
@@ -383,7 +937,43 @@
             "mcu:PB8"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C1",
+              "SCL",
+              4
+            ],
+            [
+              "LCD",
+              "SEG16",
+              11
+            ],
+            [
+              "QUADSPI",
+              "BK1_IO1",
+              10
+            ],
+            [
+              "SAI1",
+              "CK1",
+              3
+            ],
+            [
+              "SAI1",
+              "MCLK_A",
+              13
+            ],
+            [
+              "TIM1",
+              "CH2N",
+              1
+            ],
+            [
+              "TIM16",
+              "CH1",
+              14
+            ]
+          ]
         }
       ]
     },
@@ -398,7 +988,38 @@
             "PB11"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "COMP2",
+              "OUT",
+              12
+            ],
+            [
+              "I2C3",
+              "SDA",
+              4
+            ],
+            [
+              "LCD",
+              "SEG11",
+              11
+            ],
+            [
+              "LPUART1",
+              "TX",
+              8
+            ],
+            [
+              "QUADSPI",
+              "BK1_NCS",
+              10
+            ],
+            [
+              "TIM2",
+              "CH4",
+              1
+            ]
+          ]
         },
         {
           "position": 2,
@@ -408,7 +1029,33 @@
             "PB2"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C3",
+              "SMBA",
+              4
+            ],
+            [
+              "LCD",
+              "VLCD",
+              11
+            ],
+            [
+              "LPTIM1",
+              "OUT",
+              1
+            ],
+            [
+              "SAI1",
+              "EXTCLK",
+              13
+            ],
+            [
+              "SPI1",
+              "NSS",
+              5
+            ]
+          ]
         },
         {
           "position": 3,
@@ -418,7 +1065,18 @@
             "PC5"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LCD",
+              "SEG23",
+              11
+            ],
+            [
+              "SAI1",
+              "D3",
+              3
+            ]
+          ]
         },
         {
           "position": 4,
@@ -514,7 +1172,28 @@
             "PA13"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "IR",
+              "OUT",
+              8
+            ],
+            [
+              "SAI1",
+              "SD_B",
+              13
+            ],
+            [
+              "TRACE",
+              "SYS_JTMS-SWDIO",
+              0
+            ],
+            [
+              "USB",
+              "NOE",
+              10
+            ]
+          ]
         },
         {
           "position": 14,
@@ -534,7 +1213,33 @@
             "PA14"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C1",
+              "SMBA",
+              4
+            ],
+            [
+              "LCD",
+              "SEG5",
+              11
+            ],
+            [
+              "LPTIM1",
+              "OUT",
+              1
+            ],
+            [
+              "SAI1",
+              "FS_B",
+              13
+            ],
+            [
+              "TRACE",
+              "SYS_JTCK-SWCLK",
+              0
+            ]
+          ]
         },
         {
           "position": 16,
@@ -656,7 +1361,33 @@
             "PC0"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C3",
+              "SCL",
+              4
+            ],
+            [
+              "LCD",
+              "SEG18",
+              11
+            ],
+            [
+              "LPTIM1",
+              "IN1",
+              1
+            ],
+            [
+              "LPTIM2",
+              "IN1",
+              14
+            ],
+            [
+              "LPUART1",
+              "RX",
+              8
+            ]
+          ]
         },
         {
           "position": 29,
@@ -674,7 +1405,33 @@
             "PC1"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C3",
+              "SDA",
+              4
+            ],
+            [
+              "LCD",
+              "SEG19",
+              11
+            ],
+            [
+              "LPTIM1",
+              "OUT",
+              1
+            ],
+            [
+              "LPUART1",
+              "TX",
+              8
+            ],
+            [
+              "SPI2",
+              "MOSI",
+              3
+            ]
+          ]
         },
         {
           "position": 31,
@@ -714,7 +1471,28 @@
             "PA0"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "COMP1",
+              "OUT",
+              12
+            ],
+            [
+              "SAI1",
+              "EXTCLK",
+              13
+            ],
+            [
+              "TIM2",
+              "CH1",
+              1
+            ],
+            [
+              "TIM2",
+              "ETR",
+              14
+            ]
+          ]
         },
         {
           "position": 35,
@@ -732,7 +1510,38 @@
             "PC3"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LCD",
+              "VLCD",
+              11
+            ],
+            [
+              "LPTIM1",
+              "ETR",
+              1
+            ],
+            [
+              "LPTIM2",
+              "ETR",
+              14
+            ],
+            [
+              "SAI1",
+              "D1",
+              3
+            ],
+            [
+              "SAI1",
+              "SD_A",
+              13
+            ],
+            [
+              "SPI2",
+              "MOSI",
+              5
+            ]
+          ]
         },
         {
           "position": 37,
@@ -750,7 +1559,23 @@
             "PC2"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LCD",
+              "SEG20",
+              11
+            ],
+            [
+              "LPTIM1",
+              "IN2",
+              1
+            ],
+            [
+              "SPI2",
+              "MISO",
+              5
+            ]
+          ]
         }
       ]
     },
@@ -765,7 +1590,13 @@
             "PC4"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LCD",
+              "SEG22",
+              11
+            ]
+          ]
         },
         {
           "position": 2,
@@ -783,7 +1614,43 @@
             "PB8"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C1",
+              "SCL",
+              4
+            ],
+            [
+              "LCD",
+              "SEG16",
+              11
+            ],
+            [
+              "QUADSPI",
+              "BK1_IO1",
+              10
+            ],
+            [
+              "SAI1",
+              "CK1",
+              3
+            ],
+            [
+              "SAI1",
+              "MCLK_A",
+              13
+            ],
+            [
+              "TIM1",
+              "CH2N",
+              1
+            ],
+            [
+              "TIM16",
+              "CH1",
+              14
+            ]
+          ]
         },
         {
           "position": 4,
@@ -793,7 +1660,53 @@
             "PB4"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C3",
+              "SDA",
+              4
+            ],
+            [
+              "LCD",
+              "SEG8",
+              11
+            ],
+            [
+              "SAI1",
+              "MCLK_B",
+              13
+            ],
+            [
+              "SPI1",
+              "MISO",
+              5
+            ],
+            [
+              "TIM17",
+              "BKIN",
+              14
+            ],
+            [
+              "TRACE",
+              "SYS_JTRST",
+              0
+            ],
+            [
+              "TSC",
+              "G2_IO1",
+              9
+            ],
+            [
+              "USART1",
+              "CTS",
+              7
+            ],
+            [
+              "USART1",
+              "NSS",
+              7
+            ]
+          ]
         },
         {
           "position": 5,
@@ -803,7 +1716,53 @@
             "PB9"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C1",
+              "SDA",
+              4
+            ],
+            [
+              "IR",
+              "OUT",
+              8
+            ],
+            [
+              "LCD",
+              "COM3",
+              11
+            ],
+            [
+              "QUADSPI",
+              "BK1_IO0",
+              10
+            ],
+            [
+              "SAI1",
+              "D2",
+              3
+            ],
+            [
+              "SAI1",
+              "FS_A",
+              13
+            ],
+            [
+              "SPI2",
+              "NSS",
+              5
+            ],
+            [
+              "TIM1",
+              "CH3N",
+              1
+            ],
+            [
+              "TIM17",
+              "CH1",
+              14
+            ]
+          ]
         },
         {
           "position": 6,
@@ -813,7 +1772,43 @@
             "PB7"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C1",
+              "SDA",
+              4
+            ],
+            [
+              "LCD",
+              "SEG21",
+              11
+            ],
+            [
+              "LPTIM1",
+              "IN2",
+              1
+            ],
+            [
+              "TIM1",
+              "BKIN",
+              3
+            ],
+            [
+              "TIM17",
+              "CH1N",
+              14
+            ],
+            [
+              "TSC",
+              "G2_IO4",
+              9
+            ],
+            [
+              "USART1",
+              "RX",
+              7
+            ]
+          ]
         },
         {
           "position": 7,
@@ -861,7 +1856,33 @@
             "PA5"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM2",
+              "ETR",
+              14
+            ],
+            [
+              "SAI1",
+              "SD_B",
+              13
+            ],
+            [
+              "SPI1",
+              "SCK",
+              5
+            ],
+            [
+              "TIM2",
+              "CH1",
+              1
+            ],
+            [
+              "TIM2",
+              "ETR",
+              2
+            ]
+          ]
         },
         {
           "position": 12,
@@ -871,7 +1892,38 @@
             "PA11"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "SPI1",
+              "MISO",
+              5
+            ],
+            [
+              "TIM1",
+              "BKIN2",
+              12
+            ],
+            [
+              "TIM1",
+              "CH4",
+              1
+            ],
+            [
+              "USART1",
+              "CTS",
+              7
+            ],
+            [
+              "USART1",
+              "NSS",
+              7
+            ],
+            [
+              "USB",
+              "DM",
+              10
+            ]
+          ]
         },
         {
           "position": 13,
@@ -881,7 +1933,38 @@
             "PA6"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LCD",
+              "SEG3",
+              11
+            ],
+            [
+              "LPUART1",
+              "CTS",
+              8
+            ],
+            [
+              "QUADSPI",
+              "BK1_IO3",
+              10
+            ],
+            [
+              "SPI1",
+              "MISO",
+              5
+            ],
+            [
+              "TIM1",
+              "BKIN",
+              12
+            ],
+            [
+              "TIM16",
+              "CH1",
+              14
+            ]
+          ]
         },
         {
           "position": 14,
@@ -891,7 +1974,38 @@
             "PA12"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPUART1",
+              "RX",
+              8
+            ],
+            [
+              "SPI1",
+              "MOSI",
+              5
+            ],
+            [
+              "TIM1",
+              "ETR",
+              1
+            ],
+            [
+              "USART1",
+              "DE",
+              7
+            ],
+            [
+              "USART1",
+              "RTS",
+              7
+            ],
+            [
+              "USB",
+              "DP",
+              10
+            ]
+          ]
         },
         {
           "position": 15,
@@ -913,7 +2027,48 @@
             "PB12"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C3",
+              "SMBA",
+              4
+            ],
+            [
+              "LCD",
+              "SEG12",
+              11
+            ],
+            [
+              "LPUART1",
+              "DE",
+              8
+            ],
+            [
+              "LPUART1",
+              "RTS",
+              8
+            ],
+            [
+              "SAI1",
+              "FS_A",
+              13
+            ],
+            [
+              "SPI2",
+              "NSS",
+              5
+            ],
+            [
+              "TIM1",
+              "BKIN",
+              3
+            ],
+            [
+              "TSC",
+              "G1_IO1",
+              9
+            ]
+          ]
         },
         {
           "position": 17,
@@ -943,7 +2098,43 @@
             "PA9"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C1",
+              "SCL",
+              4
+            ],
+            [
+              "LCD",
+              "COM1",
+              11
+            ],
+            [
+              "SAI1",
+              "D2",
+              3
+            ],
+            [
+              "SAI1",
+              "FS_A",
+              13
+            ],
+            [
+              "SPI2",
+              "SCK",
+              5
+            ],
+            [
+              "TIM1",
+              "CH2",
+              1
+            ],
+            [
+              "USART1",
+              "TX",
+              7
+            ]
+          ]
         },
         {
           "position": 20,
@@ -963,7 +2154,38 @@
             "PC12"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LCD",
+              "COM6",
+              11
+            ],
+            [
+              "LCD",
+              "SEG30",
+              11
+            ],
+            [
+              "LCD",
+              "SEG42",
+              11
+            ],
+            [
+              "LSCO",
+              "RCC_LSCO",
+              6
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED3",
+              0
+            ],
+            [
+              "TSC",
+              "G3_IO4",
+              9
+            ]
+          ]
         },
         {
           "position": 22,
@@ -973,7 +2195,18 @@
             "PB0"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "COMP1",
+              "OUT",
+              12
+            ],
+            [
+              "RF",
+              "TX_MOD_EXT_PA",
+              6
+            ]
+          ]
         },
         {
           "position": 23,
@@ -993,7 +2226,23 @@
             "PB1"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LPTIM2",
+              "IN1",
+              14
+            ],
+            [
+              "LPUART1",
+              "DE",
+              8
+            ],
+            [
+              "LPUART1",
+              "RTS",
+              8
+            ]
+          ]
         },
         {
           "position": 25,
@@ -1003,7 +2252,43 @@
             "PA8"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LCD",
+              "COM0",
+              11
+            ],
+            [
+              "LPTIM2",
+              "OUT",
+              14
+            ],
+            [
+              "MCO",
+              "RCC_MCO",
+              0
+            ],
+            [
+              "SAI1",
+              "CK2",
+              3
+            ],
+            [
+              "SAI1",
+              "SCK_A",
+              13
+            ],
+            [
+              "TIM1",
+              "CH1",
+              1
+            ],
+            [
+              "USART1",
+              "CK",
+              7
+            ]
+          ]
         },
         {
           "position": 26,
@@ -1026,7 +2311,43 @@
             "PA15"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LCD",
+              "SEG17",
+              11
+            ],
+            [
+              "MCO",
+              "RCC_MCO",
+              6
+            ],
+            [
+              "SPI1",
+              "NSS",
+              5
+            ],
+            [
+              "TIM2",
+              "CH1",
+              1
+            ],
+            [
+              "TIM2",
+              "ETR",
+              2
+            ],
+            [
+              "TRACE",
+              "SYS_JTDI",
+              0
+            ],
+            [
+              "TSC",
+              "G3_IO1",
+              9
+            ]
+          ]
         },
         {
           "position": 28,
@@ -1036,7 +2357,38 @@
             "PB14"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C3",
+              "SDA",
+              4
+            ],
+            [
+              "LCD",
+              "SEG14",
+              11
+            ],
+            [
+              "SAI1",
+              "MCLK_A",
+              13
+            ],
+            [
+              "SPI2",
+              "MISO",
+              5
+            ],
+            [
+              "TIM1",
+              "CH2N",
+              1
+            ],
+            [
+              "TSC",
+              "G1_IO3",
+              9
+            ]
+          ]
         },
         {
           "position": 29,
@@ -1046,7 +2398,33 @@
             "PC10"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LCD",
+              "COM4",
+              11
+            ],
+            [
+              "LCD",
+              "SEG28",
+              11
+            ],
+            [
+              "LCD",
+              "SEG40",
+              11
+            ],
+            [
+              "TRACE",
+              "SYS_TRACED1",
+              0
+            ],
+            [
+              "TSC",
+              "G3_IO2",
+              9
+            ]
+          ]
         },
         {
           "position": 30,
@@ -1068,7 +2446,48 @@
             "PA10"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C1",
+              "SDA",
+              4
+            ],
+            [
+              "LCD",
+              "COM2",
+              11
+            ],
+            [
+              "SAI1",
+              "D1",
+              3
+            ],
+            [
+              "SAI1",
+              "SD_A",
+              13
+            ],
+            [
+              "TIM1",
+              "CH3",
+              1
+            ],
+            [
+              "TIM17",
+              "BKIN",
+              14
+            ],
+            [
+              "USART1",
+              "RX",
+              7
+            ],
+            [
+              "USB",
+              "CRS_SYNC",
+              10
+            ]
+          ]
         },
         {
           "position": 32,
@@ -1088,7 +2507,13 @@
             "PC6"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LCD",
+              "SEG24",
+              11
+            ]
+          ]
         },
         {
           "position": 34,
@@ -1098,7 +2523,48 @@
             "PB6"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "I2C1",
+              "SCL",
+              4
+            ],
+            [
+              "LCD",
+              "SEG6",
+              11
+            ],
+            [
+              "LPTIM1",
+              "ETR",
+              1
+            ],
+            [
+              "MCO",
+              "RCC_MCO",
+              0
+            ],
+            [
+              "SAI1",
+              "FS_B",
+              13
+            ],
+            [
+              "TIM16",
+              "CH1N",
+              14
+            ],
+            [
+              "TSC",
+              "G2_IO3",
+              9
+            ],
+            [
+              "USART1",
+              "TX",
+              7
+            ]
+          ]
         },
         {
           "position": 35,
@@ -1120,7 +2586,13 @@
             "PD0"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "SPI2",
+              "NSS",
+              5
+            ]
+          ]
         },
         {
           "position": 37,
@@ -1130,7 +2602,38 @@
             "PA3"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "LCD",
+              "SEG2",
+              11
+            ],
+            [
+              "LPUART1",
+              "RX",
+              8
+            ],
+            [
+              "QUADSPI",
+              "CLK",
+              10
+            ],
+            [
+              "SAI1",
+              "CK1",
+              3
+            ],
+            [
+              "SAI1",
+              "MCLK_A",
+              13
+            ],
+            [
+              "TIM2",
+              "CH4",
+              1
+            ]
+          ]
         },
         {
           "position": 38,
@@ -1140,7 +2643,13 @@
             "PD1"
           ],
           "power": false,
-          "af": []
+          "af": [
+            [
+              "SPI2",
+              "SCK",
+              5
+            ]
+          ]
         }
       ]
     }
@@ -1162,61 +2671,361 @@
       "pin": "PA11",
       "label": "USB_DM",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "SPI1",
+          "MISO",
+          5
+        ],
+        [
+          "TIM1",
+          "BKIN2",
+          12
+        ],
+        [
+          "TIM1",
+          "CH4",
+          1
+        ],
+        [
+          "USART1",
+          "CTS",
+          7
+        ],
+        [
+          "USART1",
+          "NSS",
+          7
+        ],
+        [
+          "USB",
+          "DM",
+          10
+        ]
+      ]
     },
     {
       "pin": "PA12",
       "label": "USB_DP",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LPUART1",
+          "RX",
+          8
+        ],
+        [
+          "SPI1",
+          "MOSI",
+          5
+        ],
+        [
+          "TIM1",
+          "ETR",
+          1
+        ],
+        [
+          "USART1",
+          "DE",
+          7
+        ],
+        [
+          "USART1",
+          "RTS",
+          7
+        ],
+        [
+          "USB",
+          "DP",
+          10
+        ]
+      ]
     },
     {
       "pin": "PA13",
       "label": "JTMS",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "IR",
+          "OUT",
+          8
+        ],
+        [
+          "SAI1",
+          "SD_B",
+          13
+        ],
+        [
+          "TRACE",
+          "SYS_JTMS-SWDIO",
+          0
+        ],
+        [
+          "USB",
+          "NOE",
+          10
+        ]
+      ]
     },
     {
       "pin": "PA14",
       "label": "JTCK",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "I2C1",
+          "SMBA",
+          4
+        ],
+        [
+          "LCD",
+          "SEG5",
+          11
+        ],
+        [
+          "LPTIM1",
+          "OUT",
+          1
+        ],
+        [
+          "SAI1",
+          "FS_B",
+          13
+        ],
+        [
+          "TRACE",
+          "SYS_JTCK-SWCLK",
+          0
+        ]
+      ]
     },
     {
       "pin": "PB0",
       "label": "LD2 [Green Led]",
       "kind": "led",
-      "af": []
+      "af": [
+        [
+          "COMP1",
+          "OUT",
+          12
+        ],
+        [
+          "RF",
+          "TX_MOD_EXT_PA",
+          6
+        ]
+      ]
     },
     {
       "pin": "PB1",
       "label": "LD3 [Red Led]",
       "kind": "led",
-      "af": []
+      "af": [
+        [
+          "LPTIM2",
+          "IN1",
+          14
+        ],
+        [
+          "LPUART1",
+          "DE",
+          8
+        ],
+        [
+          "LPUART1",
+          "RTS",
+          8
+        ]
+      ]
     },
     {
       "pin": "PB3",
       "label": "JTDO",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "LCD",
+          "SEG7",
+          11
+        ],
+        [
+          "SAI1",
+          "SCK_B",
+          13
+        ],
+        [
+          "SPI1",
+          "SCK",
+          5
+        ],
+        [
+          "TIM2",
+          "CH2",
+          1
+        ],
+        [
+          "TRACE",
+          "SYS_JTDO-SWO",
+          0
+        ],
+        [
+          "USART1",
+          "DE",
+          7
+        ],
+        [
+          "USART1",
+          "RTS",
+          7
+        ]
+      ]
     },
     {
       "pin": "PB5",
       "label": "LD1 [Blue Led]",
       "kind": "led",
-      "af": []
+      "af": [
+        [
+          "COMP2",
+          "OUT",
+          12
+        ],
+        [
+          "I2C1",
+          "SMBA",
+          4
+        ],
+        [
+          "LCD",
+          "SEG9",
+          11
+        ],
+        [
+          "LPTIM1",
+          "IN1",
+          1
+        ],
+        [
+          "LPUART1",
+          "TX",
+          8
+        ],
+        [
+          "SAI1",
+          "SD_B",
+          13
+        ],
+        [
+          "SPI1",
+          "MOSI",
+          5
+        ],
+        [
+          "TIM16",
+          "BKIN",
+          14
+        ],
+        [
+          "TSC",
+          "G2_IO2",
+          9
+        ],
+        [
+          "USART1",
+          "CK",
+          7
+        ]
+      ]
     },
     {
       "pin": "PB6",
       "label": "STLINK_RX",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "I2C1",
+          "SCL",
+          4
+        ],
+        [
+          "LCD",
+          "SEG6",
+          11
+        ],
+        [
+          "LPTIM1",
+          "ETR",
+          1
+        ],
+        [
+          "MCO",
+          "RCC_MCO",
+          0
+        ],
+        [
+          "SAI1",
+          "FS_B",
+          13
+        ],
+        [
+          "TIM16",
+          "CH1N",
+          14
+        ],
+        [
+          "TSC",
+          "G2_IO3",
+          9
+        ],
+        [
+          "USART1",
+          "TX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PB7",
       "label": "STLINK_TX",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "I2C1",
+          "SDA",
+          4
+        ],
+        [
+          "LCD",
+          "SEG21",
+          11
+        ],
+        [
+          "LPTIM1",
+          "IN2",
+          1
+        ],
+        [
+          "TIM1",
+          "BKIN",
+          3
+        ],
+        [
+          "TIM17",
+          "CH1N",
+          14
+        ],
+        [
+          "TSC",
+          "G2_IO4",
+          9
+        ],
+        [
+          "USART1",
+          "RX",
+          7
+        ]
+      ]
     },
     {
       "pin": "PC13",
@@ -1240,19 +3049,37 @@
       "pin": "PC4",
       "label": "B1 [Push Button]",
       "kind": "button",
-      "af": []
+      "af": [
+        [
+          "LCD",
+          "SEG22",
+          11
+        ]
+      ]
     },
     {
       "pin": "PD0",
       "label": "B2 [Push Button]",
       "kind": "button",
-      "af": []
+      "af": [
+        [
+          "SPI2",
+          "NSS",
+          5
+        ]
+      ]
     },
     {
       "pin": "PD1",
       "label": "B3 [Push Button]",
       "kind": "button",
-      "af": []
+      "af": [
+        [
+          "SPI2",
+          "SCK",
+          5
+        ]
+      ]
     },
     {
       "pin": "VP_SYS_VS_Systick",
@@ -1336,6 +3163,11 @@
       "source": "UM2819 STM32 Nucleo-64 board (MB1355)",
       "commit": "Rev 1 (Nov-2025)",
       "license": "(c) STMicroelectronics, no license stated; factual pin assignments only"
+    },
+    "af": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

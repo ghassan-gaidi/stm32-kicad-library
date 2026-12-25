@@ -27,13 +27,29 @@
       "pin": "PA13",
       "label": "T_JTMS",
       "kind": "gpio",
-      "af": []
+      "af": [
+        [
+          "IR",
+          "OUT",
+          1
+        ],
+        [
+          "TRACE",
+          "SYS_SWDIO",
+          0
+        ]
+      ]
     },
     {
       "pin": "PA14-BOOT0",
       "label": "T_JTCK",
       "kind": "gpio",
       "af": [
+        [
+          "TRACE",
+          "SYS_SWCLK",
+          0
+        ],
         [
           "USART2",
           "TX",
@@ -53,7 +69,7 @@
         ],
         [
           "SPI1",
-          "I2S_SD",
+          "I2S1_SD",
           0
         ],
         [
@@ -118,14 +134,14 @@
       "kind": "gpio",
       "af": [
         [
-          "RCC",
-          "OSC32_EN",
-          0
+          "OSC",
+          "RCC_OSC_EN",
+          1
         ],
         [
-          "RCC",
-          "OSC_EN",
-          1
+          "OSC32",
+          "RCC_OSC32_EN",
+          0
         ]
       ]
     },
@@ -204,9 +220,9 @@
       "license": null
     },
     "af": {
-      "source": "stm32-data-generated",
-      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
-      "license": null
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
     }
   },
   "licenses": {

@@ -22,8 +22,8 @@
 |  | PC0 | PC0_RESERVED |  |  | I2C3:SCL:7;LPTIM1:IN1:0;LPUART1:RX:6;TSC:G7_IO1:3 |
 |  | PC1 | PC1_RESERVED |  |  | I2C3:SDA:7;LPTIM1:OUT:0;LPUART1:TX:6;TSC:G7_IO2:3 |
 |  | PC13 | PC13_RESERVED |  |  |  |
-|  | PC2 | PC2_RESERVED |  |  | LPTIM1:IN2:0;SPI2:I2S_MCK:2;SPI2:MISO:2;TSC:G7_IO3:3 |
-|  | PH0-OSC_IN |  |  |  | CRS:SYNC:0 |
+|  | PC2 | PC2_RESERVED |  |  | LPTIM1:IN2:0;SPI2:I2S2_MCK:2;SPI2:MISO:2;TSC:G7_IO3:3 |
+|  | PH0-OSC_IN |  |  |  | USB:CRS_SYNC:0 |
 |  | PH1-OSC_OUT |  |  |  |  |
 |  | VP_RTC_VS_RTC_Activate |  |  |  |  |
 |  | VP_RTC_VS_RTC_Alarm_A_Intern |  |  |  |  |
