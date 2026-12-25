@@ -1,20 +1,33 @@
-# STM32 KiCad Library
+<div align="center">
+  <h1>STM32 KiCad Library</h1>
 
-**The biggest STM32 symbol library for KiCad** — 3,283 concrete STM32 MCU
-symbols across 30 family libraries, plus 243 STM32 board symbols and 31
-measured board footprints, generated reproducibly from pinned upstream data.
+  <p><strong>The biggest STM32 symbol library for KiCad</strong><br>
+  3,283 concrete MCU symbols across 30 family libraries, 243 board symbols and 31 measured board footprints, generated reproducibly from pinned upstream data.</p>
 
-| Artifact | Count | Path |
-|---|---|---|
+  <p>
+    <a href="https://github.com/ghassan-gaidi/stm32-kicad-library/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/ghassan-gaidi/stm32-kicad-library?style=flat-square&labelColor=3B352C&color=840000"></a>
+    <img alt="KiCad 10" src="https://img.shields.io/badge/KiCad-10-840000?style=flat-square&labelColor=3B352C">
+    <img alt="MCU symbols: 3,283" src="https://img.shields.io/badge/MCU%20symbols-3%2C283-0F6B6B?style=flat-square&labelColor=3B352C">
+    <img alt="Board symbols: 243" src="https://img.shields.io/badge/Board%20symbols-243-7A5E00?style=flat-square&labelColor=3B352C">
+    <img alt="Footprints: 31" src="https://img.shields.io/badge/Footprints-31-2F6B3A?style=flat-square&labelColor=3B352C">
+  </p>
+
+  <img src="docs/images/readme-hero.png" alt="Rendered KiCad symbols from the library: STM32L011D3Px, STM32C011F4Px and STM32F100C4Tx MCUs beside BlackPill and BluePill board symbols" width="100%">
+</div>
+
+## Contents
+
+| Artifact | Count | Location |
+|---|:---:|---|
 | MCU family symbol libraries | 30 | `kicad/symbols/STM32_MCU_*.kicad_sym` |
-| Concrete MCU symbols | 3,283 | (plus 545 shared parent symbols with `extends`) |
+| Concrete MCU symbols | 3,283 | plus 545 shared parent symbols with `extends` |
 | Board symbol library | 1 | `kicad/symbols/STM32_Boards.kicad_sym` |
-| Board symbols (boards with real pin data) | 243 | in `STM32_Boards.kicad_sym` (89 header-mapped, 154 used-pin) |
-| Measured board footprints | 31 | `kicad/footprints/STM32_Boards.pretty/` (24 with Edge.Cuts outline, 7 pads-only) |
+| Board symbols (boards with real pin data) | 243 | 89 header-mapped, 154 used-pin |
+| Measured board footprints | 31 | `kicad/footprints/STM32_Boards.pretty/` (24 with `Edge.Cuts` outline, 7 pads-only) |
 | Pinout tables | 460 | `gen/pinout/<slug>.csv` + `.md` |
 | Canonical board / MCU documents | 460 / 2,625 | `data/canonical/` |
 
-## Why
+## Why this library
 
 Official KiCad libraries provide 20 STM32 symbol libraries with 2,820 symbols
 (2,290 of which match concrete parts here) and 13 STM32 module symbols, with
@@ -60,14 +73,22 @@ python3 install.py
 `install.py` copies the libraries to `~/kicad-libs/stm32-kicad-library` and
 registers all 31 symbol libraries and the `STM32_Boards` footprint library in
 every detected KiCad 10 configuration (Linux native and Flatpak, macOS,
-Windows). It is idempotent, backs up modified library tables, and supports
-`--dry-run`, `--uninstall`, `--dest PATH` and `--config-dir PATH`. From a
-checkout, run `python3 scripts/install_kicad.py`.
+Windows). It is idempotent and backs up any library table it modifies.
 
-### Manual installation
+| Option | Effect |
+|---|---|
+| `--dry-run` | Print planned copies and table edits without writing |
+| `--uninstall` | Remove managed table entries and the destination folder |
+| `--dest PATH` | Install somewhere other than `~/kicad-libs/stm32-kicad-library` |
+| `--config-dir PATH` | Target a specific KiCad version config directory (repeatable) |
 
-Release packages are self-contained; from a checkout you can add the
-libraries directly:
+From a checkout, run `python3 scripts/install_kicad.py`.
+
+<details>
+<summary>Manual installation (step by step)</summary>
+
+Release packages are self-contained; from a checkout you can add the libraries
+directly instead of running the installer:
 
 1. Symbol libraries: **Preferences → Manage Symbol Libraries → Add Existing**
    and add every `.kicad_sym` from `symbols/` (release package) or
@@ -77,6 +98,8 @@ libraries directly:
    Existing** and add `footprints/STM32_Boards.pretty` (release package) or
    `kicad/footprints/STM32_Boards.pretty` (checkout) with nickname
    `STM32_Boards`.
+
+</details>
 
 See [`docs/tooling.md`](docs/tooling.md) for tool versions and verification.
 
@@ -89,8 +112,10 @@ make verify         # coverage + kicad-cli parse/upgrade/SVG checks
 
 Requirements: `python3` (stdlib only), `git`, `bash`, KiCad 10 stock libraries
 for generation, and `kicad-cli` (via PATH or Flatpak `org.kicad.KiCad`) for
-`report`/`verify` and package SVG previews. `make rebuild` is idempotent;
-single stages:
+`report`/`verify` and package SVG previews. `make rebuild` is idempotent.
+
+<details>
+<summary>Single stages</summary>
 
 ```bash
 make fetch        # link/clone pinned upstream repos into data/raw
@@ -102,6 +127,8 @@ make verify       # coverage + kicad-cli parse/upgrade/SVG checks
 make package      # dist/stm32-kicad-library-v1.0.0.zip + .sha256
 make test         # installer unit tests
 ```
+
+</details>
 
 `make package` bundles the symbol libraries, measured footprints, representative
 SVG previews, `sym-lib-table`/`fp-lib-table` snippets (using `${STLIB}`), install
@@ -146,17 +173,18 @@ kicad/                 generated installable KiCad libraries
   symbols/             30 MCU family libs + STM32_Boards.kicad_sym
   footprints/          STM32_Boards.pretty (31 measured boards)
 schema/                JSON Schemas + validate.py
-scripts/               fetch, parse, merge, generate, report, verify, package
+scripts/               fetch, parse, merge, generate, report, verify, package, install
+tests/                 installer unit tests
 docs/                  plan, specs, tooling notes
 SOURCES.md             pinned sources, commits, licenses
 ```
 
 ## Coverage and known gaps
 
-- **MCU coverage:** 3,283 concrete parts across 30 families (C0, C5, F0, F1, F2,
-  F3, F4, F7, G0, G4, G5, H5, H7, L0, L1, L4, L4+, L5, MP1, MP2, N6, U0, U3, U5,
-  WB, WB0, WBA, WL, WL3, WL4), including newer families missing from the stock
-  KiCad STM32 libraries.
+- **MCU coverage:** 3,283 concrete parts across 30 families (`C0` `C5` `F0`
+  `F1` `F2` `F3` `F4` `F7` `G0` `G4` `G5` `H5` `H7` `L0` `L1` `L4` `L4+` `L5`
+  `MP1` `MP2` `N6` `U0` `U3` `U5` `WB` `WB0` `WBA` `WL` `WL3` `WL4`), including
+  newer families missing from the stock KiCad STM32 libraries.
 - **Board coverage:** 243 of 460 canonical boards have real pin data today (89
   header-mapped from cited ST manuals and vendor sources, 154 from ST `.ioc`
   used pins). The remaining 217 have no pin source yet and are omitted, not
@@ -164,9 +192,9 @@ SOURCES.md             pinned sources, commits, licenses
 - **Footprint gaps:** 405 MCU symbols have no matching stock footprint (new
   packages / BGA variants) and are listed in
   [`gen/unmatched_footprints.csv`](gen/unmatched_footprints.csv); 31 boards
-  have measured pads (`gen/missing_dims.csv` lists the gaps, including 3 WeAct
-  boards with an outline but no pad coordinates and 7 pads-only Nucleo-32
-  boards without an outline).
+  have measured pads ([`gen/missing_dims.csv`](gen/missing_dims.csv) lists the
+  gaps, including 3 WeAct boards with an outline but no pad coordinates and 7
+  pads-only Nucleo-32 boards without an outline).
 - **Datasheets:** 2,290 concrete MCU symbols reuse the official KiCad ST
   datasheet URL; unmatched parts leave the property blank.
 - **F1 AF numbers:** F1 parts use AFIO remapping and ST's GPIO XML carries no
@@ -175,7 +203,8 @@ SOURCES.md             pinned sources, commits, licenses
   family libraries) come from modm-devices, since ST open pin data has no
   entries for these families yet.
 
-Missing data is left blank or tagged, never guessed.
+> [!NOTE]
+> Missing data is left blank or tagged, never guessed.
 
 ## Sources, attribution and licenses
 
@@ -194,10 +223,11 @@ into `data/raw/` or clones there if absent. Neither is committed.
   datasheet URLs) — CC-BY-SA-4.0 with KiCad exception
 - Vendor manuals/pin tables (curated headers) — cited in `SOURCES.md`
 
-Because generated artifacts derive from multiple upstream licenses, **this
-repository carries no blanket license of its own**; check `SOURCES.md`, the
-per-field `provenance` entries in canonical JSON, and the per-source NOTICE in
-release packages before redistributing a given file.
+> [!IMPORTANT]
+> Because generated artifacts derive from multiple upstream licenses, **this
+> repository carries no blanket license of its own**. Check `SOURCES.md`, the
+> per-field `provenance` entries in canonical JSON, and the per-source NOTICE in
+> release packages before redistributing a given file.
 
 ## Documentation
 
