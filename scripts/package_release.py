@@ -39,7 +39,22 @@ INSTALL = """# STM32 KiCad Library — installation
 This package contains KiCad 10 symbol libraries (`symbols/`) and measured
 board footprints (`footprints/STM32_Boards.pretty/`).
 
-## Symbol libraries
+## Quick install
+
+```bash
+unzip stm32-kicad-library-v1.0.0.zip
+cd stm32-kicad-library
+python3 install.py
+```
+
+`install.py` copies the libraries to `~/kicad-libs/stm32-kicad-library` and
+registers them in every detected KiCad 10 configuration (Linux native and
+Flatpak, macOS, Windows). Options: `--dry-run`, `--uninstall`, `--dest PATH`,
+`--config-dir PATH` (repeatable). Run `python3 install.py --help` for details.
+
+## Manual installation
+
+### Symbol libraries
 
 All 31 `.kicad_sym` files live in `symbols/`:
 
@@ -63,7 +78,7 @@ entries). It uses `${STLIB}` for the path to the extracted folder; either:
   extracted folder, or
 - replace `${STLIB}` with the absolute path of the extracted folder.
 
-## Footprint library
+### Footprint library
 
 Add the one footprint library:
 
@@ -96,6 +111,7 @@ When installed with Flatpak, prefix with
 ## Layout
 
 ```
+install.py                  quick installer for KiCad 10
 symbols/                    31 KiCad 10 symbol libraries
 footprints/STM32_Boards.pretty/   31 measured board footprints (24 with outline, 7 pads-only)
 tables/sym-lib-table        example global/project symbol table (uses ${STLIB})
@@ -224,7 +240,11 @@ def representative_mcu_symbol(path: Path) -> str:
 def symbol_table(symbols: list[Path]) -> str:
     lines = ["(sym_lib_table", "\t(version 7)"]
     for path in symbols:
-        descr = "STM32 board symbols" if path.stem == "STM32_Boards" else f"STM32 {path.stem}"
+        if path.stem == "STM32_Boards":
+            descr = "STM32 board symbols"
+        else:
+            family = path.stem.removeprefix("STM32_MCU_")
+            descr = f"STM32 MCU symbols ({family})"
         lines.append(
             f'\t(lib (name "{path.stem}") (type "KiCad") '
             f'(uri "${{STLIB}}/symbols/{path.name}") (options "") (descr "{descr}"))'
@@ -278,6 +298,12 @@ def main() -> int:
         (top / "tables").mkdir()
         (top / "reports").mkdir()
         files: list[tuple[str, Path]] = []
+
+        installer = ROOT / "scripts" / "install_kicad.py"
+        if not installer.is_file():
+            raise SystemExit("error: scripts/install_kicad.py missing")
+        shutil.copy2(installer, top / "install.py")
+        files.append(("stm32-kicad-library/install.py", top / "install.py"))
 
         for path in sym_files:
             target = top / "symbols" / path.name

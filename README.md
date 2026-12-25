@@ -49,14 +49,33 @@ rewritten by `make rebuild` from committed inputs. Human inputs are
 
 ## Install
 
+### Quick install (release package)
+
+```bash
+unzip stm32-kicad-library-v1.0.0.zip
+cd stm32-kicad-library
+python3 install.py
+```
+
+`install.py` copies the libraries to `~/kicad-libs/stm32-kicad-library` and
+registers all 31 symbol libraries and the `STM32_Boards` footprint library in
+every detected KiCad 10 configuration (Linux native and Flatpak, macOS,
+Windows). It is idempotent, backs up modified library tables, and supports
+`--dry-run`, `--uninstall`, `--dest PATH` and `--config-dir PATH`. From a
+checkout, run `python3 scripts/install_kicad.py`.
+
+### Manual installation
+
 Release packages are self-contained; from a checkout you can add the
 libraries directly:
 
 1. Symbol libraries: **Preferences → Manage Symbol Libraries → Add Existing**
-   and add every `.kicad_sym` from `kicad/symbols/` (nickname = filename
-   without extension, e.g. `STM32_MCU_F1`, `STM32_Boards`).
+   and add every `.kicad_sym` from `symbols/` (release package) or
+   `kicad/symbols/` (checkout); nickname = filename without extension, e.g.
+   `STM32_MCU_F1`, `STM32_Boards`.
 2. Footprint library: **Preferences → Manage Footprint Libraries → Add
-   Existing** and add `kicad/footprints/STM32_Boards.pretty` with nickname
+   Existing** and add `footprints/STM32_Boards.pretty` (release package) or
+   `kicad/footprints/STM32_Boards.pretty` (checkout) with nickname
    `STM32_Boards`.
 
 See [`docs/tooling.md`](docs/tooling.md) for tool versions and verification.
@@ -81,6 +100,7 @@ make generate     # pinout tables, MCU/board symbol libraries, board footprints
 make report       # gen/summary.md + gen/verification.md (runs verify)
 make verify       # coverage + kicad-cli parse/upgrade/SVG checks
 make package      # dist/stm32-kicad-library-v1.0.0.zip + .sha256
+make test         # installer unit tests
 ```
 
 `make package` bundles the symbol libraries, measured footprints, representative

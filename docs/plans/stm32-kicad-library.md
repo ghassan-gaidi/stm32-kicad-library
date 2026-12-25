@@ -39,6 +39,9 @@ validation in `verify_outputs.py`.
   footprints, 38 preview SVGs, `${STLIB}` table snippets, install docs,
   per-source NOTICE and reports.
 - **Pinout tables:** 460 per-board CSV/MD pairs under `gen/pinout/`.
+- **Installer:** `scripts/install_kicad.py` (also `install.py` in release zips)
+  copies libraries to `~/kicad-libs/stm32-kicad-library` and updates KiCad 10
+  `sym-lib-table`/`fp-lib-table` entries; tests in `tests/`.
 
 ## File layout
 
@@ -49,7 +52,8 @@ gen/                       summary, verification, mapping reports, pinout tables
 kicad/symbols/             STM32_MCU_<family>.kicad_sym (30) + STM32_Boards.kicad_sym
 kicad/footprints/          STM32_Boards.pretty (31 measured footprints)
 schema/                    JSON Schemas + validate.py
-scripts/                   fetch, parse, merge, generate, report, verify, package
+scripts/                   fetch, parse, merge, generate, report, verify, package, install
+tests/                     installer unit tests
 docs/                      plan, specs, tooling notes
 ```
 

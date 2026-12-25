@@ -1,4 +1,4 @@
-.PHONY: rebuild fetch normalize validate generate report verify package clean
+.PHONY: rebuild fetch normalize validate generate report verify package test clean
 
 rebuild:
 	bash scripts/rebuild.sh
@@ -23,6 +23,9 @@ verify:
 
 package:
 	python3 scripts/package_release.py
+
+test:
+	python3 -m unittest discover -s tests -v
 
 clean:
 	rm -f data/normalized/*.json

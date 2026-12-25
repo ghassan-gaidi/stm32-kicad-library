@@ -20,3 +20,10 @@ sym export svg` on temporary copies under `~/.cache` (the Flatpak sandbox cannot
 see `/tmp`) to prove every generated library and footprint parses in KiCad 10.
 `scripts/package_release.py` uses the same `~/.cache` staging for its SVG
 previews and writes release archives to ignored `dist/`.
+
+## Installer and tests
+
+`python3 scripts/install_kicad.py` (shipped as `install.py` in release zips)
+copies the generated libraries to `~/kicad-libs/stm32-kicad-library` and
+registers them in detected KiCad 10 user configs. Its stdlib tests run with
+`make test` (`python3 -m unittest discover -s tests -v`).
