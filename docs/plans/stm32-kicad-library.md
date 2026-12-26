@@ -49,13 +49,20 @@ validation in `verify_outputs.py`.
   (+ `.sha256`): 31 symbol libraries (30 MCU family libs + 1 board lib), 31
   footprints, 38 preview SVGs, `${STLIB}` table snippets, install docs,
   per-source NOTICE and reports.
+- **Reproducible rebuild:** `scripts/fetch.sh` populates `data/raw/` from all
+  seven pinned commits, sparse-checking out the STM32 symbol directories and
+  the seven footprint libraries used. `make clean && make rebuild` regenerates
+  canonical, `gen/` and `kicad/` from those raw checkouts alone (verified
+  2026-12-26: 2,625 MCU + 460 board docs, 3,283 symbols, 31 footprints, 25/25
+  checks); locally installed KiCad stock libraries are only a fallback.
 - **Pinout tables:** 460 per-board CSV/MD pairs under `gen/pinout/`.
 - **Installer:** `scripts/install_kicad.py` (also `install.py` in release zips)
   copies libraries to `~/kicad-libs/stm32-kicad-library` and updates KiCad 10
   `sym-lib-table`/`fp-lib-table` entries.
-- **Tests / CI:** 24 unit tests in `tests/` (installer, curated package map, F1
-  remap application, pin-name cleanup, board footprints, verification parsers)
-  run via `make test`; `.github/workflows/verify.yml` runs the tests and
+- **Tests / CI:** 26 unit tests in `tests/` (installer, curated package map, F1
+  remap application, pin-name cleanup, board footprints, verification parsers,
+  pinned source resolution) run via `make test`;
+  `.github/workflows/verify.yml` runs the tests and
   `scripts/verify_outputs.py --skip-kicad`.
 - **License:** original scripts, tests, schemas and documentation are MIT
   (`LICENSE`); generated artifacts retain upstream terms in `SOURCES.md`.
@@ -85,9 +92,7 @@ docs/                      plan, specs, tooling notes
   89 and add pin data for the 217 zero-pin boards.
 - Resolve the remaining 313 unmatched MCU footprints and measured pad geometry
   for the 3 outline-only WeAct boards.
-- Add semantic read-back/ERC/KLC lint checks beyond the current verification,
-  parser/generator coverage for every source parser, and a reproducible clean
-  rebuild (restore/fetch pinned `STM32_open_pin_data`; stop reading unpinned
-  local stock KiCad libraries or pin their commit).
+- Add semantic read-back/ERC/KLC lint checks beyond the current verification
+  and parser/generator coverage for every source parser.
 - Refresh the v1.0.0 release asset after these changes are committed
   (`dist/stm32-kicad-library-v1.0.0.zip` + `.sha256`).

@@ -5,16 +5,20 @@
 | Python | 3.12.3 | yes |
 | jsonschema | 4.10.3 (falls back to internal validator if absent) | optional |
 | kicad-cli | 10.0.9 (Flatpak `org.kicad.KiCad`; `flatpak run --command=kicad-cli org.kicad.KiCad`) | yes for `report`/`verify` and package SVG previews |
-| KiCad stock symbol libraries | `/var/lib/flatpak/runtime/org.kicad.KiCad.Library.Symbols/x86_64/stable/active/files/symbols` (or set `STM32_KICAD_SYMBOLS_DIR`) | yes for `generate` |
-| KiCad stock footprint libraries | `/var/lib/flatpak/runtime/org.kicad.KiCad.Library.Footprints/x86_64/stable/active/files/footprints` (or set `STM32_KICAD_FOOTPRINTS_DIR`) | optional: enables stock footprint reference existence check in `verify` |
+| KiCad stock symbol libraries | pinned `data/raw/kicad-symbols` @ `eaf473e` (cloned by `scripts/fetch.sh`); override with `STM32_KICAD_SYMBOLS_DIR`; falls back to `/var/lib/flatpak/runtime/org.kicad.KiCad.Library.Symbols/x86_64/stable/active/files/symbols` | yes for `generate` |
+| KiCad stock footprint libraries | pinned `data/raw/kicad-footprints` @ `99c3ec9` (sparse checkout by `scripts/fetch.sh`); override with `STM32_KICAD_FOOTPRINTS_DIR`; falls back to `/var/lib/flatpak/runtime/org.kicad.KiCad.Library.Footprints/x86_64/stable/active/files/footprints` | enables stock footprint reference existence check in `verify` |
 | make | 4.3 | optional wrapper for `scripts/rebuild.sh` |
 | git | 2.43.0 | required by `scripts/fetch.sh` |
 
-The data pipeline is pure Python standard library. Generation reads the
-installed KiCad 10 stock `MCU_ST_STM32*.kicad_sym` libraries only to reuse
-their `Footprint`, `Datasheet` and `ki_fp_filters` property values for matching
-concrete parts; it never edits the stock libraries or copies stock symbol
-drawings.
+The data pipeline is pure Python standard library. `make clean && make rebuild`
+reconstructs canonical, generated and report outputs from the pinned checkouts
+in `data/raw/` alone; locally installed KiCad stock libraries are only a
+fallback when `data/raw/` is absent. Generation reads the pinned
+`kicad-symbols` checkout only to reuse `Footprint`, `Datasheet` and
+`ki_fp_filters` property values for matching concrete parts; it never edits the
+stock libraries or copies stock symbol drawings. `scripts/fetch.sh` replaces
+stale symlinks and sparse-checks out only the symbol directories and footprint
+libraries needed by the build.
 
 The `verify` stage (also run at the end of `report`, and therefore `make
 rebuild`) checks coverage, `ki_fp_filters`, semantic pin read-back against the

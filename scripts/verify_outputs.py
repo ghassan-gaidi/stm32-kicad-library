@@ -25,6 +25,7 @@ from pylib import (  # noqa: E402
     GEN,
     KICAD_FOOTPRINTS,
     KICAD_SYMBOLS,
+    RAW,
     ROOT,
     load_json,
 )
@@ -143,7 +144,9 @@ DEFAULT_FOOTPRINT_DIRS = [
 
 
 def stock_footprint_dir() -> Path | None:
-    for candidate in [os.environ.get("STM32_KICAD_FOOTPRINTS_DIR", "")] + DEFAULT_FOOTPRINT_DIRS:
+    candidates = [os.environ.get("STM32_KICAD_FOOTPRINTS_DIR", ""), str(RAW / "kicad-footprints")]
+    candidates += DEFAULT_FOOTPRINT_DIRS
+    for candidate in candidates:
         if not candidate:
             continue
         path = Path(candidate).expanduser()
@@ -599,7 +602,7 @@ def main(argv: list[str] | None = None):
         else (
             f"{mcu_fp_checked} MCU footprint references checked "
             + (
-                f"({stock_fp_checked} resolved in installed stock libraries)"
+                f"({stock_fp_checked} resolved in stock libraries)"
                 if stock_fp is not None
                 else "(stock footprint libraries not installed; existence not checked)"
             )

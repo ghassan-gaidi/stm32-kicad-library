@@ -23,12 +23,20 @@ artifacts remain under their upstream terms as listed below. Sources marked
 | kicad-footprints | https://gitlab.com/kicad/libraries/kicad-footprints | 99c3ec924043f946957f50630b653cc6698d877a | CC-BY-SA-4.0 |
 | kicad-symbols | https://gitlab.com/kicad/libraries/kicad-symbols | eaf473e70f034e0b6dd369d213b8aab9687d7d8b | CC-BY-SA-4.0 |
 
-The MCU symbol generator also reads the locally installed KiCad 10 stock
-libraries (`MCU_ST_STM32*.kicad_sym`) to reuse their `Footprint`, `Datasheet`
-and `ki_fp_filters` property values for matching concrete parts; no stock
-symbol drawings are copied. `data/curated/package_footprints.json` pins 8
-additional ST-prefixed stock footprints from the `kicad-footprints` commit
-above for packages absent from those symbols.
+`scripts/fetch.sh` sparse-checks out only the STM32 symbol directories
+(`MCU_ST_STM32*`, `MCU_Module`) from `kicad-symbols` and the footprint libraries
+referenced by the generated boards and symbols (`Module`, `Package_BGA`,
+`Package_CSP`, `Package_DFN_QFN`, `Package_QFP`, `Package_SO`, `RF_Module`)
+from `kicad-footprints`. The MCU symbol generator reads the pinned
+`data/raw/kicad-symbols` checkout (override with `STM32_KICAD_SYMBOLS_DIR`) to
+reuse stock `Footprint`, `Datasheet` and `ki_fp_filters` property values for
+matching concrete parts; no stock symbol drawings are copied.
+`data/curated/package_footprints.json` pins 8 additional ST-prefixed stock
+footprints from the `kicad-footprints` commit above for packages absent from
+those symbols. `verify` resolves MCU footprint references against the pinned
+`data/raw/kicad-footprints` checkout (override with
+`STM32_KICAD_FOOTPRINTS_DIR`). Locally installed KiCad 10 stock libraries are an
+optional fallback when `data/raw/` is absent.
 
 ## Vendor sources (curated tier)
 

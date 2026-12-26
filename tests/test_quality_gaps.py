@@ -1,9 +1,11 @@
 from __future__ import annotations
 
+import os
 import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -62,6 +64,49 @@ class PackageFootprintTests(unittest.TestCase):
             mcu_gen.map_part("NEWPART", "UNKNOWN", official, package_unique, curated),
             ("", "", "unmapped", ""),
         )
+
+
+class StockSourceResolutionTests(unittest.TestCase):
+    def test_pinned_raw_symbols_preferred_and_parsed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            raw = Path(tmp)
+            symdir = raw / "kicad-symbols" / "MCU_ST_STM32F1.kicad_symdir"
+            symdir.mkdir(parents=True)
+            (symdir / "STM32F999C8Tx.kicad_sym").write_text(
+                '(kicad_symbol_lib\n'
+                '\t(symbol "STM32F999C8Tx"\n'
+                '\t\t(extends "STM32F999C_8-Tx")\n'
+                '\t\t(property "Footprint" "Package_QFP:LQFP-48_7x7mm")\n'
+                '\t\t(property "Datasheet" "https://example.test/ds.pdf")\n'
+                '\t\t(property "ki_fp_filters" "LQFP*48*")\n'
+                '\t)\n'
+                ')\n',
+                encoding="utf-8",
+            )
+            with mock.patch.dict(os.environ, {}, clear=False):
+                os.environ.pop("STM32_KICAD_SYMBOLS_DIR", None)
+                with mock.patch.object(mcu_gen, "RAW", raw):
+                    self.assertEqual(mcu_gen.stock_symbol_dir(), raw / "kicad-symbols")
+                    official = mcu_gen.load_official_symbols()
+            self.assertEqual(
+                official["STM32F999C8Tx"],
+                {
+                    "footprint": "Package_QFP:LQFP-48_7x7mm",
+                    "datasheet": "https://example.test/ds.pdf",
+                    "filters": "LQFP*48*",
+                },
+            )
+
+    def test_pinned_raw_footprints_preferred(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            raw = Path(tmp)
+            (raw / "kicad-footprints" / "Package_QFP.pretty").mkdir(parents=True)
+            with mock.patch.dict(os.environ, {}, clear=False):
+                os.environ.pop("STM32_KICAD_FOOTPRINTS_DIR", None)
+                with mock.patch.object(verify_outputs, "RAW", raw):
+                    self.assertEqual(
+                        verify_outputs.stock_footprint_dir(), raw / "kicad-footprints"
+                    )
 
 
 class F1RemapTests(unittest.TestCase):

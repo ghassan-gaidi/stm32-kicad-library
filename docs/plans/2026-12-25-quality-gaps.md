@@ -52,3 +52,16 @@ outputs remain under `gen/`/`kicad/` and are not hand-edited.
   (`gen/verification.md`); `make test` passes 24/24.
 - CI: `.github/workflows/verify.yml` runs unit tests and
   `scripts/verify_outputs.py --skip-kicad`.
+
+## Follow-up (2026-12-26)
+
+- `scripts/fetch.sh` now replaces stale symlinks and clones all seven pinned
+  sources, sparse-checking out the STM32 symbol directories and used footprint
+  libraries from `kicad-symbols`/`kicad-footprints`.
+- `generate_kicad_mcu.py` and `verify_outputs.py` prefer the pinned
+  `data/raw/` checkouts over locally installed KiCad libraries (installed
+  libraries remain a fallback).
+- `make clean && make rebuild` succeeded from raw sources alone in 2m27s with
+  25/25 checks; canonical and `kicad/` outputs are byte-identical to committed
+  outputs (only clean-build `data/canonical/index.json` records the 9 merged
+  duplicate `.ioc` variants). `make test` passes 26/26.

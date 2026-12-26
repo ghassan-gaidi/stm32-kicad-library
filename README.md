@@ -122,11 +122,13 @@ make rebuild        # fetch → normalize → validate → generate → report
 make verify         # coverage + kicad-cli parse/upgrade/SVG checks
 ```
 
-Requirements: `python3` (stdlib only), `git`, `bash`, KiCad 10 stock libraries
-for generation, and `kicad-cli` (via PATH or Flatpak `org.kicad.KiCad`) for
-`report`/`verify` and package SVG previews. `make rebuild` is idempotent.
-`python3 scripts/verify_outputs.py --skip-kicad` runs the pure-Python checks
-used by CI when KiCad is unavailable.
+Requirements: `python3` (stdlib only), `git`, `bash`, network access for the
+initial `make fetch`, and `kicad-cli` (via PATH or Flatpak `org.kicad.KiCad`)
+for `report`/`verify` and package SVG previews. `make fetch` sparse-checks out
+the pinned KiCad symbol/footprint sources into `data/raw/`, so `make rebuild`
+is idempotent and reproducible from raw sources (locally installed KiCad stock
+libraries are only a fallback). `python3 scripts/verify_outputs.py --skip-kicad`
+runs the pure-Python checks used by CI when KiCad is unavailable.
 
 <details>
 <summary>Single stages</summary>

@@ -24,7 +24,7 @@ from kicad_common import (  # noqa: E402
     parent_symbol_name,
     symbol_library,
 )
-from pylib import CANON_MCUS, CURATED, GEN, KICAD_SYMBOLS, load_json  # noqa: E402
+from pylib import CANON_MCUS, CURATED, GEN, KICAD_SYMBOLS, RAW, load_json  # noqa: E402
 
 MANUFACTURER = "STMicroelectronics"
 
@@ -35,34 +35,52 @@ DEFAULT_SYMBOL_DIRS = [
 ]
 
 
+def has_stock_symbols(path: Path) -> bool:
+    return bool(
+        list(path.glob("MCU_ST_STM32*.kicad_sym"))
+        or list(path.glob("MCU_ST_STM32*.kicad_symdir"))
+    )
+
+
 def stock_symbol_dir() -> Path:
     candidates = [os.environ.get("STM32_KICAD_SYMBOLS_DIR", "")]
+    candidates.append(str(RAW / "kicad-symbols"))
     candidates += DEFAULT_SYMBOL_DIRS
     for candidate in candidates:
         if not candidate:
             continue
         path = Path(candidate).expanduser()
-        if (path / "MCU_ST_STM32F1.kicad_sym").exists():
+        if has_stock_symbols(path):
             return path
-    raise SystemExit("error: stock KiCad STM32 symbol libraries not found; set STM32_KICAD_SYMBOLS_DIR")
+    raise SystemExit(
+        "error: stock KiCad STM32 symbol libraries not found; run scripts/fetch.sh "
+        "or set STM32_KICAD_SYMBOLS_DIR"
+    )
+
+
+def parse_official_symbols(path: Path, result: dict[str, dict]) -> None:
+    text = path.read_text(encoding="utf-8", errors="replace")
+    for block in re.split(r'(?=^\t\(symbol ")', text, flags=re.M)[1:]:
+        match = re.match(r'\t\(symbol "([^"]+)"', block)
+        if not match:
+            continue
+        footprint = re.search(r'^\t\t\(property "Footprint" "([^"]*)"', block, re.M)
+        datasheet = re.search(r'^\t\t\(property "Datasheet" "([^"]*)"', block, re.M)
+        filters = re.search(r'^\t\t\(property "ki_fp_filters" "([^"]*)"', block, re.M)
+        result[match.group(1)] = {
+            "footprint": footprint.group(1) if footprint else "",
+            "datasheet": datasheet.group(1) if datasheet else "",
+            "filters": filters.group(1) if filters else "",
+        }
 
 
 def load_official_symbols() -> dict[str, dict]:
+    root = stock_symbol_dir()
     result: dict[str, dict] = {}
-    for path in sorted(stock_symbol_dir().glob("MCU_ST_STM32*.kicad_sym")):
-        text = path.read_text(encoding="utf-8", errors="replace")
-        for block in re.split(r'(?=^\t\(symbol ")', text, flags=re.M)[1:]:
-            match = re.match(r'\t\(symbol "([^"]+)"', block)
-            if not match:
-                continue
-            footprint = re.search(r'^\t\t\(property "Footprint" "([^"]*)"', block, re.M)
-            datasheet = re.search(r'^\t\t\(property "Datasheet" "([^"]*)"', block, re.M)
-            filters = re.search(r'^\t\t\(property "ki_fp_filters" "([^"]*)"', block, re.M)
-            result[match.group(1)] = {
-                "footprint": footprint.group(1) if footprint else "",
-                "datasheet": datasheet.group(1) if datasheet else "",
-                "filters": filters.group(1) if filters else "",
-            }
+    for path in sorted(root.glob("MCU_ST_STM32*.kicad_sym")):
+        parse_official_symbols(path, result)
+    for path in sorted(root.glob("MCU_ST_STM32*.kicad_symdir/*.kicad_sym")):
+        parse_official_symbols(path, result)
     return result
 
 

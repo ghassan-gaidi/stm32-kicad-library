@@ -22,7 +22,7 @@ Checks: **25**, failed: **0**
 | board footprint filters | PASS | 31 board symbols with a footprint have ki_fp_filters |
 | measured footprints | PASS | 31 footprints, 3576 pads matching symbol pins, 24 Edge.Cuts outlines (7 pads-only) |
 | board footprint metadata | PASS | 31 footprints with properties, 3D model refs, F.Fab/F.CrtYd outlines on measured board outlines |
-| footprint references exist | PASS | 3513 MCU footprint references checked (3513 resolved in installed stock libraries); 31 board footprints resolved |
+| footprint references exist | PASS | 3513 MCU footprint references checked (3513 resolved in stock libraries); 31 board footprints resolved |
 | unmatched footprints reported | PASS | 313 symbols left blank and listed in gen/unmatched_footprints.csv |
 | no placeholder artifacts | PASS | 31 symbol libs + 31 footprints clean |
 | kicad-cli available | PASS | 10.0.9 |
