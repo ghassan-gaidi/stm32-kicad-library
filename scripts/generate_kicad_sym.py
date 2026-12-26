@@ -112,6 +112,7 @@ def main():
             continue
         slug = doc["identity"]["slug"]
         footprint = f"{LIB_NAME}:{slug}" if doc["physical"]["pads"] else ""
+        fp_filters = f"{LIB_NAME}:{slug.replace('-', '?')}*" if footprint else ""
         if footprint:
             with_footprint += 1
         block, _ = base_symbol(
@@ -122,6 +123,7 @@ def main():
             doc["identity"].get("url") or "",
             board_description(doc),
             board_keywords(doc),
+            fp_filters,
         )
         blocks.append(block)
         emitted += 1

@@ -36,6 +36,33 @@ def footprint_property(name: str, value: str, x, y, layer: str, hidden: bool) ->
     return lines
 
 
+def rectangle_lines(width: float, height: float, margin: float, layer: str) -> list[str]:
+    half_w = width / 2 + margin
+    half_h = height / 2 + margin
+    corners = [
+        (-half_w, -half_h),
+        (half_w, -half_h),
+        (half_w, half_h),
+        (-half_w, half_h),
+    ]
+    lines = []
+    for index in range(4):
+        x1, y1 = corners[index]
+        x2, y2 = corners[(index + 1) % 4]
+        lines += [
+            "\t(fp_line",
+            f"\t\t(start {fmt_num(x1)} {fmt_num(y1)})",
+            f"\t\t(end {fmt_num(x2)} {fmt_num(y2)})",
+            "\t\t(stroke",
+            "\t\t\t(width 0.1)",
+            "\t\t\t(type solid)",
+            "\t\t)",
+            f'\t\t(layer "{esc(layer)}")',
+            "\t)",
+        ]
+    return lines
+
+
 def emit_footprint(doc: dict) -> str:
     identity = doc["identity"]
     physical = doc["physical"]
@@ -68,26 +95,12 @@ def emit_footprint(doc: dict) -> str:
     lines += footprint_property("Description", f"{identity['name']} STM32 board", 0, 0, "F.Fab", True)
     lines += ["\t(attr through_hole)", "\t(duplicate_pad_numbers_are_jumpers no)"]
 
-    corners = [
-        (-width / 2, -height / 2),
-        (width / 2, -height / 2),
-        (width / 2, height / 2),
-        (-width / 2, height / 2),
-    ]
-    for index in (range(4) if outline else []):
-        x1, y1 = corners[index]
-        x2, y2 = corners[(index + 1) % 4]
-        lines += [
-            "\t(fp_line",
-            f"\t\t(start {fmt_num(x1)} {fmt_num(y1)})",
-            f"\t\t(end {fmt_num(x2)} {fmt_num(y2)})",
-            "\t\t(stroke",
-            "\t\t\t(width 0.1)",
-            "\t\t\t(type solid)",
-            "\t\t)",
-            '\t\t(layer "Edge.Cuts")',
-            "\t)",
-        ]
+    if outline:
+        # Draw the measured board edge and its fab body copy, plus a standard
+        # 0.25 mm courtyard keepout around the measured outline.
+        lines += rectangle_lines(width, height, 0.0, "Edge.Cuts")
+        lines += rectangle_lines(width, height, 0.0, "F.Fab")
+        lines += rectangle_lines(width, height, 0.25, "F.CrtYd")
 
     for pad in pads:
         number = str(pad["number"])
@@ -115,6 +128,19 @@ def emit_footprint(doc: dict) -> str:
             "\t)",
         ]
 
+    lines += [
+        f'\t(model "${{KICAD10_3DMODEL_DIR}}/STM32_Boards.3dshapes/{esc(slug)}.step"',
+        "\t\t(offset",
+        "\t\t\t(xyz 0 0 0)",
+        "\t\t)",
+        "\t\t(scale",
+        "\t\t\t(xyz 1 1 1)",
+        "\t\t)",
+        "\t\t(rotate",
+        "\t\t\t(xyz 0 0 0)",
+        "\t\t)",
+        "\t)",
+    ]
     lines += ["\t(embedded_fonts no)", ")"]
     return "\n".join(lines) + "\n"
 

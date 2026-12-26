@@ -31,6 +31,7 @@ normalize_sources() {
   "$PY" scripts/parse_arduino.py
   "$PY" scripts/parse_kicad.py
   "$PY" scripts/merge.py
+  "$PY" scripts/apply_f1_remap.py
 }
 
 validate_output() {

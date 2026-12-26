@@ -979,11 +979,1192 @@
       "source": null,
       "commit": null,
       "license": null
+    },
+    "afio_remap": {
+      "source": "RM0008",
+      "commit": "Rev 21 (February 2021)",
+      "license": "(c) STMicroelectronics, no license stated; factual register mapping only"
     }
   },
   "licenses": {
     "data": [
-      "BSD-3-Clause"
+      "BSD-3-Clause",
+      "(c) STMicroelectronics, no license stated; factual register mapping only (RM0008)"
+    ]
+  },
+  "afio_remap": {
+    "source": {
+      "name": "RM0008",
+      "url": "https://www.st.com/resource/en/reference_manual/cd00171190-stm32f101xx-stm32f102xx-stm32f103xx-stm32f105xx-and-stm32f107xx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf",
+      "commit": "Rev 21 (February 2021)",
+      "license": "(c) STMicroelectronics, no license stated; factual register mapping only"
+    },
+    "registers": [
+      {
+        "name": "AFIO_MAPR",
+        "offset": "0x04",
+        "reset": "0x00000000"
+      },
+      {
+        "name": "AFIO_MAPR2",
+        "offset": "0x1C",
+        "reset": "0x00000000"
+      }
+    ],
+    "fields": [
+      {
+        "name": "SPI1_REMAP",
+        "register": "AFIO_MAPR",
+        "offset": "0x04",
+        "bits": "0",
+        "width": 1,
+        "scope": "all F1 devices",
+        "values": [
+          {
+            "value": "0",
+            "label": "no remap",
+            "pins": {
+              "PA4": [
+                "SPI1_NSS"
+              ],
+              "PA5": [
+                "SPI1_SCK"
+              ],
+              "PA6": [
+                "SPI1_MISO"
+              ],
+              "PA7": [
+                "SPI1_MOSI"
+              ]
+            }
+          },
+          {
+            "value": "1",
+            "label": "remap",
+            "pins": {
+              "PA15": [
+                "SPI1_NSS"
+              ],
+              "PB3": [
+                "SPI1_SCK"
+              ],
+              "PB4": [
+                "SPI1_MISO"
+              ],
+              "PB5": [
+                "SPI1_MOSI"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "I2C1_REMAP",
+        "register": "AFIO_MAPR",
+        "offset": "0x04",
+        "bits": "1",
+        "width": 1,
+        "scope": "all F1 devices (not available on 36-pin package, RM0008 Table 55)",
+        "values": [
+          {
+            "value": "0",
+            "label": "no remap",
+            "pins": {
+              "PB6": [
+                "I2C1_SCL"
+              ],
+              "PB7": [
+                "I2C1_SDA"
+              ]
+            }
+          },
+          {
+            "value": "1",
+            "label": "remap",
+            "pins": {
+              "PB8": [
+                "I2C1_SCL"
+              ],
+              "PB9": [
+                "I2C1_SDA"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "USART1_REMAP",
+        "register": "AFIO_MAPR",
+        "offset": "0x04",
+        "bits": "2",
+        "width": 1,
+        "scope": "all F1 devices",
+        "values": [
+          {
+            "value": "0",
+            "label": "no remap",
+            "pins": {
+              "PA9": [
+                "USART1_TX"
+              ],
+              "PA10": [
+                "USART1_RX"
+              ]
+            }
+          },
+          {
+            "value": "1",
+            "label": "remap",
+            "pins": {
+              "PB6": [
+                "USART1_TX"
+              ],
+              "PB7": [
+                "USART1_RX"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "USART2_REMAP",
+        "register": "AFIO_MAPR",
+        "offset": "0x04",
+        "bits": "3",
+        "width": 1,
+        "scope": "all F1 devices (remap available on 100-pin and 144-pin packages, RM0008 Table 53)",
+        "values": [
+          {
+            "value": "0",
+            "label": "no remap",
+            "pins": {
+              "PA0": [
+                "USART2_CTS"
+              ],
+              "PA1": [
+                "USART2_RTS"
+              ],
+              "PA2": [
+                "USART2_TX"
+              ],
+              "PA3": [
+                "USART2_RX"
+              ],
+              "PA4": [
+                "USART2_CK"
+              ]
+            }
+          },
+          {
+            "value": "1",
+            "label": "remap",
+            "pins": {
+              "PD3": [
+                "USART2_CTS"
+              ],
+              "PD4": [
+                "USART2_RTS"
+              ],
+              "PD5": [
+                "USART2_TX"
+              ],
+              "PD6": [
+                "USART2_RX"
+              ],
+              "PD7": [
+                "USART2_CK"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "USART3_REMAP",
+        "register": "AFIO_MAPR",
+        "offset": "0x04",
+        "bits": "5:4",
+        "width": 2,
+        "scope": "all F1 devices (partial available 64/100/144-pin; full 100/144-pin, RM0008 Table 52)",
+        "values": [
+          {
+            "value": "00",
+            "label": "no remap",
+            "pins": {
+              "PB10": [
+                "USART3_TX"
+              ],
+              "PB11": [
+                "USART3_RX"
+              ],
+              "PB12": [
+                "USART3_CK"
+              ],
+              "PB13": [
+                "USART3_CTS"
+              ],
+              "PB14": [
+                "USART3_RTS"
+              ]
+            }
+          },
+          {
+            "value": "01",
+            "label": "partial remap",
+            "pins": {
+              "PC10": [
+                "USART3_TX"
+              ],
+              "PC11": [
+                "USART3_RX"
+              ],
+              "PC12": [
+                "USART3_CK"
+              ],
+              "PB13": [
+                "USART3_CTS"
+              ],
+              "PB14": [
+                "USART3_RTS"
+              ]
+            }
+          },
+          {
+            "value": "11",
+            "label": "full remap",
+            "pins": {
+              "PD8": [
+                "USART3_TX"
+              ],
+              "PD9": [
+                "USART3_RX"
+              ],
+              "PD10": [
+                "USART3_CK"
+              ],
+              "PD11": [
+                "USART3_CTS"
+              ],
+              "PD12": [
+                "USART3_RTS"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "TIM1_REMAP",
+        "register": "AFIO_MAPR",
+        "offset": "0x04",
+        "bits": "7:6",
+        "width": 2,
+        "scope": "all F1 devices (full remap requires 100-pin or 144-pin package per RM0008 Table 46)",
+        "values": [
+          {
+            "value": "00",
+            "label": "no remap",
+            "pins": {
+              "PA12": [
+                "TIM1_ETR"
+              ],
+              "PA8": [
+                "TIM1_CH1"
+              ],
+              "PA9": [
+                "TIM1_CH2"
+              ],
+              "PA10": [
+                "TIM1_CH3"
+              ],
+              "PA11": [
+                "TIM1_CH4"
+              ],
+              "PB12": [
+                "TIM1_BKIN"
+              ],
+              "PB13": [
+                "TIM1_CH1N"
+              ],
+              "PB14": [
+                "TIM1_CH2N"
+              ],
+              "PB15": [
+                "TIM1_CH3N"
+              ]
+            }
+          },
+          {
+            "value": "01",
+            "label": "partial remap",
+            "pins": {
+              "PA12": [
+                "TIM1_ETR"
+              ],
+              "PA8": [
+                "TIM1_CH1"
+              ],
+              "PA9": [
+                "TIM1_CH2"
+              ],
+              "PA10": [
+                "TIM1_CH3"
+              ],
+              "PA11": [
+                "TIM1_CH4"
+              ],
+              "PA6": [
+                "TIM1_BKIN"
+              ],
+              "PA7": [
+                "TIM1_CH1N"
+              ],
+              "PB0": [
+                "TIM1_CH2N"
+              ],
+              "PB1": [
+                "TIM1_CH3N"
+              ]
+            }
+          },
+          {
+            "value": "11",
+            "label": "full remap",
+            "pins": {
+              "PE7": [
+                "TIM1_ETR"
+              ],
+              "PE9": [
+                "TIM1_CH1"
+              ],
+              "PE11": [
+                "TIM1_CH2"
+              ],
+              "PE13": [
+                "TIM1_CH3"
+              ],
+              "PE14": [
+                "TIM1_CH4"
+              ],
+              "PE15": [
+                "TIM1_BKIN"
+              ],
+              "PE8": [
+                "TIM1_CH1N"
+              ],
+              "PE10": [
+                "TIM1_CH2N"
+              ],
+              "PE12": [
+                "TIM1_CH3N"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "TIM2_REMAP",
+        "register": "AFIO_MAPR",
+        "offset": "0x04",
+        "bits": "9:8",
+        "width": 2,
+        "scope": "all F1 devices except 36-pin package (RM0008 Table 45)",
+        "values": [
+          {
+            "value": "00",
+            "label": "no remap",
+            "pins": {
+              "PA0": [
+                "TIM2_CH1",
+                "TIM2_ETR"
+              ],
+              "PA1": [
+                "TIM2_CH2"
+              ],
+              "PA2": [
+                "TIM2_CH3"
+              ],
+              "PA3": [
+                "TIM2_CH4"
+              ]
+            },
+            "notes": "TIM2_CH1 and TIM2_ETR share PA0"
+          },
+          {
+            "value": "01",
+            "label": "partial remap 1",
+            "pins": {
+              "PA15": [
+                "TIM2_CH1",
+                "TIM2_ETR"
+              ],
+              "PB3": [
+                "TIM2_CH2"
+              ],
+              "PA2": [
+                "TIM2_CH3"
+              ],
+              "PA3": [
+                "TIM2_CH4"
+              ]
+            },
+            "notes": "TIM2_CH1 and TIM2_ETR share PA15"
+          },
+          {
+            "value": "10",
+            "label": "partial remap 2",
+            "pins": {
+              "PA0": [
+                "TIM2_CH1",
+                "TIM2_ETR"
+              ],
+              "PA1": [
+                "TIM2_CH2"
+              ],
+              "PB10": [
+                "TIM2_CH3"
+              ],
+              "PB11": [
+                "TIM2_CH4"
+              ]
+            },
+            "notes": "TIM2_CH1 and TIM2_ETR share PA0"
+          },
+          {
+            "value": "11",
+            "label": "full remap",
+            "pins": {
+              "PA15": [
+                "TIM2_CH1",
+                "TIM2_ETR"
+              ],
+              "PB3": [
+                "TIM2_CH2"
+              ],
+              "PB10": [
+                "TIM2_CH3"
+              ],
+              "PB11": [
+                "TIM2_CH4"
+              ]
+            },
+            "notes": "TIM2_CH1 and TIM2_ETR share PA15"
+          }
+        ]
+      },
+      {
+        "name": "TIM3_REMAP",
+        "register": "AFIO_MAPR",
+        "offset": "0x04",
+        "bits": "11:10",
+        "width": 2,
+        "scope": "all F1 devices (remap available on 64-pin, 100-pin and 144-pin packages, RM0008 Table 44)",
+        "values": [
+          {
+            "value": "00",
+            "label": "no remap",
+            "pins": {
+              "PA6": [
+                "TIM3_CH1"
+              ],
+              "PA7": [
+                "TIM3_CH2"
+              ],
+              "PB0": [
+                "TIM3_CH3"
+              ],
+              "PB1": [
+                "TIM3_CH4"
+              ]
+            }
+          },
+          {
+            "value": "10",
+            "label": "partial remap",
+            "pins": {
+              "PB4": [
+                "TIM3_CH1"
+              ],
+              "PB5": [
+                "TIM3_CH2"
+              ],
+              "PB0": [
+                "TIM3_CH3"
+              ],
+              "PB1": [
+                "TIM3_CH4"
+              ]
+            }
+          },
+          {
+            "value": "11",
+            "label": "full remap",
+            "pins": {
+              "PC6": [
+                "TIM3_CH1"
+              ],
+              "PC7": [
+                "TIM3_CH2"
+              ],
+              "PC8": [
+                "TIM3_CH3"
+              ],
+              "PC9": [
+                "TIM3_CH4"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "TIM4_REMAP",
+        "register": "AFIO_MAPR",
+        "offset": "0x04",
+        "bits": "12",
+        "width": 1,
+        "scope": "all F1 devices (remap available on 100-pin and 144-pin packages, RM0008 Table 43)",
+        "values": [
+          {
+            "value": "0",
+            "label": "no remap",
+            "pins": {
+              "PB6": [
+                "TIM4_CH1"
+              ],
+              "PB7": [
+                "TIM4_CH2"
+              ],
+              "PB8": [
+                "TIM4_CH3"
+              ],
+              "PB9": [
+                "TIM4_CH4"
+              ]
+            }
+          },
+          {
+            "value": "1",
+            "label": "full remap",
+            "pins": {
+              "PD12": [
+                "TIM4_CH1"
+              ],
+              "PD13": [
+                "TIM4_CH2"
+              ],
+              "PD14": [
+                "TIM4_CH3"
+              ],
+              "PD15": [
+                "TIM4_CH4"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "CAN_REMAP",
+        "register": "AFIO_MAPR",
+        "offset": "0x04",
+        "bits": "14:13",
+        "width": 2,
+        "scope": "all F1 devices with CAN (values and package availability per RM0008 Table 34)",
+        "values": [
+          {
+            "value": "00",
+            "label": "no remap",
+            "pins": {
+              "PA11": [
+                "CAN_RX",
+                "CAN1_RX"
+              ],
+              "PA12": [
+                "CAN_TX",
+                "CAN1_TX"
+              ]
+            }
+          },
+          {
+            "value": "10",
+            "label": "remap to PB8/PB9",
+            "pins": {
+              "PB8": [
+                "CAN_RX",
+                "CAN1_RX"
+              ],
+              "PB9": [
+                "CAN_TX",
+                "CAN1_TX"
+              ]
+            }
+          },
+          {
+            "value": "11",
+            "label": "remap to PD0/PD1",
+            "pins": {
+              "PD0": [
+                "CAN_RX",
+                "CAN1_RX"
+              ],
+              "PD1": [
+                "CAN_TX",
+                "CAN1_TX"
+              ]
+            },
+            "notes": "100-pin/144-pin only, when PD0/PD1 are not remapped on OSC_IN/OSC_OUT"
+          }
+        ]
+      },
+      {
+        "name": "PD01_REMAP",
+        "register": "AFIO_MAPR",
+        "offset": "0x04",
+        "bits": "15",
+        "width": 1,
+        "scope": "36-, 48- and 64-pin packages (RM0008 Section 9.3.2)",
+        "values": [
+          {
+            "value": "0",
+            "label": "no remapping of PD0/PD1",
+            "targets": {}
+          },
+          {
+            "value": "1",
+            "label": "PD0/PD1 remapped on OSC_IN/OSC_OUT",
+            "targets": {
+              "PD0": "OSC_IN",
+              "PD1": "OSC_OUT"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TIM5CH4_IREMAP",
+        "register": "AFIO_MAPR",
+        "offset": "0x04",
+        "bits": "16",
+        "width": 1,
+        "scope": "high-density value line devices (RM0008 Section 9.3.7)",
+        "values": [
+          {
+            "value": "0",
+            "label": "TIM5_CH4 connected to PA3",
+            "targets": {
+              "TIM5_CH4": "PA3"
+            }
+          },
+          {
+            "value": "1",
+            "label": "LSI internal clock connected to TIM5_CH4",
+            "targets": {
+              "TIM5_CH4": "LSI internal clock"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ADC1_ETRGINJ_REMAP",
+        "register": "AFIO_MAPR",
+        "offset": "0x04",
+        "bits": "17",
+        "width": 1,
+        "scope": "high-density and XL-density devices (RM0008 Tables 38-41)",
+        "values": [
+          {
+            "value": "0",
+            "label": "no remap",
+            "targets": {
+              "ADC1 injected external trigger": "EXTI15"
+            }
+          },
+          {
+            "value": "1",
+            "label": "remap",
+            "targets": {
+              "ADC1 injected external trigger": "TIM8_Channel4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ADC1_ETRGREG_REMAP",
+        "register": "AFIO_MAPR",
+        "offset": "0x04",
+        "bits": "18",
+        "width": 1,
+        "scope": "high-density and XL-density devices (RM0008 Tables 38-41)",
+        "values": [
+          {
+            "value": "0",
+            "label": "no remap",
+            "targets": {
+              "ADC1 regular external trigger": "EXTI11"
+            }
+          },
+          {
+            "value": "1",
+            "label": "remap",
+            "targets": {
+              "ADC1 regular external trigger": "TIM8_TRGO"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ADC2_ETRGINJ_REMAP",
+        "register": "AFIO_MAPR",
+        "offset": "0x04",
+        "bits": "19",
+        "width": 1,
+        "scope": "high-density and XL-density devices (RM0008 Tables 38-41)",
+        "values": [
+          {
+            "value": "0",
+            "label": "no remap",
+            "targets": {
+              "ADC2 injected external trigger": "EXTI15"
+            }
+          },
+          {
+            "value": "1",
+            "label": "remap",
+            "targets": {
+              "ADC2 injected external trigger": "TIM8_Channel4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ADC2_ETRGREG_REMAP",
+        "register": "AFIO_MAPR",
+        "offset": "0x04",
+        "bits": "20",
+        "width": 1,
+        "scope": "high-density and XL-density devices (RM0008 Tables 38-41)",
+        "values": [
+          {
+            "value": "0",
+            "label": "no remap",
+            "targets": {
+              "ADC2 regular external trigger": "EXTI11"
+            }
+          },
+          {
+            "value": "1",
+            "label": "remap",
+            "targets": {
+              "ADC2 regular external trigger": "TIM8_TRGO"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SWJ_CFG",
+        "register": "AFIO_MAPR",
+        "offset": "0x04",
+        "bits": "26:24",
+        "width": 3,
+        "scope": "all F1 devices (RM0008 Table 37)",
+        "values": [
+          {
+            "value": "000",
+            "label": "Full SWJ (JTAG-DP + SW-DP)",
+            "notes": "Reset state: PA13 JTMS/SWDIO, PA14 JTCK/SWCLK, PA15 JTDI, PB3 JTDO/TRACESWO, PB4 NJTRST assigned"
+          },
+          {
+            "value": "001",
+            "label": "Full SWJ (JTAG-DP + SW-DP) without NJTRST",
+            "notes": "PB4 free; PA13/PA14/PA15/PB3 assigned to debug"
+          },
+          {
+            "value": "010",
+            "label": "JTAG-DP disabled and SW-DP enabled",
+            "notes": "PA13/PA14 assigned to SWD; PA15/PB3/PB4 free"
+          },
+          {
+            "value": "100",
+            "label": "JTAG-DP disabled and SW-DP disabled",
+            "notes": "PA13/PA14/PA15/PB3/PB4 free"
+          }
+        ],
+        "notes": "Other bit combinations have no effect"
+      },
+      {
+        "name": "ETH_REMAP",
+        "register": "AFIO_MAPR",
+        "offset": "0x04",
+        "bits": "21",
+        "width": 1,
+        "scope": "connectivity line devices (RM0008 Table 58)",
+        "values": [
+          {
+            "value": "0",
+            "label": "no remap",
+            "pins": {
+              "PA7": [
+                "RX_DV/CRS_DV"
+              ],
+              "PC4": [
+                "RXD0"
+              ],
+              "PC5": [
+                "RXD1"
+              ],
+              "PB0": [
+                "RXD2"
+              ],
+              "PB1": [
+                "RXD3"
+              ]
+            }
+          },
+          {
+            "value": "1",
+            "label": "remap",
+            "pins": {
+              "PD8": [
+                "RX_DV/CRS_DV"
+              ],
+              "PD9": [
+                "RXD0"
+              ],
+              "PD10": [
+                "RXD1"
+              ],
+              "PD11": [
+                "RXD2"
+              ],
+              "PD12": [
+                "RXD3"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "CAN2_REMAP",
+        "register": "AFIO_MAPR",
+        "offset": "0x04",
+        "bits": "22",
+        "width": 1,
+        "scope": "connectivity line devices (RM0008 Table 35)",
+        "values": [
+          {
+            "value": "0",
+            "label": "no remap",
+            "pins": {
+              "PB12": [
+                "CAN2_RX"
+              ],
+              "PB13": [
+                "CAN2_TX"
+              ]
+            }
+          },
+          {
+            "value": "1",
+            "label": "remap",
+            "pins": {
+              "PB5": [
+                "CAN2_RX"
+              ],
+              "PB6": [
+                "CAN2_TX"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "MII_RMII_SEL",
+        "register": "AFIO_MAPR",
+        "offset": "0x04",
+        "bits": "23",
+        "width": 1,
+        "scope": "connectivity line devices",
+        "values": [
+          {
+            "value": "0",
+            "label": "Ethernet MAC configured for MII PHY",
+            "targets": {
+              "Ethernet MAC PHY interface": "MII"
+            }
+          },
+          {
+            "value": "1",
+            "label": "Ethernet MAC configured for RMII PHY",
+            "targets": {
+              "Ethernet MAC PHY interface": "RMII"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SPI3_REMAP",
+        "register": "AFIO_MAPR",
+        "offset": "0x04",
+        "bits": "28",
+        "width": 1,
+        "scope": "connectivity line devices (RM0008 Table 57)",
+        "values": [
+          {
+            "value": "0",
+            "label": "no remap",
+            "pins": {
+              "PA15": [
+                "SPI3_NSS",
+                "I2S3_WS"
+              ],
+              "PB3": [
+                "SPI3_SCK",
+                "I2S3_CK"
+              ],
+              "PB4": [
+                "SPI3_MISO"
+              ],
+              "PB5": [
+                "SPI3_MOSI",
+                "I2S3_SD"
+              ]
+            }
+          },
+          {
+            "value": "1",
+            "label": "remap",
+            "pins": {
+              "PA4": [
+                "SPI3_NSS",
+                "I2S3_WS"
+              ],
+              "PC10": [
+                "SPI3_SCK",
+                "I2S3_CK"
+              ],
+              "PC11": [
+                "SPI3_MISO"
+              ],
+              "PC12": [
+                "SPI3_MOSI",
+                "I2S3_SD"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "TIM2ITR1_IREMAP",
+        "register": "AFIO_MAPR",
+        "offset": "0x04",
+        "bits": "29",
+        "width": 1,
+        "scope": "connectivity line devices",
+        "values": [
+          {
+            "value": "0",
+            "label": "Ethernet PTP output connected to TIM2_ITR1",
+            "targets": {
+              "TIM2_ITR1": "Ethernet PTP output"
+            }
+          },
+          {
+            "value": "1",
+            "label": "USB OTG SOF output connected to TIM2_ITR1",
+            "targets": {
+              "TIM2_ITR1": "USB OTG SOF output"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PTP_PPS_REMAP",
+        "register": "AFIO_MAPR",
+        "offset": "0x04",
+        "bits": "30",
+        "width": 1,
+        "scope": "connectivity line devices",
+        "values": [
+          {
+            "value": "0",
+            "label": "PTP_PPS not output on PB5",
+            "targets": {}
+          },
+          {
+            "value": "1",
+            "label": "PTP_PPS output on PB5",
+            "targets": {
+              "PTP_PPS": "PB5"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TIM9_REMAP",
+        "register": "AFIO_MAPR2",
+        "offset": "0x1C",
+        "bits": "5",
+        "width": 1,
+        "scope": "AFIO_MAPR2 devices (RM0008 Section 9.4.7; see Tables 47-51)",
+        "values": [
+          {
+            "value": "0",
+            "label": "no remap",
+            "pins": {
+              "PA2": [
+                "TIM9_CH1"
+              ],
+              "PA3": [
+                "TIM9_CH2"
+              ]
+            }
+          },
+          {
+            "value": "1",
+            "label": "remap",
+            "pins": {
+              "PE5": [
+                "TIM9_CH1"
+              ],
+              "PE6": [
+                "TIM9_CH2"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "TIM10_REMAP",
+        "register": "AFIO_MAPR2",
+        "offset": "0x1C",
+        "bits": "6",
+        "width": 1,
+        "scope": "AFIO_MAPR2 devices (RM0008 Section 9.4.7; see Tables 47-51)",
+        "values": [
+          {
+            "value": "0",
+            "label": "no remap",
+            "pins": {
+              "PB8": [
+                "TIM10_CH1"
+              ]
+            }
+          },
+          {
+            "value": "1",
+            "label": "remap",
+            "pins": {
+              "PF6": [
+                "TIM10_CH1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "TIM11_REMAP",
+        "register": "AFIO_MAPR2",
+        "offset": "0x1C",
+        "bits": "7",
+        "width": 1,
+        "scope": "AFIO_MAPR2 devices (RM0008 Section 9.4.7; see Tables 47-51)",
+        "values": [
+          {
+            "value": "0",
+            "label": "no remap",
+            "pins": {
+              "PB9": [
+                "TIM11_CH1"
+              ]
+            }
+          },
+          {
+            "value": "1",
+            "label": "remap",
+            "pins": {
+              "PF7": [
+                "TIM11_CH1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "TIM13_REMAP",
+        "register": "AFIO_MAPR2",
+        "offset": "0x1C",
+        "bits": "8",
+        "width": 1,
+        "scope": "AFIO_MAPR2 devices (RM0008 Section 9.4.7; see Tables 47-51)",
+        "values": [
+          {
+            "value": "0",
+            "label": "no remap",
+            "pins": {
+              "PA6": [
+                "TIM13_CH1"
+              ]
+            }
+          },
+          {
+            "value": "1",
+            "label": "remap",
+            "pins": {
+              "PF8": [
+                "TIM13_CH1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "TIM14_REMAP",
+        "register": "AFIO_MAPR2",
+        "offset": "0x1C",
+        "bits": "9",
+        "width": 1,
+        "scope": "AFIO_MAPR2 devices (RM0008 Section 9.4.7; see Tables 47-51)",
+        "values": [
+          {
+            "value": "0",
+            "label": "no remap",
+            "pins": {
+              "PA7": [
+                "TIM14_CH1"
+              ]
+            }
+          },
+          {
+            "value": "1",
+            "label": "remap",
+            "pins": {
+              "PF9": [
+                "TIM14_CH1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "FSMC_NADV",
+        "register": "AFIO_MAPR2",
+        "offset": "0x1C",
+        "bits": "10",
+        "width": 1,
+        "scope": "AFIO_MAPR2 devices",
+        "values": [
+          {
+            "value": "0",
+            "label": "NADV connected to output (default)",
+            "targets": {
+              "FSMC_NADV": "connected to output"
+            }
+          },
+          {
+            "value": "1",
+            "label": "NADV not connected (pin free for another peripheral)",
+            "targets": {
+              "FSMC_NADV": "not connected"
+            }
+          }
+        ]
+      }
     ]
   }
 }

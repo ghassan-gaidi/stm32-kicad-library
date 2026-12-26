@@ -102,6 +102,11 @@ def main():
                 parents.add(f"{match.group(1)}_{match.group(2)}_{match.group(3)}")
     families = sorted({doc["identity"]["family"] for doc in mcus if doc["identity"].get("family")})
 
+    f1_docs = [
+        doc for doc in mcus if doc["identity"].get("family") == "STM32F1" and doc.get("afio_remap")
+    ]
+    f1_fields = f1_docs[0]["afio_remap"]["fields"] if f1_docs else []
+
     mapping = collections.Counter()
     datasheets = 0
     if (GEN / "footprint_mapping.csv").exists():
@@ -127,8 +132,9 @@ def main():
         f"- MCU documents: **{index['mcu_documents']}**",
         f"- MCU union (ST aliases + modm devices): **{index['mcu_union']}**",
         f"- Logged conflicts: **{len(conflicts)}**",
-        f"- MCU footprint mapping: official symbols **{mapping['official_symbol']}**, unique package match **{mapping['package_unique']}**, unmapped **{mapping['unmapped']}**",
+        f"- MCU footprint mapping: official symbols **{mapping['official_symbol']}**, curated package **{mapping['curated_package']}**, unique package match **{mapping['package_unique']}**, unmapped **{mapping['unmapped']}**",
         f"- MCU symbols with ST datasheet URL: **{datasheets}**",
+        f"- STM32F1 AFIO remap fields: **{len(f1_fields)}** across **{len(f1_docs)}** MCU documents",
         "",
         "## Boards by batch",
         "",
@@ -148,10 +154,10 @@ def main():
         "- Footprints are emitted only where measured pad coordinates exist (`kicad/footprints/STM32_Boards.pretty`);",
         "  the measured board outline is drawn on `Edge.Cuts` where available (pads-only footprints omit it).",
         "  Boards without pad data leave the symbol `Footprint` property blank and are listed in `gen/missing_dims.csv`.",
-        "- MCU symbols without a matching stock KiCad footprint (official symbol name or unique package match)",
+        "- MCU symbols without a matching stock KiCad footprint (official symbol name, curated package map or unique package match)",
         "  leave the `Footprint` property blank and are listed in `gen/unmatched_footprints.csv`.",
         "- ST datasheet URLs come from matching official KiCad STM32 symbols; unmatched parts leave `Datasheet` blank.",
-        "- F1 parts use AFIO remapping and have no AF numbers in ST GPIO XML, so their AF lists are empty.",
+        "- F1 parts use legacy AFIO remapping and have no numeric AF numbers in ST GPIO XML; their AFIO_MAPR/AFIO_MAPR2 remap fields are attached separately (see `gen/f1_remap.md`).",
         "- STM32C5/G5/H7P pins, packages, memory and AF numbers come from modm-devices (MPL-2.0).",
         "",
         "## Conflicts",
@@ -170,6 +176,56 @@ def main():
         lines.append("_No conflicts recorded._")
 
     (GEN / "summary.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+    if f1_docs:
+        remap = f1_docs[0]["afio_remap"]
+        source = remap["source"]
+        remap_lines = [
+            "# STM32F1 AFIO remap map",
+            "",
+            f"- Source: [{source['name']}]({source['url']}) ({source['commit']})",
+            f"- License: {source['license']}",
+            f"- Attached to: {len(f1_docs)} canonical STM32F1 MCU documents",
+            "",
+            "## Registers",
+            "",
+            "| Register | Offset | Reset |",
+            "|---|---|---|",
+        ]
+        for register in remap["registers"]:
+            remap_lines.append(f"| {register['name']} | {register['offset']} | {register['reset']} |")
+        remap_lines += ["", "## Remap fields", ""]
+        for field in remap["fields"]:
+            remap_lines.append(f"### {field['name']}")
+            remap_lines.append("")
+            remap_lines.append(
+                f"{field['register']} offset {field['offset']}, bits {field['bits']} "
+                f"({field['width']} bit{'s' if field['width'] != 1 else ''})"
+            )
+            remap_lines.append("")
+            remap_lines.append(f"Scope: {field['scope']}")
+            if field.get("notes"):
+                remap_lines.append("")
+                remap_lines.append(f"Note: {field['notes']}")
+            remap_lines.append("")
+            for value in field["values"]:
+                bits = f"- `{value['value']}` {value['label']}"
+                if value.get("pins"):
+                    pins = ", ".join(
+                        f"{pin}={'/'.join(signals)}"
+                        for pin, signals in value["pins"].items()
+                    )
+                    bits += f": {pins}"
+                if value.get("targets"):
+                    targets = ", ".join(
+                        f"{key}={target}" for key, target in value["targets"].items()
+                    )
+                    bits += f": {targets}"
+                if value.get("notes"):
+                    bits += f" ({value['notes']})"
+                remap_lines.append(bits)
+            remap_lines.append("")
+        (GEN / "f1_remap.md").write_text("\n".join(remap_lines).rstrip() + "\n", encoding="utf-8")
     print(
         f"report: {len(boards)} boards ({with_pins} symbols, {with_pads} footprints), "
         f"{len(concrete)} MCU symbols, {len(conflicts)} conflicts -> {GEN / 'summary.md'}"

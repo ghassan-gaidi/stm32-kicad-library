@@ -92,9 +92,11 @@ Project: use `tables/fp-lib-table` as your project's `fp-lib-table` (or merge
 its entry), with the same `${STLIB}` substitution as above.
 
 Footprints are only emitted for boards with measured pad coordinates. 31
-boards qualify; 24 include a measured board outline on `Edge.Cuts`, while 7
-Nucleo-32 boards are pads-only (no outline guessed). Boards without measured
-pads leave the symbol `Footprint` property blank; see `reports/missing_dims.csv`.
+boards qualify; 24 include a measured board outline on `Edge.Cuts` plus
+matching `F.Fab`/`F.CrtYd` outlines, while 7 Nucleo-32 boards are pads-only (no
+outline guessed). Every footprint carries a 3D model reference. Boards without
+measured pads leave the symbol `Footprint` property blank; see
+`reports/missing_dims.csv`.
 
 ## Verify
 
@@ -112,6 +114,7 @@ When installed with Flatpak, prefix with
 
 ```
 install.py                  quick installer for KiCad 10
+LICENSE                     MIT license for install.py
 symbols/                    31 KiCad 10 symbol libraries
 footprints/STM32_Boards.pretty/   31 measured board footprints (24 with outline, 7 pads-only)
 tables/sym-lib-table        example global/project symbol table (uses ${STLIB})
@@ -122,16 +125,18 @@ NOTICE.md                   per-source attribution and licenses
 ```
 
 See `reports/summary.md` for coverage, `reports/verification.md` for the
-acceptance checks and `reports/footprint_mapping.csv` for every MCU symbol's
-footprint provenance.
+acceptance checks, `reports/footprint_mapping.csv` for every MCU symbol's
+footprint provenance and `reports/f1_remap.md` for the STM32F1 AFIO remap map.
 """
 
 NOTICE = """# NOTICE — sources and licenses
 
-This package is generated from pinned upstream data sources. The generated
-artifacts inherit obligations from the sources they derive from. **No blanket
-license is applied to this package**; check the entries below and the per-field
-provenance in the source repository before redistributing.
+The installer script (`install.py`) is original work licensed under the MIT
+License (`LICENSE`). The generated library files, reports and previews derive
+from pinned upstream data sources and inherit obligations from those sources.
+No blanket license is applied to those generated files; check the entries
+below and the per-field provenance in the source repository before
+redistributing them.
 
 ## Data sources
 
@@ -153,9 +158,9 @@ provenance in the source repository before redistributing.
   Stock KiCad footprint geometry/reference names. License: CC-BY-SA-4.0 with
   the KiCad libraries exception.
 - **kicad-symbols** — https://gitlab.com/kicad/libraries/kicad-symbols
-  Stock STM32 symbols' `Footprint` and `Datasheet` property values reused for
-  matching concrete parts (no symbol drawings copied). License: CC-BY-SA-4.0
-  with the KiCad libraries exception.
+  Stock STM32 symbols' `Footprint`, `Datasheet` and `ki_fp_filters` property
+  values reused for matching concrete parts (no symbol drawings copied).
+  License: CC-BY-SA-4.0 with the KiCad libraries exception.
 
 ## Vendor and manual sources (curated board headers/geometry)
 
@@ -171,17 +176,25 @@ provenance in the source repository before redistributing.
 - **KiCad MR 2045 / ST_Morpho_and_Zio_Connectors_144_STLink** — CC-BY-SA-4.0
   with KiCad libraries exception (MB1137 Nucleo-144 pad coordinates/outline).
 - **barafael/nucleo32-kicad** — MIT (MB1180 Nucleo-32 pad coordinates).
+- **RM0008** (STMicroelectronics reference manual, Rev 21) —
+  (c) STMicroelectronics, no license stated; factual `AFIO_MAPR` /
+  `AFIO_MAPR2` remap register mapping only, attached to STM32F1 canonical MCUs
+  and reported in `reports/f1_remap.md`.
 
 ## Generated artifacts
 
 - `symbols/STM32_MCU_*.kicad_sym` — generated from ST pin/GPIO data and
-  modm-devices (C5/G5/H7P); `Footprint` and `Datasheet` property values reused
-  from stock KiCad STM32 symbols where the concrete part matches; alternate pin
-  names and AF numbers from ST signal/GPIO data.
+  modm-devices (C5/G5/H7P); `Footprint`, `Datasheet` and `ki_fp_filters`
+  property values reused from stock KiCad STM32 symbols where the concrete part
+  matches, plus curated exact stock-footprint package mappings (92 symbols, 8
+  packages); hidden `Manufacturer`/`MPN` metadata; alternate pin names and AF
+  numbers from ST signal/GPIO data.
 - `symbols/STM32_Boards.kicad_sym` — generated from curated header tables and
   ST `.ioc` used-pin lists.
 - `footprints/STM32_Boards.pretty/` — generated from measured geometry in the
-  source data (KiCad-derived, vendor repos, KiCad MR 2045, barafael/nucleo32-kicad).
+  source data (KiCad-derived, vendor repos, KiCad MR 2045, barafael/nucleo32-kicad),
+  with `F.Fab`/`F.CrtYd` outlines where the board outline is measured and a
+  3D model reference.
 - `previews/` — rendered by `kicad-cli` from the generated symbols.
 
 Full source list, pinned commits and licenses: `reports/summary.md` in this
@@ -304,6 +317,11 @@ def main() -> int:
             raise SystemExit("error: scripts/install_kicad.py missing")
         shutil.copy2(installer, top / "install.py")
         files.append(("stm32-kicad-library/install.py", top / "install.py"))
+        license_file = ROOT / "LICENSE"
+        if not license_file.is_file():
+            raise SystemExit("error: LICENSE missing")
+        shutil.copy2(license_file, top / "LICENSE")
+        files.append(("stm32-kicad-library/LICENSE", top / "LICENSE"))
 
         for path in sym_files:
             target = top / "symbols" / path.name
@@ -326,7 +344,14 @@ def main() -> int:
             target.write_text(content, encoding="utf-8")
             files.append((f"stm32-kicad-library/{name}", target))
 
-        for name in ("summary.md", "verification.md", "footprint_mapping.csv", "unmatched_footprints.csv", "missing_dims.csv"):
+        for name in (
+            "summary.md",
+            "verification.md",
+            "footprint_mapping.csv",
+            "unmatched_footprints.csv",
+            "missing_dims.csv",
+            "f1_remap.md",
+        ):
             source = GEN / name
             if source.exists():
                 target = top / "reports" / name

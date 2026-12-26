@@ -76,12 +76,17 @@ def structural_errors(doc, schema, path="$"):
     return errors
 
 
-def validate_with_jsonschema(doc, schema):
+def jsonschema_validator(schema):
     import jsonschema  # type: ignore
 
     validator_cls = jsonschema.validators.validator_for(schema)
     validator_cls.check_schema(schema)
-    validator = validator_cls(schema)
+    return validator_cls(schema)
+
+
+def validate_with_jsonschema(doc, schema, validator=None):
+    if validator is None:
+        validator = jsonschema_validator(schema)
     return [f"{'/'.join(str(p) for p in err.path)}: {err.message}" for err in validator.iter_errors(doc)]
 
 
@@ -99,9 +104,9 @@ def main(argv):
     quiet = "--quiet" in argv[3:]
 
     schema = load_json(schema_path)
+    validator = None
     try:
-        import jsonschema  # noqa: F401
-
+        validator = jsonschema_validator(schema)
         use_external = True
     except Exception:
         use_external = False
@@ -125,7 +130,7 @@ def main(argv):
             continue
 
         errors = (
-            validate_with_jsonschema(doc, schema)
+            validate_with_jsonschema(doc, schema, validator)
             if use_external
             else validate_with_internal(doc, schema)
         )

@@ -42,6 +42,11 @@ Required top-level sections:
   (`name`, `af` number or `null`).
 - `provenance`: per-field-group `{source, commit, license}`.
 - `licenses.data`: list of license strings.
+- `afio_remap` (optional, STM32F1 documents): RM0008 remap metadata with
+  `source` (`name`, `url`, `commit`, `license`), `registers` (`name`, `offset`,
+  `reset`), and `fields` (`name`, `register`, `offset`, `bits`, `width`,
+  `scope`, `notes`, and `values` with `value`, `label`, optional `pins`,
+  `targets`, `notes`); `provenance.afio_remap` records the same source stamp.
 
 Canonical MCU files also include an `af` map (MCU pin name to peripheral AF
 triples) and a per-pin `name_base` used for variant expansion.

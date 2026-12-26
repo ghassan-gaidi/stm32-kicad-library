@@ -1,0 +1,40 @@
+{
+  "source": "kicad-footprints",
+  "commit": "99c3ec924043f946957f50630b653cc6698d877a",
+  "license": "CC-BY-SA-4.0",
+  "note": "Exact ST-prefixed official KiCad footprints whose package type/count occurs once in the installed stock footprint libraries. Each key is the canonical package string from data/canonical/mcus.",
+  "mappings": {
+    "LGA86": {
+      "footprint": "RF_Module:ST-SiP-LGA-86-11x7.3mm",
+      "filters": "ST*LGA*86*11x7.3mm*"
+    },
+    "TFBGA436": {
+      "footprint": "Package_BGA:ST_TFBGA-436_18x18mm_Layout22x22_P0.8mm",
+      "filters": "ST*TFBGA*18x18mm*Layout22x22*P0.8mm*"
+    },
+    "UFBGA121_SMPS_USB": {
+      "footprint": "Package_BGA:ST_UFBGA-121_6x6mm_Layout11x11_P0.5mm",
+      "filters": "ST*UFBGA*6x6mm*Layout11x11*P0.5mm*"
+    },
+    "UFBGA121_USB": {
+      "footprint": "Package_BGA:ST_UFBGA-121_6x6mm_Layout11x11_P0.5mm",
+      "filters": "ST*UFBGA*6x6mm*Layout11x11*P0.5mm*"
+    },
+    "VFBGA361": {
+      "footprint": "Package_BGA:ST_VFBGA-361_10x10mm_Layout19x19_P0.5mm",
+      "filters": "ST*VFBGA*10x10mm*Layout19x19*P0.5mm*"
+    },
+    "VFBGA424": {
+      "footprint": "Package_BGA:ST_VFBGA-424_14x14mm_Layout27x27_P0.5mmP0.5x0.5mm_Stagger",
+      "filters": "ST*VFBGA*14x14mm*Layout27x27*P0.5mm*Stagger*"
+    },
+    "WLCSP19_GP": {
+      "footprint": "Package_CSP:ST_WLCSP-19_1.643x2.492mm_Layout4x11_P0.35mm_Stagger",
+      "filters": "ST*WLCSP*1.643x2.492mm*Layout4x11*P0.35mm*Stagger*"
+    },
+    "WLCSP39": {
+      "footprint": "Package_CSP:ST_WLCSP-39_2.76x2.78mm_Layout11x7_P0.4mm_Stagger",
+      "filters": "ST*WLCSP*2.76x2.78mm*Layout11x7*P0.4mm*Stagger*"
+    }
+  }
+}

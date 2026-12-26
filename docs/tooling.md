@@ -1,4 +1,4 @@
-# Tooling (verified 2026-12-24)
+# Tooling (verified 2026-12-26)
 
 | Tool | Version / path | Required |
 |---|---|---|
@@ -6,18 +6,25 @@
 | jsonschema | 4.10.3 (falls back to internal validator if absent) | optional |
 | kicad-cli | 10.0.9 (Flatpak `org.kicad.KiCad`; `flatpak run --command=kicad-cli org.kicad.KiCad`) | yes for `report`/`verify` and package SVG previews |
 | KiCad stock symbol libraries | `/var/lib/flatpak/runtime/org.kicad.KiCad.Library.Symbols/x86_64/stable/active/files/symbols` (or set `STM32_KICAD_SYMBOLS_DIR`) | yes for `generate` |
+| KiCad stock footprint libraries | `/var/lib/flatpak/runtime/org.kicad.KiCad.Library.Footprints/x86_64/stable/active/files/footprints` (or set `STM32_KICAD_FOOTPRINTS_DIR`) | optional: enables stock footprint reference existence check in `verify` |
 | make | 4.3 | optional wrapper for `scripts/rebuild.sh` |
 | git | 2.43.0 | required by `scripts/fetch.sh` |
 
 The data pipeline is pure Python standard library. Generation reads the
 installed KiCad 10 stock `MCU_ST_STM32*.kicad_sym` libraries only to reuse
-their `Footprint` and `Datasheet` property values for matching concrete parts;
-it never edits the stock libraries or copies stock symbol drawings.
+their `Footprint`, `Datasheet` and `ki_fp_filters` property values for matching
+concrete parts; it never edits the stock libraries or copies stock symbol
+drawings.
 
 The `verify` stage (also run at the end of `report`, and therefore `make
-rebuild`) calls `kicad-cli sym upgrade`, `kicad-cli fp upgrade` and `kicad-cli
-sym export svg` on temporary copies under `~/.cache` (the Flatpak sandbox cannot
-see `/tmp`) to prove every generated library and footprint parses in KiCad 10.
+rebuild`) checks coverage, `ki_fp_filters`, semantic pin read-back against the
+canonical MCU documents, `Manufacturer`/`MPN` metadata, STM32F1 AFIO remap
+metadata, conflict-log consistency, footprint references and footprint drawing
+metadata. It also calls `kicad-cli sym upgrade`, `kicad-cli fp upgrade` and
+`kicad-cli sym export svg` on temporary copies under `~/.cache` (the Flatpak
+sandbox cannot see `/tmp`) to prove every generated library and footprint
+parses in KiCad 10. Pass `--skip-kicad` to `scripts/verify_outputs.py` to run
+only the pure-Python checks (used by CI when KiCad is not installed).
 `scripts/package_release.py` uses the same `~/.cache` staging for its SVG
 previews and writes release archives to ignored `dist/`.
 
@@ -25,5 +32,8 @@ previews and writes release archives to ignored `dist/`.
 
 `python3 scripts/install_kicad.py` (shipped as `install.py` in release zips)
 copies the generated libraries to `~/kicad-libs/stm32-kicad-library` and
-registers them in detected KiCad 10 user configs. Its stdlib tests run with
-`make test` (`python3 -m unittest discover -s tests -v`).
+registers them in detected KiCad 10 user configs. Stdlib unit tests cover the
+installer, curated package mapping, F1 remap application, pin-name cleanup,
+board footprint emission and verification parsers; run them with `make test`
+(`python3 -m unittest discover -s tests -v`). GitHub Actions runs the tests and
+`python3 scripts/verify_outputs.py --skip-kicad`.

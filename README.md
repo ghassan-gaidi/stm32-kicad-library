@@ -42,19 +42,31 @@ generates installable KiCad 10 libraries:
   symbol with `extends` leaves; pin electrical types come from ST pin data
   (`I/O`→bidirectional, `Power`→power_in, `Reset`/`Boot`→input, `NC`→no_connect);
   alternate pin names and AF numbers come from ST signals and GPIO XML (modm
-  devices for C5/G5/H7P). Stock KiCad `Footprint`/`Datasheet` values are reused
-  for matching parts (2,290), unique package matches add 588, and the remaining
-  405 are left blank and listed in
+  devices for C5/G5/H7P). Stock KiCad `Footprint`/`Datasheet` values and
+  `ki_fp_filters` are reused for matching parts (2,290), 92 more get exact
+  ST-prefixed official KiCad footprints through curated package mappings (8
+  packages), unique package matches add 588 (2,970 mapped), and the remaining
+  313 are left blank and listed in
   [`gen/unmatched_footprints.csv`](gen/unmatched_footprints.csv).
+  All 2,970 concrete symbols with a footprint and all 31 board symbols with a
+  footprint carry a `ki_fp_filters` property. Every concrete MCU symbol also
+  carries hidden `Manufacturer` (`STMicroelectronics`) and `MPN` (part name)
+  properties.
+- **F1 remap metadata:** all 58 STM32F1 MCU documents include the RM0008
+  `AFIO_MAPR`/`AFIO_MAPR2` remap fields (29 fields) so pinout tools can
+  distinguish default and remapped F1 alternate functions; see
+  [`gen/f1_remap.md`](gen/f1_remap.md).
 - **Board symbols** (`STM32_Boards.kicad_sym`): only the 243 boards with real
   pin data; header-mapped boards use connector-prefixed pin numbers
   (`CN7-1` style) when headers share positions. The 217 zero-pin boards are
   omitted rather than emitted as stubs.
 - **Board footprints** (`STM32_Boards.pretty`): only the 31 boards with measured
   pad coordinates, emitted with pads matching the symbol pin numbers; the
-  measured board outline is drawn on `Edge.Cuts` for the 24 that have one (7
-  Nucleo-32 boards are pads-only, outline unknown and not guessed). Mounting
-  holes are included where measured.
+  measured board outline is drawn on `Edge.Cuts`, `F.Fab` and `F.CrtYd` for
+  the 24 that have one (7 Nucleo-32 boards are pads-only, outline unknown and
+  not guessed). Mounting holes are included where measured, and every
+  footprint carries a 3D model reference
+  (`${KICAD10_3DMODEL_DIR}/STM32_Boards.3dshapes/<slug>.step`).
 
 Nothing in `data/canonical/`, `gen/`, or `kicad/` is hand-edited; it is all
 rewritten by `make rebuild` from committed inputs. Human inputs are
@@ -113,6 +125,8 @@ make verify         # coverage + kicad-cli parse/upgrade/SVG checks
 Requirements: `python3` (stdlib only), `git`, `bash`, KiCad 10 stock libraries
 for generation, and `kicad-cli` (via PATH or Flatpak `org.kicad.KiCad`) for
 `report`/`verify` and package SVG previews. `make rebuild` is idempotent.
+`python3 scripts/verify_outputs.py --skip-kicad` runs the pure-Python checks
+used by CI when KiCad is unavailable.
 
 <details>
 <summary>Single stages</summary>
@@ -125,7 +139,7 @@ make generate     # pinout tables, MCU/board symbol libraries, board footprints
 make report       # gen/summary.md + gen/verification.md (runs verify)
 make verify       # coverage + kicad-cli parse/upgrade/SVG checks
 make package      # dist/stm32-kicad-library-v1.0.0.zip + .sha256
-make test         # installer unit tests
+make test         # installer and generator/verification unit tests
 ```
 
 </details>
@@ -167,14 +181,15 @@ commit and license for each field group, so a value can always be traced back.
 data/normalized/       intermediate per-source extracts (regenerated, committed)
 data/canonical/        canonical boards + MCUs (regenerated, committed)
   conflicts.csv        every field where sources disagreed, with the winner
-data/curated/          manually transcribed vendor header pin tables / outlines
+data/curated/          manually transcribed vendor pin tables, package footprint map, F1 remap
 gen/                   pinout tables, summary, verification, mapping reports
 kicad/                 generated installable KiCad libraries
   symbols/             30 MCU family libs + STM32_Boards.kicad_sym
   footprints/          STM32_Boards.pretty (31 measured boards)
 schema/                JSON Schemas + validate.py
 scripts/               fetch, parse, merge, generate, report, verify, package, install
-tests/                 installer unit tests
+tests/                 installer, generator and verification parser tests
+.github/workflows/     CI: unit tests + pure-Python verification (--skip-kicad)
 docs/                  plan, specs, tooling notes
 SOURCES.md             pinned sources, commits, licenses
 ```
@@ -189,7 +204,7 @@ SOURCES.md             pinned sources, commits, licenses
   header-mapped from cited ST manuals and vendor sources, 154 from ST `.ioc`
   used pins). The remaining 217 have no pin source yet and are omitted, not
   stubbed.
-- **Footprint gaps:** 405 MCU symbols have no matching stock footprint (new
+- **Footprint gaps:** 313 MCU symbols have no matching stock footprint (new
   packages / BGA variants) and are listed in
   [`gen/unmatched_footprints.csv`](gen/unmatched_footprints.csv); 31 boards
   have measured pads ([`gen/missing_dims.csv`](gen/missing_dims.csv) lists the
@@ -197,8 +212,10 @@ SOURCES.md             pinned sources, commits, licenses
   pads-only Nucleo-32 boards without an outline).
 - **Datasheets:** 2,290 concrete MCU symbols reuse the official KiCad ST
   datasheet URL; unmatched parts leave the property blank.
-- **F1 AF numbers:** F1 parts use AFIO remapping and ST's GPIO XML carries no
-  AF numbers for F1, so those AF lists are empty (58 documents).
+- **F1 AF numbers:** F1 parts use legacy AFIO remapping and ST's GPIO XML
+  carries no numeric AF numbers for F1, so per-pin AF lists are empty (58
+  documents); the RM0008 remap register fields are attached separately in
+  canonical documents and [`gen/f1_remap.md`](gen/f1_remap.md).
 - **C5/G5/H7P:** 343 MCU documents and 343 concrete symbols (plus new C5/G5
   family libraries) come from modm-devices, since ST open pin data has no
   entries for these families yet.
@@ -250,8 +267,9 @@ Libraries** is documented above.
 
 No. The package bundles symbol libraries, `STM32_Boards` board symbols and 31
 measured board footprints. MCU symbols use KiCad's stock footprints where
-available (2,290 official matches plus 588 unique-package matches); 405 symbols
-have no matching stock footprint and are listed in
+available (2,290 official matches, 92 curated package mappings across 8
+packages, plus 588 unique-package matches); 313 symbols have no matching stock
+footprint and are listed in
 [`gen/unmatched_footprints.csv`](gen/unmatched_footprints.csv).
 
 ### Is the library generated or hand-edited?
@@ -264,12 +282,14 @@ field group.
 
 ### Can I use the library in commercial projects?
 
-This repository carries no blanket license. Generated files combine differently
-licensed sources: ST data (BSD-3-Clause), modm-devices (MPL-2.0), PlatformIO
+Original code, tests, schemas and documentation are released under the MIT
+License (`LICENSE`). Generated libraries and data combine upstream sources with
+different terms: ST data (BSD-3-Clause), modm-devices (MPL-2.0), PlatformIO
 metadata (Apache-2.0), STM32duino names (BSD-3-Clause), KiCad libraries
-(CC-BY-SA-4.0 with KiCad exception) and piit79 geometry (no license file found).
-Check [`SOURCES.md`](SOURCES.md), each canonical document's `provenance` map and
-the package `NOTICE.md` before redistributing or using a given file.
+(CC-BY-SA-4.0 with KiCad exception), and previously used unlicensed geometry
+(piit79, WeAct G474) kept as-is. Check [`SOURCES.md`](SOURCES.md), each
+canonical document's `provenance` map and the package `NOTICE.md` before
+redistributing or using a given generated file.
 
 ## Sources, attribution and licenses
 
@@ -289,10 +309,12 @@ into `data/raw/` or clones there if absent. Neither is committed.
 - Vendor manuals/pin tables (curated headers) — cited in `SOURCES.md`
 
 > [!IMPORTANT]
-> Because generated artifacts derive from multiple upstream licenses, **this
-> repository carries no blanket license of its own**. Check `SOURCES.md`, the
-> per-field `provenance` entries in canonical JSON, and the per-source NOTICE in
-> release packages before redistributing a given file.
+> Original scripts, tests, schemas and documentation are **MIT-licensed**
+> (`LICENSE`). Generated artifacts still derive from multiple upstream licenses,
+> so check `SOURCES.md`, the per-field `provenance` entries in canonical JSON,
+> and the per-source NOTICE in release packages before redistributing a given
+> generated file. Previously used unlicensed sources are kept as-is with
+> attribution.
 
 ## Documentation
 
@@ -301,6 +323,7 @@ into `data/raw/` or clones there if absent. Neither is committed.
 | [`docs/plans/stm32-kicad-library.md`](docs/plans/stm32-kicad-library.md) | plan, current state, remaining manual transcription work |
 | [`docs/specs/canonical-board-schema.md`](docs/specs/canonical-board-schema.md) | canonical board and MCU document contract |
 | [`docs/tooling.md`](docs/tooling.md) | toolchain, KiCad CLI validation, determinism notes |
+| [`LICENSE`](LICENSE) | MIT license for original scripts, tests, schemas and documentation |
 | [`SOURCES.md`](SOURCES.md) | pinned sources, commits, licenses |
 | [`gen/summary.md`](gen/summary.md) | build summary and conflict table |
 | [`gen/verification.md`](gen/verification.md) | latest acceptance checks |

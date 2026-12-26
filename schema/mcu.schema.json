@@ -72,6 +72,73 @@
         }
       }
     },
+    "afio_remap": {
+      "type": "object",
+      "required": ["source", "registers", "fields"],
+      "properties": {
+        "source": {
+          "type": "object",
+          "required": ["name", "url", "commit", "license"],
+          "properties": {
+            "name": { "type": "string", "minLength": 1 },
+            "url": { "type": "string", "minLength": 1 },
+            "commit": { "type": "string", "minLength": 1 },
+            "license": { "type": "string", "minLength": 1 }
+          }
+        },
+        "registers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "offset", "reset"],
+            "properties": {
+              "name": { "type": "string" },
+              "offset": { "type": "string" },
+              "reset": { "type": "string" }
+            }
+          }
+        },
+        "fields": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "register", "offset", "bits", "width", "scope", "values"],
+            "properties": {
+              "name": { "type": "string", "minLength": 1 },
+              "register": { "type": "string", "minLength": 1 },
+              "offset": { "type": "string", "minLength": 1 },
+              "bits": { "type": "string", "minLength": 1 },
+              "width": { "type": "integer", "minimum": 1 },
+              "scope": { "type": "string" },
+              "notes": { "type": "string" },
+              "values": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["value", "label"],
+                  "properties": {
+                    "value": { "type": "string" },
+                    "label": { "type": "string" },
+                    "notes": { "type": "string" },
+                    "pins": {
+                      "type": "object",
+                      "additionalProperties": {
+                        "type": "array",
+                        "items": { "type": "string" }
+                      }
+                    },
+                    "targets": {
+                      "type": "object",
+                      "additionalProperties": { "type": "string" }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "provenance": {
       "type": "object",
       "additionalProperties": {

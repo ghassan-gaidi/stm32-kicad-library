@@ -86,6 +86,78 @@
 		)
 		(layer "Edge.Cuts")
 	)
+	(fp_line
+		(start -34.27 -26.67)
+		(end 34.27 -26.67)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start 34.27 -26.67)
+		(end 34.27 26.67)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start 34.27 26.67)
+		(end -34.27 26.67)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -34.27 26.67)
+		(end -34.27 -26.67)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -34.52 -26.92)
+		(end 34.52 -26.92)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 34.52 -26.92)
+		(end 34.52 26.92)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 34.52 26.92)
+		(end -34.52 26.92)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start -34.52 26.92)
+		(end -34.52 -26.92)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
 	(pad "J1-1" thru_hole circle
 		(at -4.906 21.59)
 		(size 1.7 1.7)
@@ -601,6 +673,17 @@
 		(size 3.3 3.3)
 		(drill 3.3)
 		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3DMODEL_DIR}/STM32_Boards.3dshapes/olimex-olimexino-stm32f3.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
 	)
 	(embedded_fonts no)
 )

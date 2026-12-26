@@ -6,6 +6,13 @@ Research checkouts default to `~/stm32-kicad-research/resources`;
 `scripts/fetch.sh` symlinks them into `data/raw/` or clones there if absent.
 `resources/` and `data/raw/` are gitignored and never committed.
 
+## Repository license
+
+Original work in this repository (scripts, tests, schemas and documentation) is
+MIT-licensed; see [`LICENSE`](LICENSE). Data sources and generated or derived
+artifacts remain under their upstream terms as listed below. Sources marked
+"none stated" are kept as cited with attribution and are not relicensed.
+
 | Repo | URL | Commit | License |
 |---|---|---|---|
 | STM32_open_pin_data | https://github.com/STMicroelectronics/STM32_open_pin_data | 45c04599e2e0a788c5ed9b6218dc5a28a36041f7 | BSD-3-Clause |
@@ -17,9 +24,11 @@ Research checkouts default to `~/stm32-kicad-research/resources`;
 | kicad-symbols | https://gitlab.com/kicad/libraries/kicad-symbols | eaf473e70f034e0b6dd369d213b8aab9687d7d8b | CC-BY-SA-4.0 |
 
 The MCU symbol generator also reads the locally installed KiCad 10 stock
-libraries (`MCU_ST_STM32*.kicad_sym`) to reuse their `Footprint` and
-`Datasheet` property values for matching concrete parts; no stock symbol
-drawings are copied.
+libraries (`MCU_ST_STM32*.kicad_sym`) to reuse their `Footprint`, `Datasheet`
+and `ki_fp_filters` property values for matching concrete parts; no stock
+symbol drawings are copied. `data/curated/package_footprints.json` pins 8
+additional ST-prefixed stock footprints from the `kicad-footprints` commit
+above for packages absent from those symbols.
 
 ## Vendor sources (curated tier)
 
@@ -60,6 +69,7 @@ explicitly measured. The vendor checkouts are not fetched by
 | UM3417 STM32N6 Nucleo-144 board (MB1940), https://www.st.com/resource/en/user_manual/um3417-stm32n6-nucleo144-board-mb1940-stmicroelectronics.pdf | Rev 4 (Sep-2026) | (c) STMicroelectronics, no license stated | NUCLEO-N657X0-Q (Arduino Tables 16-19 and morpho Tables 20-21 pin tables, no geometry) |
 | UM2206 STM32 Nucleo-64-P boards (MB1319), https://www.st.com/resource/en/user_manual/um2206-stm32-nucleo64p-boards-mb1319-stmicroelectronics.pdf | Rev 6 (24-Jun-2022) | (c) STMicroelectronics, no license stated | NUCLEO-L412RB-P, NUCLEO-L433RC-P and NUCLEO-L452RE-P (Arduino Table 14 and morpho Figure 18 pin tables, no geometry) |
 | UM2505 STM32G4 Nucleo-64 boards (MB1367), https://www.st.com/resource/en/user_manual/um2505-stm32g4-nucleo64-boards-mb1367-stmicroelectronics.pdf | Rev 7 (May-2026) | (c) STMicroelectronics, no license stated | NUCLEO-G431RB, NUCLEO-G474RE and NUCLEO-G491RE (Arduino Table 15 and morpho Table 16 pin tables, no geometry) |
+| RM0008 STM32F101xx, STM32F102xx, STM32F103xx, STM32F105xx and STM32F107xx reference manual, https://www.st.com/resource/en/reference_manual/cd00171190-stm32f101xx-stm32f102xx-stm32f103xx-stm32f105xx-and-stm32f107xx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf | Rev 21 (February 2021) | (c) STMicroelectronics, no license stated; factual register mapping only | `AFIO_MAPR` / `AFIO_MAPR2` remap fields (29 fields) transcribed into `data/curated/stm32f1_afio_remap.json` and attached to all 58 STM32F1 canonical MCU documents |
 
 Updating a source: bump the commit in `sources.json` (and this table), run
 `bash scripts/rebuild.sh`, and review `data/canonical/conflicts.csv` plus

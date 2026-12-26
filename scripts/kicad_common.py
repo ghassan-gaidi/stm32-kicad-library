@@ -64,9 +64,14 @@ def clean_pin_name(pin: dict) -> str:
     name = str(pin.get("name", "")).strip()
     name = re.sub(r"\s*\[[^\]]*\]\s*$", "", name).strip()
     if "(" in name:
-        head = name.split("(", 1)[0].strip()
+        head, inner = name.split("(", 1)
+        head = head.strip()
+        inner = inner.rstrip(")").strip()
         if re.match(r"^[A-Z]{1,3}\d+$", head):
             return head
+        if re.match(r"^[A-Z][A-Z0-9_+\-]*$", head):
+            if inner.upper() == head.upper() or inner.lower().startswith("exposed"):
+                return head
         return re.sub(r"\s+", "", name)
     if "-" in name:
         head = name.split("-", 1)[0]
@@ -203,6 +208,9 @@ def symbol_properties(
     description: str,
     keywords: str,
     layout: dict,
+    fp_filters: str = "",
+    manufacturer: str = "",
+    mpn: str = "",
 ) -> list[str]:
     half_w = layout["half_w"]
     half_h = layout["half_h"]
@@ -214,6 +222,12 @@ def symbol_properties(
     lines += property_block("Datasheet", datasheet, 0, 0, hidden=True)
     lines += property_block("Description", description, 0, 0, hidden=True)
     lines += property_block("ki_keywords", keywords, 0, 0, hidden=True)
+    if fp_filters:
+        lines += property_block("ki_fp_filters", fp_filters, 0, 0, hidden=True)
+    if manufacturer:
+        lines += property_block("Manufacturer", manufacturer, 0, 0, hidden=True)
+    if mpn:
+        lines += property_block("MPN", mpn, 0, 0, hidden=True)
     return lines
 
 
@@ -265,6 +279,9 @@ def base_symbol(
     datasheet: str,
     description: str,
     keywords: str,
+    fp_filters: str = "",
+    manufacturer: str = "",
+    mpn: str = "",
 ) -> tuple[str, dict]:
     layout = layout_pins(pins)
     half_w = layout["half_w"]
@@ -277,7 +294,10 @@ def base_symbol(
         "\t\t(in_pos_files yes)",
         "\t\t(duplicate_pin_numbers_are_jumpers no)",
     ]
-    lines += symbol_properties(value, footprint, datasheet, description, keywords, layout)
+    lines += symbol_properties(
+        value, footprint, datasheet, description, keywords, layout,
+        fp_filters, manufacturer, mpn,
+    )
     lines += [
         f'\t\t(symbol "{esc(key)}_0_1"',
         "\t\t\t(rectangle",
@@ -312,11 +332,17 @@ def derived_symbol(
     description: str,
     keywords: str,
     layout: dict,
+    fp_filters: str = "",
+    manufacturer: str = "",
+    mpn: str = "",
 ) -> str:
     lines = [
         f'\t(symbol "{esc(key)}"',
         f'\t\t(extends "{esc(parent)}")',
     ]
-    lines += symbol_properties(key, footprint, datasheet, description, keywords, layout)
+    lines += symbol_properties(
+        key, footprint, datasheet, description, keywords, layout,
+        fp_filters, manufacturer, mpn,
+    )
     lines += ["\t\t(embedded_fonts no)", "\t)"]
     return "\n".join(lines)

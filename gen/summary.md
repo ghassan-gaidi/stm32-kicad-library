@@ -8,8 +8,9 @@
 - MCU documents: **2625**
 - MCU union (ST aliases + modm devices): **9761**
 - Logged conflicts: **202**
-- MCU footprint mapping: official symbols **2290**, unique package match **588**, unmapped **405**
+- MCU footprint mapping: official symbols **2290**, curated package **92**, unique package match **588**, unmapped **313**
 - MCU symbols with ST datasheet URL: **2290**
+- STM32F1 AFIO remap fields: **29** across **58** MCU documents
 
 ## Boards by batch
 
@@ -37,10 +38,10 @@
 - Footprints are emitted only where measured pad coordinates exist (`kicad/footprints/STM32_Boards.pretty`);
   the measured board outline is drawn on `Edge.Cuts` where available (pads-only footprints omit it).
   Boards without pad data leave the symbol `Footprint` property blank and are listed in `gen/missing_dims.csv`.
-- MCU symbols without a matching stock KiCad footprint (official symbol name or unique package match)
+- MCU symbols without a matching stock KiCad footprint (official symbol name, curated package map or unique package match)
   leave the `Footprint` property blank and are listed in `gen/unmatched_footprints.csv`.
 - ST datasheet URLs come from matching official KiCad STM32 symbols; unmatched parts leave `Datasheet` blank.
-- F1 parts use AFIO remapping and have no AF numbers in ST GPIO XML, so their AF lists are empty.
+- F1 parts use legacy AFIO remapping and have no numeric AF numbers in ST GPIO XML; their AFIO_MAPR/AFIO_MAPR2 remap fields are attached separately (see `gen/f1_remap.md`).
 - STM32C5/G5/H7P pins, packages, memory and AF numbers come from modm-devices (MPL-2.0).
 
 ## Conflicts

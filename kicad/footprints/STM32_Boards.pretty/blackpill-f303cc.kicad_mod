@@ -86,6 +86,78 @@
 		)
 		(layer "Edge.Cuts")
 	)
+	(fp_line
+		(start -12.35 -29.25)
+		(end 12.35 -29.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start 12.35 -29.25)
+		(end 12.35 29.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start 12.35 29.25)
+		(end -12.35 29.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -12.35 29.25)
+		(end -12.35 -29.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -12.6 -29.5)
+		(end 12.6 -29.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 12.6 -29.5)
+		(end 12.6 29.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 12.6 29.5)
+		(end -12.6 29.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start -12.6 29.5)
+		(end -12.6 -29.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
 	(pad "1" thru_hole circle
 		(at -8.89 -20.32)
 		(size 1.7 1.7)
@@ -289,6 +361,17 @@
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3DMODEL_DIR}/STM32_Boards.3dshapes/blackpill-f303cc.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
 	)
 	(embedded_fonts no)
 )

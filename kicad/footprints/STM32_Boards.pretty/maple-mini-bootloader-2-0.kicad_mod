@@ -86,6 +86,78 @@
 		)
 		(layer "Edge.Cuts")
 	)
+	(fp_line
+		(start -9.14 -26.285)
+		(end 9.14 -26.285)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start 9.14 -26.285)
+		(end 9.14 26.285)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start 9.14 26.285)
+		(end -9.14 26.285)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -9.14 26.285)
+		(end -9.14 -26.285)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -9.39 -26.535)
+		(end 9.39 -26.535)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 9.39 -26.535)
+		(end 9.39 26.535)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 9.39 26.535)
+		(end -9.39 26.535)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start -9.39 26.535)
+		(end -9.39 -26.535)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
 	(pad "1" thru_hole circle
 		(at -7.62 -24.13)
 		(size 1.7 1.7)
@@ -325,6 +397,17 @@
 		(size 1.7 1.7)
 		(drill 0.762)
 		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD10_3DMODEL_DIR}/STM32_Boards.3dshapes/maple-mini-bootloader-2-0.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
 	)
 	(embedded_fonts no)
 )

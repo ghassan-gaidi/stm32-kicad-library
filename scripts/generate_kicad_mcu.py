@@ -24,7 +24,9 @@ from kicad_common import (  # noqa: E402
     parent_symbol_name,
     symbol_library,
 )
-from pylib import CANON_MCUS, GEN, KICAD_SYMBOLS, load_json  # noqa: E402
+from pylib import CANON_MCUS, CURATED, GEN, KICAD_SYMBOLS, load_json  # noqa: E402
+
+MANUFACTURER = "STMicroelectronics"
 
 DEFAULT_SYMBOL_DIRS = [
     "/var/lib/flatpak/runtime/org.kicad.KiCad.Library.Symbols/x86_64/stable/active/files/symbols",
@@ -55,9 +57,11 @@ def load_official_symbols() -> dict[str, dict]:
                 continue
             footprint = re.search(r'^\t\t\(property "Footprint" "([^"]*)"', block, re.M)
             datasheet = re.search(r'^\t\t\(property "Datasheet" "([^"]*)"', block, re.M)
+            filters = re.search(r'^\t\t\(property "ki_fp_filters" "([^"]*)"', block, re.M)
             result[match.group(1)] = {
                 "footprint": footprint.group(1) if footprint else "",
                 "datasheet": datasheet.group(1) if datasheet else "",
+                "filters": filters.group(1) if filters else "",
             }
     return result
 
@@ -111,7 +115,9 @@ def keywords(doc: dict) -> str:
     )
 
 
-def build_package_map(docs: list[dict], official: dict[str, dict]) -> dict[str, str]:
+def build_package_map(
+    docs: list[dict], official: dict[str, dict]
+) -> dict[str, tuple[str, str]]:
     counters: dict[str, collections.Counter] = collections.defaultdict(collections.Counter)
     for doc in docs:
         package = doc["identity"].get("package")
@@ -121,29 +127,62 @@ def build_package_map(docs: list[dict], official: dict[str, dict]) -> dict[str, 
         for name, _ in concrete_variants(ref):
             entry = official.get(name)
             if entry and entry["footprint"]:
-                counters[package][entry["footprint"]] += 1
-    return {package: counter.most_common(1)[0][0] for package, counter in counters.items() if len(counter) == 1}
+                counters[package][(entry["footprint"], entry.get("filters", ""))] += 1
+    result: dict[str, tuple[str, str]] = {}
+    for package, counter in counters.items():
+        footprints = {footprint for footprint, _ in counter}
+        if len(footprints) != 1:
+            continue
+        footprint = next(iter(footprints))
+        filters = collections.Counter(
+            {filters: count for (fp, filters), count in counter.items() if fp == footprint}
+        )
+        result[package] = (footprint, filters.most_common(1)[0][0])
+    return result
 
 
-def map_part(name: str, package: str | None, official: dict[str, dict], package_map: dict[str, str]):
+def load_curated_package_map() -> dict[str, tuple[str, str]]:
+    path = CURATED / "package_footprints.json"
+    if not path.exists():
+        return {}
+    data = load_json(path)
+    return {
+        package: (entry["footprint"], entry.get("filters", ""))
+        for package, entry in data.get("mappings", {}).items()
+    }
+
+
+def map_part(
+    name: str,
+    package: str | None,
+    official: dict[str, dict],
+    package_map: dict[str, tuple[str, str]],
+    curated_package_map: dict[str, tuple[str, str]],
+):
     entry = official.get(name)
     if entry and entry["footprint"]:
         footprint = entry["footprint"]
+        filters = entry.get("filters", "")
         source = "official_symbol"
+    elif package and package in curated_package_map:
+        footprint, filters = curated_package_map[package]
+        source = "curated_package"
     elif package and package in package_map:
-        footprint = package_map[package]
+        footprint, filters = package_map[package]
         source = "package_unique"
     else:
         footprint = ""
+        filters = ""
         source = "unmapped"
     datasheet = entry["datasheet"] if entry else ""
-    return footprint, datasheet, source
+    return footprint, datasheet, source, filters
 
 
 def main():
     docs = [load_json(path) for path in sorted(CANON_MCUS.glob("*.json"))]
     official = load_official_symbols()
     package_map = build_package_map(docs, official)
+    curated_package_map = load_curated_package_map()
 
     libraries: dict[str, list[str]] = collections.defaultdict(list)
     mapping_rows = []
@@ -161,7 +200,9 @@ def main():
         if len(variants) == 1:
             name = variants[0][0]
             package = doc["identity"].get("package")
-            footprint, datasheet, source = map_part(name, package, official, package_map)
+            footprint, datasheet, source, filters = map_part(
+                name, package, official, package_map, curated_package_map
+            )
             block, _ = base_symbol(
                 name,
                 name,
@@ -170,6 +211,9 @@ def main():
                 datasheet,
                 description(doc, doc["memory"]["flash_bytes"]),
                 desc_keywords,
+                filters,
+                MANUFACTURER,
+                name,
             )
             libraries[lib].append(block)
             counts[lib] += 1
@@ -181,7 +225,9 @@ def main():
         leaves = []
         for name, index in variants:
             package = doc["identity"].get("package")
-            footprint, datasheet, source = map_part(name, package, official, package_map)
+            footprint, datasheet, source, filters = map_part(
+                name, package, official, package_map, curated_package_map
+            )
             options = doc["memory"]["flash_options_bytes"]
             flash = options[index] if len(options) == len(variants) else doc["memory"]["flash_bytes"]
             leaves.append(
@@ -189,6 +235,7 @@ def main():
                     "name": name,
                     "footprint": footprint,
                     "datasheet": datasheet,
+                    "filters": filters,
                     "flash": flash,
                     "source": source,
                     "package": package,
@@ -197,8 +244,10 @@ def main():
             )
         footprints = {leaf["footprint"] for leaf in leaves}
         datasheets = {leaf["datasheet"] for leaf in leaves}
+        filters_set = {leaf["filters"] for leaf in leaves}
         parent_footprint = next(iter(footprints)) if len(footprints) == 1 and next(iter(footprints)) else ""
         parent_datasheet = next(iter(datasheets)) if len(datasheets) == 1 and next(iter(datasheets)) else ""
+        parent_filters = next(iter(filters_set)) if len(filters_set) == 1 and next(iter(filters_set)) else ""
         parent_block, layout = base_symbol(
             parent,
             parent,
@@ -207,6 +256,8 @@ def main():
             parent_datasheet,
             description(doc, None),
             desc_keywords,
+            parent_filters,
+            MANUFACTURER,
         )
         libraries[lib].append(parent_block)
         counts[lib] += 1
@@ -219,6 +270,9 @@ def main():
                 description(doc, leaf["flash"]),
                 desc_keywords,
                 layout,
+                leaf["filters"],
+                MANUFACTURER,
+                leaf["name"],
             )
             libraries[lib].append(block)
             counts[lib] += 1
@@ -261,8 +315,9 @@ def main():
         f"({total_entries - total_leaves} shared parents, {total_entries} entries)"
     )
     print(
-        f"  footprint mapping: official={sources['official_symbol']} package={sources['package_unique']} "
-        f"unmapped={sources['unmapped']} (see gen/footprint_mapping.csv, gen/unmatched_footprints.csv)"
+        f"  footprint mapping: official={sources['official_symbol']} curated={sources['curated_package']} "
+        f"package={sources['package_unique']} unmapped={sources['unmapped']} "
+        "(see gen/footprint_mapping.csv, gen/unmatched_footprints.csv)"
     )
     return 0
 

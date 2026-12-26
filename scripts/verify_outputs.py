@@ -6,6 +6,7 @@ silently ship missing artifacts or stale counts. Writes gen/verification.md.
 """
 from __future__ import annotations
 
+import argparse
 import csv
 import os
 import re
@@ -16,7 +17,7 @@ import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from kicad_common import concrete_variants  # noqa: E402
+from kicad_common import concrete_variants, mcu_pins, parent_symbol_name  # noqa: E402
 from pylib import (  # noqa: E402
     CANON_BOARDS,
     CANON_MCUS,
@@ -29,6 +30,33 @@ from pylib import (  # noqa: E402
 )
 
 
+def unescape(value: str) -> str:
+    return value.replace('\\"', '"').replace("\\\\", "\\")
+
+
+def parse_symbol_pins(block: str) -> list[dict]:
+    pins = []
+    for pin_block in re.split(r'(?=^\s*\(pin )', block, flags=re.M)[1:]:
+        pin_type = re.match(r'\s*\(pin (\w+) \w+', pin_block)
+        name = re.search(r'\(name "((?:[^"\\]|\\.)*)"', pin_block)
+        number = re.search(r'\(number "((?:[^"\\]|\\.)*)"', pin_block)
+        if not pin_type or not name or not number:
+            continue
+        alternates = [
+            unescape(alt)
+            for alt in re.findall(r'\(alternate "((?:[^"\\]|\\.)*)" \w+ line\)', pin_block)
+        ]
+        pins.append(
+            {
+                "number": unescape(number.group(1)),
+                "name": unescape(name.group(1)),
+                "type": pin_type.group(1),
+                "alternates": alternates,
+            }
+        )
+    return pins
+
+
 def parse_symbol_lib(path: Path) -> dict[str, dict]:
     text = path.read_text(encoding="utf-8", errors="replace")
     symbols = {}
@@ -39,11 +67,18 @@ def parse_symbol_lib(path: Path) -> dict[str, dict]:
         name = match.group(1)
         extends_match = re.search(r'\n\t\t\(extends "((?:[^"\\]|\\.)*)"\)', block)
         footprint = re.search(r'^\t\t\(property "Footprint" "((?:[^"\\]|\\.)*)"', block, re.M)
-        pins = re.findall(r'\(number "((?:[^"\\]|\\.)*)"', block) if "(pin " in block else []
+        filters = re.search(r'^\t\t\(property "ki_fp_filters" "((?:[^"\\]|\\.)*)"', block, re.M)
+        manufacturer = re.search(r'^\t\t\(property "Manufacturer" "((?:[^"\\]|\\.)*)"', block, re.M)
+        mpn = re.search(r'^\t\t\(property "MPN" "((?:[^"\\]|\\.)*)"', block, re.M)
+        pin_details = parse_symbol_pins(block)
         symbols[name] = {
             "extends": extends_match.group(1) if extends_match else None,
             "footprint": footprint.group(1) if footprint else "",
-            "pins": pins,
+            "filters": filters.group(1) if filters else "",
+            "manufacturer": manufacturer.group(1) if manufacturer else "",
+            "mpn": mpn.group(1) if mpn else "",
+            "pins": [pin["number"] for pin in pin_details],
+            "pin_details": pin_details,
         }
     return symbols
 
@@ -51,9 +86,20 @@ def parse_symbol_lib(path: Path) -> dict[str, dict]:
 def parse_footprint(path: Path) -> dict:
     text = path.read_text(encoding="utf-8", errors="replace")
     pads = re.findall(r'^\t\(pad "((?:[^"\\]|\\.)*)"', text, re.M)
+    fp_lines = re.split(r'(?=^\t\(fp_line\b)', text, flags=re.M)[1:]
+    layers = []
+    for line_block in fp_lines:
+        layer = re.search(r'\(layer "([^"]+)"\)', line_block)
+        if layer:
+            layers.append(layer.group(1))
     return {
         "pads": pads,
-        "edge_lines": len(re.findall(r'\(layer "Edge\.Cuts"\)', text)),
+        "edge_lines": layers.count("Edge.Cuts"),
+        "fab_lines": layers.count("F.Fab"),
+        "courtyard_lines": layers.count("F.CrtYd"),
+        "models": len(re.findall(r'^\t\(model ', text, re.M)),
+        "properties": set(re.findall(r'^\t\(property "([^"]+)"', text, re.M)),
+        "through_hole": "(attr through_hole)" in text,
     }
 
 
@@ -89,6 +135,23 @@ def board_expected_pins(doc: dict) -> tuple[set[str], int]:
     return set(), len(seen)
 
 
+DEFAULT_FOOTPRINT_DIRS = [
+    "/var/lib/flatpak/runtime/org.kicad.KiCad.Library.Footprints/x86_64/stable/active/files/footprints",
+    "/usr/share/kicad/footprints",
+    "~/.local/share/kicad/10.0/footprints",
+]
+
+
+def stock_footprint_dir() -> Path | None:
+    for candidate in [os.environ.get("STM32_KICAD_FOOTPRINTS_DIR", "")] + DEFAULT_FOOTPRINT_DIRS:
+        if not candidate:
+            continue
+        path = Path(candidate).expanduser()
+        if path.is_dir() and any(path.glob("*.pretty")):
+            return path
+    return None
+
+
 def kicad_cli_command() -> list[str] | None:
     if shutil.which("kicad-cli"):
         return ["kicad-cli"]
@@ -115,7 +178,14 @@ def run_kicad_cli(base: list[str], args: list[str], timeout: int = 600) -> tuple
         return 1, str(exc)
 
 
-def main():
+def main(argv: list[str] | None = None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--skip-kicad",
+        action="store_true",
+        help="skip kicad-cli parse/upgrade/SVG checks (for environments without KiCad)",
+    )
+    args = parser.parse_args(argv)
     results = []
 
     def check(name, ok, detail=""):
@@ -166,18 +236,21 @@ def main():
             expected_parents.setdefault(lib, set()).add(parent)
 
     mcu_files = {path.stem: path for path in sorted(KICAD_SYMBOLS.glob("STM32_MCU_*.kicad_sym"))}
+    parsed_mcu = {lib: parse_symbol_lib(path) for lib, path in mcu_files.items()}
     mcu_errors = []
     generated_concrete = set()
     total_entries = 0
     total_parents = 0
     duplicate_pin_symbols = []
     extends_errors = []
+    filter_errors = []
+    filter_checked = 0
     for lib, expected_names in expected_by_lib.items():
         path = mcu_files.get(lib)
         if not path:
             mcu_errors.append(f"{lib}: library missing")
             continue
-        symbols = parse_symbol_lib(path)
+        symbols = parsed_mcu[lib]
         total_entries += len(symbols)
         leaves = {name for name, body in symbols.items() if body["extends"]}
         bases = set(symbols) - leaves
@@ -200,6 +273,13 @@ def main():
                     mcu_errors.append(f"{lib}:{name} has no pins")
             if name not in expected_parent_set:
                 generated_concrete.add(name)
+            if name in expected_names:
+                if body["footprint"]:
+                    filter_checked += 1
+                    if not body["filters"]:
+                        filter_errors.append(f"{lib}:{name}")
+                elif body["filters"]:
+                    filter_errors.append(f"{lib}:{name}")
             if len(body["pins"]) != len(set(body["pins"])):
                 duplicate_pin_symbols.append(f"{lib}:{name}")
         if leaves - expected_names:
@@ -222,6 +302,138 @@ def main():
         if duplicate_pin_symbols
         else f"{total_entries} symbol entries checked",
     )
+    check(
+        "MCU footprint filters",
+        not filter_errors,
+        f"{len(filter_errors)} concrete symbols with filter mismatch: {filter_errors[:3]}"
+        if filter_errors
+        else f"{filter_checked} concrete symbols with a footprint have ki_fp_filters",
+    )
+
+    # Semantic read-back: every generated symbol's pins (number, name, type,
+    # alternates) match the canonical MCU document it was generated from.
+    semantic_errors = []
+    semantic_pins = 0
+    seen_concrete = set()
+    for doc in mcus:
+        ref = doc["identity"].get("st_ref_name") or doc["identity"]["part_number"]
+        lib = family_lib_name(doc["identity"].get("family") or "OTHER")
+        symbols = parsed_mcu.get(lib, {})
+        expected = {pin["number"]: pin for pin in mcu_pins(doc)}
+        for name, _ in concrete_variants(ref):
+            if name in seen_concrete:
+                semantic_errors.append(f"{name}: generated from more than one canonical document")
+            seen_concrete.add(name)
+            body = symbols.get(name)
+            if not body:
+                continue
+            if body["extends"]:
+                parent = symbols.get(body["extends"])
+                details = parent["pin_details"] if parent else []
+            else:
+                details = body["pin_details"]
+            actual = {pin["number"]: pin for pin in details}
+            semantic_pins += len(expected)
+            if set(actual) != set(expected):
+                semantic_errors.append(
+                    f"{lib}:{name}: pin numbers differ from canonical ({len(actual)} vs {len(expected)})"
+                )
+                continue
+            for number, expected_pin in expected.items():
+                actual_pin = actual[number]
+                if (
+                    actual_pin["name"] != expected_pin["name"]
+                    or actual_pin["type"] != expected_pin["type"]
+                    or sorted(actual_pin["alternates"]) != sorted(expected_pin["alternates"])
+                ):
+                    semantic_errors.append(
+                        f"{lib}:{name} pin {number}: {actual_pin['name']}/{actual_pin['type']} "
+                        f"!= {expected_pin['name']}/{expected_pin['type']}"
+                    )
+                    break
+            if semantic_errors:
+                break
+        if semantic_errors:
+            break
+    check(
+        "MCU semantic pin readback",
+        not semantic_errors,
+        "; ".join(semantic_errors[:3])
+        if semantic_errors
+        else f"{semantic_pins} pins across {len(mcus)} MCU documents match generated names, types and alternates",
+    )
+
+    # Design metadata on every MCU symbol.
+    meta_errors = []
+    meta_checked = 0
+    for lib, symbols in sorted(parsed_mcu.items()):
+        for name, body in symbols.items():
+            if name in expected_concrete:
+                meta_checked += 1
+                if body["manufacturer"] != "STMicroelectronics":
+                    meta_errors.append(f"{lib}:{name}: Manufacturer={body['manufacturer']!r}")
+                if body["mpn"] != name:
+                    meta_errors.append(f"{lib}:{name}: MPN={body['mpn']!r}")
+    check(
+        "MCU manufacturer and MPN metadata",
+        not meta_errors,
+        "; ".join(meta_errors[:3])
+        if meta_errors
+        else f"{meta_checked} concrete MCU symbols carry Manufacturer and MPN",
+    )
+
+    # STM32F1 AFIO remap metadata applied to every F1 document.
+    f1_docs = [doc for doc in mcus if doc["identity"].get("family") == "STM32F1"]
+    remap_errors = []
+    remap_fields = 0
+    for doc in f1_docs:
+        slug = doc["identity"]["slug"]
+        remap = doc.get("afio_remap")
+        if not remap:
+            remap_errors.append(f"{slug}: missing afio_remap")
+            continue
+        remap_fields = len(remap.get("fields") or [])
+        if remap.get("source", {}).get("name") != "RM0008":
+            remap_errors.append(f"{slug}: wrong remap source")
+        registers = {entry["name"] for entry in remap.get("registers", [])}
+        if registers != {"AFIO_MAPR", "AFIO_MAPR2"}:
+            remap_errors.append(f"{slug}: registers={sorted(registers)}")
+        if remap_fields != 29:
+            remap_errors.append(f"{slug}: {remap_fields} fields")
+        for field in remap.get("fields", []):
+            if field.get("register") not in registers or not field.get("values"):
+                remap_errors.append(f"{slug}: invalid field {field.get('name')}")
+                break
+        if doc.get("provenance", {}).get("afio_remap", {}).get("source") != "RM0008":
+            remap_errors.append(f"{slug}: missing provenance")
+    check(
+        "STM32F1 AFIO remap metadata",
+        bool(f1_docs) and not remap_errors,
+        "; ".join(remap_errors[:3])
+        if remap_errors
+        else f"{remap_fields} RM0008 remap fields on {len(f1_docs)} STM32F1 MCU documents",
+    )
+
+    # Conflict log consistency.
+    conflicts_path = CANONICAL / "conflicts.csv"
+    conflict_rows = []
+    if conflicts_path.exists():
+        with conflicts_path.open(newline="", encoding="utf-8") as fh:
+            conflict_rows = list(csv.DictReader(fh))
+    conflict_errors = []
+    if len(conflict_rows) != index["conflicts"]:
+        conflict_errors.append(f"rows={len(conflict_rows)} vs index={index['conflicts']}")
+    for row in conflict_rows:
+        if not (row.get("winner") or "").strip() or not (row.get("field") or "").strip():
+            conflict_errors.append("row without field/winner")
+            break
+    check(
+        "conflict log matches index",
+        not conflict_errors,
+        "; ".join(conflict_errors[:3])
+        if conflict_errors
+        else f"{len(conflict_rows)} conflicts logged with resolved source",
+    )
 
     # Board symbols: only boards with real pin data.
     expected_boards = {}
@@ -235,6 +447,8 @@ def main():
     board_symbols = parse_symbol_lib(board_path) if board_path.exists() else {}
     board_errors = []
     board_duplicate_pins = []
+    board_filter_errors = []
+    board_filtered = 0
     missing_boards = board_symbols.keys() - expected_boards.keys()
     extra_boards = expected_boards.keys() - board_symbols.keys()
     if missing_boards:
@@ -257,12 +471,25 @@ def main():
         )
         if body["footprint"] != expected_fp:
             board_errors.append(f"{doc['identity']['slug']}: footprint property mismatch")
+        if body["footprint"]:
+            board_filtered += 1
+            if not body["filters"]:
+                board_filter_errors.append(doc["identity"]["slug"])
+        elif body["filters"]:
+            board_filter_errors.append(doc["identity"]["slug"])
     check(
         "board symbol coverage",
         not board_errors and not board_duplicate_pins and len(board_symbols) == len(expected_boards),
         "; ".join((board_errors + [f"duplicate pins: {board_duplicate_pins[:3]}" if board_duplicate_pins else ""])[:4]).strip("; ")
         if (board_errors or board_duplicate_pins)
         else f"{len(board_symbols)} board symbols ({len(boards) - len(expected_boards)} zero-pin boards omitted)",
+    )
+    check(
+        "board footprint filters",
+        not board_filter_errors,
+        f"{len(board_filter_errors)} boards with filter mismatch: {board_filter_errors[:3]}"
+        if board_filter_errors
+        else f"{board_filtered} board symbols with a footprint have ki_fp_filters",
     )
 
     # Measured footprints: only boards with measured pads, pad numbers match symbol pins.
@@ -306,6 +533,80 @@ def main():
         f"{outline_checked} Edge.Cuts outlines ({len(pad_boards) - outline_checked} pads-only)",
     )
 
+    # Board footprint drawing metadata: required properties, one 3D model ref,
+    # F.Fab/F.CrtYd outlines wherever a measured Edge.Cuts outline exists.
+    fp_meta_errors = []
+    fp_meta_checked = 0
+    for slug, path in sorted(footprint_files.items()):
+        doc = pad_boards.get(slug)
+        if not doc:
+            continue
+        data = parse_footprint(path)
+        fp_meta_checked += 1
+        missing_props = {"Reference", "Value", "Datasheet", "Description"} - data["properties"]
+        if missing_props:
+            fp_meta_errors.append(f"{slug}: missing {sorted(missing_props)}")
+        if data["models"] != 1:
+            fp_meta_errors.append(f"{slug}: {data['models']} 3D models")
+        if not data["through_hole"]:
+            fp_meta_errors.append(f"{slug}: missing through_hole attr")
+        expected_outline = 4 if doc["physical"]["outline_mm"] else 0
+        for key in ("fab_lines", "courtyard_lines"):
+            if data[key] != expected_outline:
+                fp_meta_errors.append(f"{slug}: {data[key]} {key} vs {expected_outline}")
+                break
+    check(
+        "board footprint metadata",
+        not fp_meta_errors,
+        "; ".join(fp_meta_errors[:4])
+        if fp_meta_errors
+        else f"{fp_meta_checked} footprints with properties, 3D model refs, "
+        f"F.Fab/F.CrtYd outlines on measured board outlines",
+    )
+
+    # Footprint references: board refs resolve to generated files; MCU refs
+    # resolve against installed stock KiCad footprint libraries when present.
+    fp_ref_errors = []
+    mcu_fp_checked = 0
+    stock_fp = stock_footprint_dir()
+    stock_fp_checked = 0
+    for lib, symbols in sorted(parsed_mcu.items()):
+        for name, body in symbols.items():
+            footprint = body["footprint"]
+            if not footprint:
+                continue
+            mcu_fp_checked += 1
+            if ":" not in footprint or not all(footprint.split(":", 1)):
+                fp_ref_errors.append(f"{lib}:{name}: malformed footprint {footprint!r}")
+                continue
+            if stock_fp is not None:
+                fp_lib, fp_name = footprint.split(":", 1)
+                stock_fp_checked += 1
+                if not (stock_fp / f"{fp_lib}.pretty" / f"{fp_name}.kicad_mod").exists():
+                    fp_ref_errors.append(f"{lib}:{name}: missing stock footprint {footprint}")
+    for slug, body in board_symbols.items():
+        if not body["footprint"]:
+            continue
+        fp_lib, _, fp_name = body["footprint"].partition(":")
+        path = KICAD_FOOTPRINTS / f"{fp_name}.kicad_mod"
+        if fp_lib != "STM32_Boards" or not path.exists():
+            fp_ref_errors.append(f"{slug}: missing generated board footprint {body['footprint']}")
+    check(
+        "footprint references exist",
+        not fp_ref_errors,
+        "; ".join(fp_ref_errors[:4])
+        if fp_ref_errors
+        else (
+            f"{mcu_fp_checked} MCU footprint references checked "
+            + (
+                f"({stock_fp_checked} resolved in installed stock libraries)"
+                if stock_fp is not None
+                else "(stock footprint libraries not installed; existence not checked)"
+            )
+            + f"; {sum(1 for body in board_symbols.values() if body['footprint'])} board footprints resolved"
+        ),
+    )
+
     # Unmatched footprint report matches blank footprint properties.
     unmapped_rows = []
     unmatched_path = GEN / "unmatched_footprints.csv"
@@ -313,8 +614,8 @@ def main():
         with unmatched_path.open(newline="", encoding="utf-8") as fh:
             unmapped_rows = list(csv.DictReader(fh))
     blank_symbols = set()
-    for lib, path in mcu_files.items():
-        for name, body in parse_symbol_lib(path).items():
+    for lib, symbols in parsed_mcu.items():
+        for name, body in symbols.items():
             if not body["extends"] and not body["footprint"] and name in expected_concrete:
                 blank_symbols.add(name)
             elif body["extends"] and not body["footprint"]:
@@ -342,8 +643,10 @@ def main():
     )
 
     # KiCad CLI validation (parse/upgrade, footprint upgrade, SVG export).
-    cli = kicad_cli_command()
-    if cli is None:
+    cli = None if args.skip_kicad else kicad_cli_command()
+    if args.skip_kicad:
+        check("kicad-cli validation", True, "skipped via --skip-kicad")
+    elif cli is None:
         check("kicad-cli available", False, "kicad-cli not found on PATH or via Flatpak")
     else:
         version_code, version_out = run_kicad_cli(cli, ["version"], timeout=30)

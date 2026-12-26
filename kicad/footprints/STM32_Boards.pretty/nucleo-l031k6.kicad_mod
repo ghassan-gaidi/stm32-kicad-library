@@ -230,5 +230,16 @@
 		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
 	)
+	(model "${KICAD10_3DMODEL_DIR}/STM32_Boards.3dshapes/nucleo-l031k6.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 	(embedded_fonts no)
 )
