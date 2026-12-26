@@ -48,7 +48,9 @@ validation in `verify_outputs.py`.
 - **Release package:** `make package` writes `dist/stm32-kicad-library-v1.0.0.zip`
   (+ `.sha256`): 31 symbol libraries (30 MCU family libs + 1 board lib), 31
   footprints, 38 preview SVGs, `${STLIB}` table snippets, install docs,
-  per-source NOTICE and reports.
+  per-source NOTICE and reports. Published v1.0.0 assets were refreshed on
+  2026-12-26 (zip sha256
+  `db3270799622225167ba0bdb162586b9dd57945e0e4bf528d0c3ec811762ea62`).
 - **Reproducible rebuild:** `scripts/fetch.sh` populates `data/raw/` from all
   seven pinned commits, sparse-checking out the STM32 symbol directories and
   the seven footprint libraries used. `make clean && make rebuild` regenerates
@@ -94,5 +96,3 @@ docs/                      plan, specs, tooling notes
   for the 3 outline-only WeAct boards.
 - Add semantic read-back/ERC/KLC lint checks beyond the current verification
   and parser/generator coverage for every source parser.
-- Refresh the v1.0.0 release asset after these changes are committed
-  (`dist/stm32-kicad-library-v1.0.0.zip` + `.sha256`).
