@@ -10,9 +10,11 @@ Latest release: https://github.com/ghassan-gaidi/stm32-kicad-library/releases/ta
 Key facts:
 
 - 3,283 concrete MCU symbols in 30 family libraries (`STM32_MCU_C0` through `STM32_MCU_WL4`), plus 545 shared parent symbols using `extends`.
-- 243 board symbols in `STM32_Boards.kicad_sym` and 31 measured board footprints in `STM32_Boards.pretty` (24 with measured outlines plus fab/courtyard outlines, 3D model references, and pad geometry; 7 pads-only).
-- 2,970 MCU symbols have mapped footprints with `ki_fp_filters` (2,290 reused from stock KiCad symbols, 92 curated package mappings, 588 unique package matches); 313 are listed as unmatched. Every concrete MCU symbol carries hidden `Manufacturer` and `MPN` properties.
+- 243 board symbols in `STM32_Boards.kicad_sym` and 31 measured board footprints in `STM32_Boards.pretty` (24 with measured outlines plus `F.Fab`/`F.CrtYd` outlines, Reference/Value/Datasheet/Description properties, 3D model references and pad geometry; 7 pads-only; STEP models not bundled).
+- 2,970 MCU symbols have mapped footprints with `ki_fp_filters` (2,290 reused from stock KiCad symbols, 92 curated package mappings, 588 unique package matches); 313 are listed as unmatched. Every concrete MCU symbol carries hidden `Manufacturer` and `MPN` properties; redundant pin-name decorations are cleaned while dual-name forms are preserved. All 31 board symbols with a footprint also carry `ki_fp_filters`.
 - 58 STM32F1 MCU documents include RM0008 `AFIO_MAPR`/`AFIO_MAPR2` remap metadata (29 fields); see `gen/f1_remap.md`.
+- 25 acceptance checks (`gen/verification.md`) include 351,183-pin semantic read-back, metadata and remap checks, footprint references and `kicad-cli 10.0.9` parse/upgrade/SVG checks; 22 pure-Python checks run in CI with 26 unit tests.
+- `make clean && make rebuild` reconstructs canonical, `gen/` and `kicad/` from pinned `data/raw/` checkouts (sparse `kicad-symbols`/`kicad-footprints`); installed KiCad stock libraries are fallback only.
 - Covers STM32C0, C5, F0, F1, F2, F3, F4, F7, G0, G4, G5, H5, H7/H7P, L0, L1, L4, L4+, L5, MP1, MP2, N6, U0, U3, U5, WB, WB0, WBA, WL, WL3 and WL4, including BluePill, BlackPill, Maple Mini, Nucleo, Discovery, Olimex and WeAct boards.
 - KiCad 10 format. The installer supports Linux (native and Flatpak), macOS and Windows.
 - Install from the release zip: `unzip stm32-kicad-library-v1.0.0.zip && cd stm32-kicad-library && python3 install.py`.
@@ -25,7 +27,9 @@ Key facts:
 - [LICENSE](https://raw.githubusercontent.com/ghassan-gaidi/stm32-kicad-library/main/LICENSE): MIT license for original scripts, tests, schemas and documentation
 - [SOURCES.md](https://raw.githubusercontent.com/ghassan-gaidi/stm32-kicad-library/main/SOURCES.md): pinned sources, commits and licenses
 - [Canonical board and MCU schema](https://raw.githubusercontent.com/ghassan-gaidi/stm32-kicad-library/main/docs/specs/canonical-board-schema.md): document contract and provenance format
-- [Tooling](https://raw.githubusercontent.com/ghassan-gaidi/stm32-kicad-library/main/docs/tooling.md): tool versions, rebuild determinism, kicad-cli verification
+- [Tooling](https://raw.githubusercontent.com/ghassan-gaidi/stm32-kicad-library/main/docs/tooling.md): tool versions, pinned-library resolution, clean rebuild, kicad-cli verification and CI
+- [Plan and current state](https://raw.githubusercontent.com/ghassan-gaidi/stm32-kicad-library/main/docs/plans/stm32-kicad-library.md): scope, current state and remaining work
+- [Quality-gaps implementation log](https://raw.githubusercontent.com/ghassan-gaidi/stm32-kicad-library/main/docs/plans/2026-12-25-quality-gaps.md): footprint, metadata and verification improvements
 - [Build summary](https://raw.githubusercontent.com/ghassan-gaidi/stm32-kicad-library/main/gen/summary.md): counts, conflicts and known gaps
 - [Verification results](https://raw.githubusercontent.com/ghassan-gaidi/stm32-kicad-library/main/gen/verification.md): latest acceptance checks
 

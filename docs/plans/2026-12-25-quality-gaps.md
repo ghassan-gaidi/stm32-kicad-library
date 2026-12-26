@@ -49,7 +49,8 @@ outputs remain under `gen/`/`kicad/` and are not hand-edited.
   names (`PA11/PA9`) are preserved.
 - Verification: 25/25 checks pass including 351,183-pin semantic read-back,
   metadata, remap, conflict-log and footprint-reference checks
-  (`gen/verification.md`); `make test` passes 24/24.
+  (`gen/verification.md`); `make test` passes 24/24 at original completion and
+  26/26 after the follow-up.
 - CI: `.github/workflows/verify.yml` runs unit tests and
   `scripts/verify_outputs.py --skip-kicad`.
 

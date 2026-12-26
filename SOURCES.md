@@ -3,8 +3,10 @@
 All rebuild inputs are pinned by commit. `sources.json` is the machine-readable
 copy used by `scripts/fetch.sh` and by provenance recorded in canonical output.
 Research checkouts default to `~/stm32-kicad-research/resources`;
-`scripts/fetch.sh` symlinks them into `data/raw/` or clones there if absent.
-`resources/` and `data/raw/` are gitignored and never committed.
+`scripts/fetch.sh` symlinks existing checkouts into `data/raw/`, or clones each
+source at its pinned commit (sparse-checking the KiCad symbol and footprint
+libraries), replacing stale symlinks and reporting drift. `resources/` and
+`data/raw/` are gitignored and never committed.
 
 ## Repository license
 

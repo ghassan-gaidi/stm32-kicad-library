@@ -6,6 +6,7 @@
 
   <p>
     <a href="https://github.com/ghassan-gaidi/stm32-kicad-library/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/ghassan-gaidi/stm32-kicad-library?style=flat-square&labelColor=3B352C&color=840000"></a>
+    <a href="https://github.com/ghassan-gaidi/stm32-kicad-library/actions/workflows/verify.yml"><img alt="Verify" src="https://github.com/ghassan-gaidi/stm32-kicad-library/actions/workflows/verify.yml/badge.svg"></a>
     <img alt="KiCad 10" src="https://img.shields.io/badge/KiCad-10-840000?style=flat-square&labelColor=3B352C">
     <img alt="MCU symbols: 3,283" src="https://img.shields.io/badge/MCU%20symbols-3%2C283-0F6B6B?style=flat-square&labelColor=3B352C">
     <img alt="Board symbols: 243" src="https://img.shields.io/badge/Board%20symbols-243-7A5E00?style=flat-square&labelColor=3B352C">
@@ -26,6 +27,8 @@
 | Measured board footprints | 31 | `kicad/footprints/STM32_Boards.pretty/` (24 with `Edge.Cuts` outline, 7 pads-only) |
 | Pinout tables | 460 | `gen/pinout/<slug>.csv` + `.md` |
 | Canonical board / MCU documents | 460 / 2,625 | `data/canonical/` |
+| Verification checks | 25 | `gen/verification.md` (22 pure-Python with `--skip-kicad`) |
+| Unit tests | 26 | `make test`; run in CI with pure-Python verification |
 
 ## Why this library
 
@@ -51,7 +54,9 @@ generates installable KiCad 10 libraries:
   All 2,970 concrete symbols with a footprint and all 31 board symbols with a
   footprint carry a `ki_fp_filters` property. Every concrete MCU symbol also
   carries hidden `Manufacturer` (`STMicroelectronics`) and `MPN` (part name)
-  properties.
+  properties; redundant pin-name decorations (`NRST (NRST)`,
+  `VSS (exposed pad)`, `PB3(JTDO/TRACESWO)`) are cleaned while dual-name forms
+  (`NRST(PB11)`, `PA11/PA9`) are preserved.
 - **F1 remap metadata:** all 58 STM32F1 MCU documents include the RM0008
   `AFIO_MAPR`/`AFIO_MAPR2` remap fields (29 fields) so pinout tools can
   distinguish default and remapped F1 alternate functions; see
@@ -64,13 +69,16 @@ generates installable KiCad 10 libraries:
   pad coordinates, emitted with pads matching the symbol pin numbers; the
   measured board outline is drawn on `Edge.Cuts`, `F.Fab` and `F.CrtYd` for
   the 24 that have one (7 Nucleo-32 boards are pads-only, outline unknown and
-  not guessed). Mounting holes are included where measured, and every
-  footprint carries a 3D model reference
-  (`${KICAD10_3DMODEL_DIR}/STM32_Boards.3dshapes/<slug>.step`).
+  not guessed). Mounting holes are included where measured; every footprint
+  carries `Reference`/`Value`/`Datasheet`/`Description` properties, a
+  `through_hole` attribute and a 3D model reference
+  (`${KICAD10_3DMODEL_DIR}/STM32_Boards.3dshapes/<slug>.step`; STEP files are
+  not bundled).
 
 Nothing in `data/canonical/`, `gen/`, or `kicad/` is hand-edited; it is all
 rewritten by `make rebuild` from committed inputs. Human inputs are
-`data/curated/`, `scripts/`, `schema/`, `sources.json`, `SOURCES.md` and `docs/`.
+`data/curated/`, `scripts/`, `tests/`, `schema/`, `sources.json`, `SOURCES.md`,
+`Makefile`, `.github/` and `docs/`.
 
 ## Install
 
@@ -118,17 +126,21 @@ See [`docs/tooling.md`](docs/tooling.md) for tool versions and verification.
 ## Rebuild
 
 ```bash
-make rebuild        # fetch → normalize → validate → generate → report
-make verify         # coverage + kicad-cli parse/upgrade/SVG checks
+make rebuild                 # fetch → normalize → validate → generate → report
+make clean && make rebuild   # full rebuild from data/raw/ only
+make verify                  # coverage + kicad-cli parse/upgrade/SVG checks
 ```
 
 Requirements: `python3` (stdlib only), `git`, `bash`, network access for the
 initial `make fetch`, and `kicad-cli` (via PATH or Flatpak `org.kicad.KiCad`)
-for `report`/`verify` and package SVG previews. `make fetch` sparse-checks out
-the pinned KiCad symbol/footprint sources into `data/raw/`, so `make rebuild`
-is idempotent and reproducible from raw sources (locally installed KiCad stock
-libraries are only a fallback). `python3 scripts/verify_outputs.py --skip-kicad`
-runs the pure-Python checks used by CI when KiCad is unavailable.
+for `report`/`verify` and package SVG previews. `make fetch` populates
+`data/raw/` from all seven pinned sources and sparse-checks only the STM32
+symbol directories and footprint libraries needed from `kicad-symbols` /
+`kicad-footprints`; stale symlinks are replaced. A clean rebuild from raw
+sources was verified in ~2.5 minutes (25/25 checks). Locally installed KiCad
+stock libraries are only a fallback when `data/raw/` is absent.
+`python3 scripts/verify_outputs.py --skip-kicad` runs the 22 pure-Python checks
+used by CI when KiCad is unavailable.
 
 <details>
 <summary>Single stages</summary>
@@ -149,6 +161,20 @@ make test         # installer and generator/verification unit tests
 `make package` bundles the symbol libraries, measured footprints, representative
 SVG previews, `sym-lib-table`/`fp-lib-table` snippets (using `${STLIB}`), install
 instructions and per-source NOTICE under `dist/`.
+
+## Verification and CI
+
+`python3 scripts/verify_outputs.py` runs 25 acceptance checks and writes
+[`gen/verification.md`](gen/verification.md): schema and coverage, unique pin
+numbers, `ki_fp_filters`, semantic read-back of 351,183 pins from canonical MCU
+documents, hidden `Manufacturer`/`MPN` metadata, STM32F1 AFIO remap metadata,
+conflict-log consistency, board coverage and measured footprints, footprint
+metadata and stock-footprint references, unmatched-footprint reporting, and
+`kicad-cli 10.0.9` parse/upgrade/SVG checks. `--skip-kicad` runs the 22
+pure-Python checks. `make test` runs 26 stdlib unit tests (installer, curated
+package mapping, F1 remap, pin-name cleanup, board footprint emission,
+verification parsers and pinned source resolution). `.github/workflows/verify.yml`
+runs the unit tests and pure-Python checks on every push.
 
 ## Pipeline
 
@@ -297,8 +323,10 @@ redistributing or using a given generated file.
 
 Rebuild inputs are pinned by commit in [`sources.json`](sources.json) and listed
 with commits and licenses in [`SOURCES.md`](SOURCES.md). Research checkouts
-default to `~/stm32-kicad-research/resources`; `scripts/fetch.sh` symlinks them
-into `data/raw/` or clones there if absent. Neither is committed.
+default to `~/stm32-kicad-research/resources`; `scripts/fetch.sh` symlinks
+existing checkouts into `data/raw/`, or clones each source at its pinned commit
+(sparse-checking the KiCad libraries), replacing stale symlinks and reporting
+drift. Neither directory is committed.
 
 - ST pin/signal/AF data — BSD-3-Clause (STMicroelectronics)
 - modm-devices (STM32C5/G5/H7P pins, packages, memory, AF) — MPL-2.0 (modm-io)
@@ -324,7 +352,7 @@ into `data/raw/` or clones there if absent. Neither is committed.
 |---|---|
 | [`docs/plans/stm32-kicad-library.md`](docs/plans/stm32-kicad-library.md) | plan, current state, remaining manual transcription work |
 | [`docs/specs/canonical-board-schema.md`](docs/specs/canonical-board-schema.md) | canonical board and MCU document contract |
-| [`docs/tooling.md`](docs/tooling.md) | toolchain, KiCad CLI validation, determinism notes |
+| [`docs/tooling.md`](docs/tooling.md) | toolchain, pinned-library resolution, clean rebuild, KiCad CLI verification and CI notes |
 | [`LICENSE`](LICENSE) | MIT license for original scripts, tests, schemas and documentation |
 | [`SOURCES.md`](SOURCES.md) | pinned sources, commits, licenses |
 | [`gen/summary.md`](gen/summary.md) | build summary and conflict table |

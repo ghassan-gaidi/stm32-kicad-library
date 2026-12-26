@@ -36,9 +36,10 @@ validation in `verify_outputs.py`.
 - **Board footprints:** 31 measured board footprints in `STM32_Boards.pretty`
   with pads matching symbol pin numbers: 24 with `Edge.Cuts`/`F.Fab`/`F.CrtYd`
   outlines and 7 pads-only Nucleo-32 boards (outline unknown, not guessed);
-  every footprint has Reference/Value/Datasheet/Description properties and a
-  3D model reference. 3 WeAct boards with an outline but no pad data have no
-  footprint; gaps are listed in `gen/missing_dims.csv`.
+  every footprint has Reference/Value/Datasheet/Description properties, a
+  `through_hole` attribute and a 3D model reference (STEP files are not
+  bundled). 3 WeAct boards with an outline but no pad data have no footprint;
+  gaps are listed in `gen/missing_dims.csv`.
 - **Validation:** `gen/verification.md` runs 25 checks: schema/coverage,
   `ki_fp_filters`, semantic pin read-back (351,183 pins), `Manufacturer`/`MPN`
   metadata, STM32F1 remap metadata, conflict-log consistency,
@@ -94,5 +95,5 @@ docs/                      plan, specs, tooling notes
   89 and add pin data for the 217 zero-pin boards.
 - Resolve the remaining 313 unmatched MCU footprints and measured pad geometry
   for the 3 outline-only WeAct boards.
-- Add semantic read-back/ERC/KLC lint checks beyond the current verification
-  and parser/generator coverage for every source parser.
+- Add ERC/KLC lint checks beyond the current semantic read-back and structural
+  verification, and parser/generator coverage for every source parser.
